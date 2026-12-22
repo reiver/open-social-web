@@ -186,6 +186,18 @@
 					<mark>Carrying, and declining to carry, is <a href="../fediblock/">defederation</a> under an older name.</mark>
 					<em>Date contested:</em> sources give 1985, February 1986, and 1987.
 				</dd>
+				<dt><time datetime="1988-08">August 1988</time> — <a href="../irc/">IRC</a></dt>
+				<dd>
+					<strong><a href="../bio/jarkko-oikarinen/">Jarkko Oikarinen</a></strong>, at the <strong>University of Oulu</strong>, writes <strong>Internet Relay Chat</strong> to replace <strong>MultiUser Talk</strong> on <strong>OuluBox</strong> — <mark>a <a href="../bbs/">bulletin board</a> he ran.</mark><sup><a id="cite-irc-a" href="#ref-irc">67</a></sup>
+					So the Internet's longest-lived chat protocol begins as an upgrade to a BBS, ten years after CBBS.
+					It left Finland almost immediately, by way of <strong>Vijay Subramaniam</strong> — <q>the first non-Finnish person to use IRC</q> — reaching Denver and Oregon State, and by <time datetime="1988-11">November 1988</time> it was spread across the Internet.
+					Specified as <strong>RFC 1459</strong> in <time datetime="1993-05">May 1993</time> by Oikarinen and <strong>Darren Reed</strong>.
+					<p>
+						<mark>IRC is federation without any of the vocabulary.</mark>
+						A network is a mesh of independently owned servers that agree to link; a channel exists across all of them at once; the people with power are <strong>operators</strong>, who are just the admins of whichever server let them in.
+						When the links break, the network tears into pieces that cannot see each other and then re-merges — and IRC has a plain word for that, <strong>netsplit</strong>, which the Fediverse has never found a better one for.
+					</p>
+				</dd>
 				<dt><time datetime="1994-02">February 1994</time> — <a href="../robots-txt/">robots.txt</a>, and the Web's default</dt>
 				<dd>
 					<strong>Martijn Koster</strong>, then at Nexor, proposes the <strong>Robots Exclusion Protocol</strong> on the <code>www-talk</code> mailing list after a badly behaved crawler.<sup><a id="cite-robots-a" href="#ref-robots">64</a></sup>
@@ -207,6 +219,18 @@
 					What did not survive the move was <strong>the federation</strong>.
 					FidoNet's boards talked to each other; the websites that replaced them did not, and the platforms that replaced <em>those</em> made a business of not talking to each other.
 					<mark>Nearly everything in the rest of this time-line is an attempt to win that property back</mark> — and, from 2008 onward, to win it back without requiring every operator to dial every other operator at a fixed hour each night.
+				</dd>
+				<dt><time datetime="1996">1996</time> — the Great Split</dt>
+				<dd>
+					IRC's original network comes apart, and the pieces become <strong>EFnet</strong> and <strong>IRCnet</strong>.<sup><a href="#ref-irc">67</a></sup>
+					First, operators cut off a server called <strong>Eris</strong> with a configuration line, forming EFnet. Then, between <time datetime="1996-05">May</time> and <time datetime="1996-07">July 1996</time>, the European admins declared independence after a major US hub kept disconnecting <code>irc.stealth.net</code> and breaking the link to Europe.
+					<p>
+						<mark>The stated disagreements are the ones this time-line keeps having.</mark>
+						One was <em>how much power operators should have</em> — IRCnet formed <q>with the basis that there should be a set of rules defining what IRCops could and could not do.</q>
+						One was technical: timestamps versus nick-and-channel delay for resolving collisions.
+						And one retrospective puts the real question plainly: the split was <q>ostensibly about timestamp implementations, but the real conflict was about who had the authority to make protocol decisions for the network.</q>
+						<mark>Thirty years later that is still the unanswered question — see <a href="../activitypub/">ActivityPub</a> in <time datetime="2026-12">December 2026</time>, and <q>Who Looks After ActivityPub?</q></mark>
+					</p>
 				</dd>
 				<dt><time datetime="2000">2000</time> — <a href="../foaf/">FOAF</a></dt>
 				<dd>
@@ -448,6 +472,22 @@
 				<dd>
 					<strong><a href="../bio/dan-romero/">Dan Romero</a></strong> and <strong><a href="../bio/varun-srinivasan/">Varun Srinivasan</a></strong>, both ex-Coinbase, found Farcaster under <strong>Merkle Manufactory</strong>.<sup><a id="cite-farcaster-a" href="#ref-farcaster">38</a></sup>
 					A decentralized social protocol with its identity registry <em>on-chain</em> — the third major answer to the question, and the one that ties the network to a blockchain.
+				</dd>
+				<dt><time datetime="2021-05-19">May 19th, 2021</time> — <a href="../freenode/">Freenode</a> to <a href="../libera-chat/">Libera.Chat</a></dt>
+				<dd>
+					<strong>Freenode</strong>, the IRC network most of free software lived on, changes hands: <strong>Christel Dahlskjaer</strong> transfers her interest in Freenode Limited to <strong>Andrew Lee</strong> and leaves in <time datetime="2021-03">March 2021</time>.
+					What the accounts then disagree about is why — staff described <q>a hostile takeover</q>; Lee described the claims as rumours.<sup><a id="cite-freenode-a" href="#ref-freenode">68</a></sup>
+					<mark>What is not in dispute is what happened on May 19th.</mark>
+					At least fourteen volunteer staff resigned at once, and <strong>founded Libera.Chat the same day</strong>.
+					<p>
+						<mark>Then the users left, and this is the part that matters.</mark>
+						Libera had roughly 150 project requests almost immediately; by <time datetime="2021-08-16">August 16th, 2021</time> <strong>over a thousand projects</strong> had moved — Wikimedia, Ubuntu, curl, Adafruit, assorted Linux distributions, and the FSF and GNU.
+						<mark>This is <em>credible exit</em>, the thing <a href="../bluesky/">Bluesky</a> would later describe as the whole point of <a href="../atproto/">ATProto</a>, actually occurring — on a thirty-three-year-old protocol, in a matter of weeks, because the protocol was open and the community could simply stand up another network and walk.</mark>
+						They did not have to be allowed to leave. Nobody could stop them.
+					</p>
+					<p>
+						And they drew the obvious lesson: Libera.Chat was incorporated as a <strong>Swedish non-profit</strong>, <mark>specifically so that no single person could ever own it the way one person had come to own Freenode</mark> — four years before <a href="../mastodon/">Mastodon</a> reached the same conclusion for the same reason.
+					</p>
 				</dd>
 				<dt><time datetime="2021-08">August 2021</time> — <a href="../bio/jay-graber/">Jay Graber</a> takes over Bluesky</dt>
 				<dd>
@@ -1691,6 +1731,29 @@
 				<em>Not established here:</em> LISTSERV's author is commonly given as Éric Thomas, but no source in this research confirmed it, so the name is left out; the same goes for GNU Mailman's history and the eGroups / Yahoo! Groups story, including its 2020 shutdown.
 				<strong>On the last paragraph.</strong> The <q>e-mail got centralised</q> argument is drawn from long-running practitioner discussion rather than from a study — small-operator deliverability to the large providers, filtering as an arms race, and the observation that <q>email servers already defederate all the time</q>. It is stated here as the standing argument it is, not as a measured finding.
 				<a href="#cite-mailinglists-a">&#8617;</a>
+			</li>
+			<li id="ref-irc">
+				IRC, and the Great Split.
+				<cite><a href="https://en.wikipedia.org/wiki/IRC">IRC</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Jarkko_Oikarinen">Jarkko Oikarinen</a></cite>, English Wikipedia;
+				<cite><a href="https://daniel.haxx.se/irchistory.html">History of IRC (Internet Relay Chat)</a></cite>, Daniel Stenberg;
+				<cite><a href="https://www.livinginternet.com/r/ri_irc.htm">Internet Relay Chat (IRC) History</a></cite>, Living Internet — OuluBox, MultiUser Talk, Bitnet Relay, and Vijay Subramaniam as <q>the first non-Finnish person to use IRC</q>;
+				<strong>RFC 1459</strong>, <time datetime="1993-05">May 1993</time>, Oikarinen and Darren Reed.
+				For 1996: <cite><a href="https://en.wikipedia.org/wiki/IRCnet">IRCnet</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/EFnet">EFnet</a></cite>, English Wikipedia;
+				<cite><a href="http://www.irc.org/history_docs/TheGreatSplit.html">The Great Split</a></cite>, irc.org — <strong>written by a participant</strong>, so one side of it;
+				and <cite><a href="http://www.irc6.net/great-netsplit-wars/">The Great Netsplit Wars</a></cite>, source of the <q>who had the authority to make protocol decisions</q> reading.
+				<em>Sources disagree</em> on which cause was primary — the Eris cut-off, the severed European link, operator authority, or timestamps versus nick delay; all four are given.
+				<a href="#cite-irc-a">&#8617;</a>
+			</li>
+			<li id="ref-freenode">
+				Freenode and Libera.Chat.
+				<cite><a href="https://www.theregister.com/software/2021/05/19/freenode-irc-staff-resign-en-masse-unhappy-about-new-management/">Freenode IRC staff resign en masse, unhappy about new management</a></cite>, The Register, <time datetime="2021-05-19">May 19th, 2021</time>;
+				<cite><a href="https://en.wikipedia.org/wiki/Libera_Chat">Libera Chat</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Freenode">Freenode</a></cite>, English Wikipedia — the <q>hostile takeover</q> characterisation attributed to staff, the <q>at least 14</q> figure, the Swedish non-profit structure, and <q>over a thousand projects</q> departed by <time datetime="2021-08-16">August 16th, 2021</time>.
+				<strong>Contested.</strong> This is a governance dispute in which the participants' accounts conflict directly: Dahlskjær's reasons for leaving, whether access was wrongly refused, and whether <q>takeover</q> is the right word are all disputed between Andrew Lee, Aaron Jones and former staff. Several widely circulated write-ups are partisan, and some staff counts (<q>nearly 20</q>) and timelines (<q>born in 48 hours</q>) are not corroborated by the mainstream reporting.
+				This page states only what the accounts agree on: the transfer, the mass resignation on May 19th, the same-day founding of Libera.Chat, and the migration that followed.
+				<a href="#cite-freenode-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
