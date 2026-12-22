@@ -99,12 +99,34 @@
 	<section>
 		<h1>Time-Line</h1>
 		<section>
-			<h1>Before The Fediverse (1978–2007)</h1>
+			<h1>Before The Fediverse (1971–2007)</h1>
 			<p>
 				Everything in this era predates the word <em>fediverse</em>, and most of it predates the idea of a <em>social network</em> as a product.
 				But every piece of it shows up later: the privately owned public room, the store-and-forward gossip, the identity-you-own, the machine-readable relationship, the permission handshake.
 			</p>
 			<dl>
+				<dt><time datetime="1971">1971</time> — <a href="/finger-protocol/">finger</a>, and the <code>.plan</code> file</dt>
+				<dd>
+					<strong><a href="../bio/les-earnest/">Les Earnest</a></strong> writes <code>finger</code> at the <strong>Stanford AI Lab</strong>, after watching people run their fingers down the output of the <code>WHO</code> command to see who else was logged in.<sup><a id="cite-finger-a" href="#ref-finger">65</a></sup>
+					You type <code>finger someone@somewhere</code> and get back who they are, whether they are online, and when they were last seen.
+					First formally specified as <strong>RFC 742</strong> in <time datetime="1977-12">December 1977</time>, and definitively as <strong>RFC 1288</strong> in <time datetime="1991-12">December 1991</time>.
+					<p>
+						<mark>The part that makes it the oldest thing in this history is the <code>.plan</code> file.</mark>
+						Anything you put in a file called <code>.plan</code> in your home directory was handed to anyone in the world who fingered you.
+						It was meant for your work schedule. People used it for jokes, notes, poetry and whatever they were thinking about — <mark>a world-readable, author-controlled, free-text status field, updated whenever you felt like it. That is a profile and a microblog, in 1971.</mark>
+					</p>
+					<p>
+						The best-known example is <strong><a href="../bio/john-carmack/">John Carmack</a></strong>'s, which he ran as a public development log for <strong>id Software</strong> — dated entries separated by dashed lines, bug lists next to commentary, archived from <time datetime="1996">1996</time> to <time datetime="2010">2010</time>.
+						<mark>It was mirrored onto the Web by <em>Blue's News</em>, which makes it one of the earliest examples of the thing this time-line keeps returning to: somebody bridging a feed onto another network so more people could read it.</mark>
+					</p>
+					<p>
+						Two inheritances. <strong>First, the default</strong>: your <code>.plan</code> was readable by anyone, anywhere, without asking — and if you did not want that, you deleted the file. <a href="../robots-txt/">Public by default, opt-out</a>, twenty-three years before robots.txt said it in writing.
+						<strong>Second, the name</strong>: when the Web needed a way to ask a domain about <code>user@domain</code>, it called the answer <a href="../webfinger/">WebFinger</a> — and that is what every <a href="../activitypub/">ActivityPub</a> server still uses to find every other one.
+					</p>
+					<p>
+						<em>How it ended, mostly.</em> The <strong>Morris worm</strong> of <time datetime="1988-11">November 1988</time> spread partly through a hole in the finger daemon, and finger was switched off across the Internet soon afterwards — <mark>the first time the Open Social Web's ancestors learned that a service which answers questions about people from strangers is also an attack surface.</mark>
+					</p>
+				</dd>
 				<dt><time datetime="1978-02-16">February 16th, 1978</time> — <a href="../bbs/">CBBS</a>, the first bulletin board system</dt>
 				<dd>
 					<strong><a href="../bio/ward-christensen/">Ward Christensen</a></strong> and <strong><a href="../bio/randy-suess/">Randy Suess</a></strong> put a microcomputer and a modem on a telephone line in Chicago and let strangers dial in and leave messages for one another.<sup><a id="cite-bbs-a" href="#ref-bbs">56</a></sup>
@@ -269,6 +291,7 @@
 					<strong>RFC 7033</strong>.
 					Ask a domain about <code>user@domain</code> and get back structured information about them.
 					It is the reason a Fediverse address looks like an email address, and it is still how almost every ActivityPub server finds almost every other one.
+					<mark>The name is not a coincidence and neither is the design: this is <a href="/finger-protocol/"><code>finger</code></a> from 1971, rebuilt on HTTP</mark> — the same question, asked of a domain instead of a host, answered with JSON instead of plain text.<sup><a href="#ref-finger">65</a></sup>
 				</dd>
 				<dt><time datetime="2014-05-11">May 11th, 2014</time> — <a href="../secure-scuttlebutt/">Secure Scuttlebutt</a></dt>
 				<dd>
@@ -671,7 +694,7 @@
 						It (<em>the objection underneath</em>) was about <em>social norms</em>.
 						And, in particular <strong>consent norms</strong> — opt-in or opt-out.
 						Does posting publicly on the Fediverse and the Web constitute consent‽
-						For decades (<a href="../robots-txt/">since the year 1994</a>) the answer has been: <em>yes</em> — opt-out.</mark><sup><a href="#ref-robots">64</a></sup>
+						<mark>For decades (<a href="../robots-txt/">since the year 1994</a>) the answer has been: <em>yes</em> — opt-out.</mark><sup><a href="#ref-robots">64</a></sup>
 						For most people on the Fediverse, the answer is: <em>yes</em>.
 						But, for a very, very small group of people of the Fediverse felt the answer should be <em>no</em>.
 						Not just for themselves, but even for the vast majority of people on the Fediverse for whom the answer was <em>yes</em>.
@@ -1609,6 +1632,20 @@
 				For Mastodon's implementation of the same idea: <cite><a href="https://docs-p.joinmastodon.org/user/preferences/">Set your preferences</a></cite>, Mastodon documentation — opting out <q>adds a noindex flag to your public profile and status pages</q>, under Preferences → Public Profile → Privacy and reach since 4.2;
 				and <cite><a href="https://nexusofprivacy.net/mastodon-privacy-remember-that-public-and-unlisted-posts-can-be-indexed-by-search-engines/">Mastodon privacy: you can't really opt out of search engine indexing</a></cite>, Nexus of Privacy, on the flag not being federated, so mirrored copies on other servers remain indexable.
 				<a href="#cite-robots-a">&#8617;</a>
+			</li>
+			<li id="ref-finger">
+				<code>finger</code> and the <code>.plan</code> file.
+				<cite><a href="https://en.wikipedia.org/wiki/Finger_(protocol)">Finger (protocol)</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Plan_file">Plan file</a></cite>, English Wikipedia — Les Earnest, the Stanford AI Lab, 1971, and the <code>WHO</code>-command anecdote;
+				<cite><a href="https://www.faqs.org/rfcs/rfc1288.html">RFC 1288, The Finger User Information Protocol</a></cite>, <time datetime="1991-12">December 1991</time>;
+				<cite><a href="https://gunkies.org/wiki/Finger">Finger</a></cite>, Computer History Wiki;
+				<cite><a href="https://hackaday.com/2025/01/30/forgotten-internet-giving-or-getting-the-finger/">Forgotten Internet: Giving (or Getting) The Finger</a></cite>, Hackaday, <time datetime="2025-01-30">January 30th, 2025</time>, for the <code>.plan</code> usage and the Morris-worm decline;
+				and <cite><a href="https://www.connected.app/ports/79">Port 79: Finger — The First Presence Protocol</a></cite>, which makes the <q>early form of microblogging</q> argument directly.
+				For Carmack: <cite><a href="https://garbagecollected.org/2017/10/24/the-carmack-plan/">The Carmack Plan</a></cite>;
+				the archive <cite><a href="https://github.com/oliverbenns/john-carmack-plan">oliverbenns/john-carmack-plan</a></cite>, covering 1996–2010;
+				and the <cite><a href="https://www.bluesnews.com/cgi-bin/finger.pl?id=1&amp;time=20020625173211">Blue's News</a></cite> mirror.
+				<em>Attribution note:</em> <strong>RFC 742</strong> (<time datetime="1977-12">December 1977</time>) is credited to <strong>Ken Harrenstien</strong> rather than to Earnest; some secondary sources confuse the two. Earnest wrote the <em>program</em> in 1971; Harrenstien wrote the first <em>specification</em> six years later.
+				<a href="#cite-finger-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
