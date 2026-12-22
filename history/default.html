@@ -641,6 +641,61 @@
 				2025 is the year the Open Social Web tried to grow up: foundations, nonprofits, trademarks, paid services, and a very visible lesson in what happens when the shared infrastructure runs out of funding.
 			</p>
 			<dl>
+				<dt><time datetime="2025-01-09">January 9th, 2025</time> — <a href="../fedi-on-fire/">Fedi on Fire</a></dt>
+				<dd>
+					<a href="../bio/roni-laukkarinen/">Roni “Rolle” Laukkarinen</a> — the Finnish developer who runs <strong>mementomori.social</strong> and wrote the widely used <strong>Mastodon Bird UI</strong> theme — posts about <strong>Fedi on Fire</strong>, a side project of his from <time datetime="2023-10-25">October 2023</time>: <q>Watch every Mastodon/Fediverse post in real-time — filter the firehose.</q><sup><a id="cite-fedionfire-a" href="#ref-fedionfire">63</a></sup>
+					It was modelled on <strong>firesky.tv</strong>, the equivalent toy for the <a href="../bluesky/">Bluesky</a> firehose.
+					<mark>Within seven hours the project was dead and its author had stopped posting.</mark>
+					<p>
+						<strong>What it actually was.</strong>
+						A single HTML page and a few lines of JavaScript, showing about <strong>fifty public posts at a time</strong> from <code>mastodon.social</code>'s public timeline through Mastodon's documented <strong>Streaming API</strong> — the same feed as <code>mastodon.social/public</code>, which needs no account.
+						No database, no storage, no permalinks, no deleted posts.
+						It did have a filter box, which Laukkarinen later called <q>an oversight that I regret.</q>
+					</p>
+					<p>
+						A very, very small group of people of the Fediverse (something like 0.001%) objected <a href="../fedi-on-fire/">Fedi on Fire</a> and many of them harassed its creator.
+					</p>
+					<p>
+						<strong>What it was accused of being.</strong>
+						At 18:57 UTC, <strong>DJ Sundog</strong> posted: <q>oh good, another "here let me repackage folks' fedi posts without anyone's consent" project.</q>
+						Half an hour later a moderator, <strong>Mx Amber Alex</strong>, told Laukkarinen directly not to <a href="/web-scraping/">scrape</a> people's posts <q>against their will, with no way to opt out</q>, said he had almost <q>DoS[ed] an instance by requesting everything it has</q>, and finished: <q>Get a fucking grip.</q>
+						In the replies: <q>*heavy sigh*</q>; <q>sincerely, FUCK YOU</q>; one server's staff account formally demanding he <q>cease the operations of your firehose</q>; a worry that someone could pipe the feed into a database <q>for AI or basic searches for cops/feds</q>; and <q>chief takin-your-toots officer</q>.
+					</p>
+					<p>
+						<strong>What the record shows about the technical claim.</strong>
+						<mark>Consuming a documented streaming API and storing nothing is not what <q><a href="/web-scraping/">scraping</a></q> means</mark>, and several people said so in the same threads at the time — <q>There was no scraping, nothing done against someone's will, no DoS etc.</q>; another pointed out that anyone may simply run an instance and subscribe to relays, which is how the protocol is designed to work; a third asked why <q>a single line of code</q> opening a public websocket was being treated as an exploit.
+						The one substantive operational complaint is real but smaller than <q>DoS</q>: the feed hit <code>mastodon.social</code>'s rate limits that afternoon, as Laukkarinen himself had joked earlier in his own thread.
+					</p>
+					<p>
+						<mark>But the objection underneath was never really technical.</mark>
+						It (<em>the objection underneath</em>) was about <em>social norms</em>.
+						And, in particular <strong>consent norms</strong> — opt-in or opt-out.
+						Does posting publicly on the Fediverse and the Web constitute consent‽
+						For decades (<a href="../robots-txt/">since the year 1994</a>) the answer has been: <em>yes</em> — opt-out.</mark><sup><a href="#ref-robots">64</a></sup>
+						For most people on the Fediverse, the answer is: <em>yes</em>.
+						But, for a very, very small group of people of the Fediverse felt the answer should be <em>no</em>.
+						Not just for themselves, but even for the vast majority of people on the Fediverse for whom the answer was <em>yes</em>.
+					</p>
+					<p>
+						This is exactly the argument that had been fought over <a href="../bridgy-fed/">Bridgy Fed</a> eleven months earlier, and which the protocol itself does not encode.
+						An opt-out already existed for exactly this — Mastodon's <code>noindex</code> setting — and nobody in the threads invoked it.
+					</p>
+					<p>
+						<strong>What it cost.</strong>
+						At 19:36 UTC Laukkarinen opened an issue on his own repository, retitling it twice — <q>Opt-out or shut down</q>, then <q>Opt-out feature or shut down</q>, then simply <q>The project is shut down</q> — and wrote: <q>I just shut down this project, perhaps permanently. Sorry for all the harm I caused.</q>
+						Three minutes later he pushed the commit <q>Shut down the feed, #8</q>.
+						Asked whether opt-in might work instead, he answered: <q>Opt-in would make this idea stupid and opt-out is not an option for many, so I see no future in this experiment.</q>
+						Two days on he wrote a long closing comment: that there was <q>no database and there never was</q>; that he had been added to a public <q><a href="/web-scraping/">scraper</a></q> list <q>without consent of mine</q>, and asked — pointedly — <q>How do I opt myself out from that list?</q>; that he had received <q>too many vilifying comments</q>, and that when he reported abuse under his own server's rules, people told him it was justified.
+						<mark>He wrote that the episode <q>has caused me a mental breakdown</q>, and put <strong>Mastodon Bird UI</strong>, <strong>FediAlgo</strong> and the rest of his Fediverse work on pause.</mark>
+						He also wrote <q>I made a mistake and I'm sorry</q>, <q>I hope the case is closed about this</q>, and <q>I love you all.</q>
+						The issue was locked and left open. The repository was archived on <time datetime="2026-10-17">October 17th, 2026</time>.
+					</p>
+					<p>
+						<mark>He came back.</mark>
+						He was posting again by <time datetime="2025-03">March 2025</time>, shipped Mastodon Bird UI support for Mastodon 4.6 in <time datetime="2025-12-07">December 2025</time> and a 4.0.0 release in <time datetime="2026-06">June 2026</time>, and still runs mementomori.social.
+						<mark>That is the exception rather than the rule, and it is why this entry is here rather than in a footnote: the usual ending is the one where the person does not come back.</mark>
+					</p>
+				</dd>
 				<dt><time datetime="2025-01-13">January 13th, 2025</time> — Mastodon moves to a nonprofit</dt>
 				<dd>
 					Mastodon announces it will transfer its name, copyrights and other assets to a new nonprofit, <q>so no single person controls it.</q>
@@ -932,6 +987,12 @@
 				First, much of it happens in followers-only posts and DMs, <em>where only the target can see it</em> — so it is largely unfalsifiable in both directions.
 				Second, the people targeted are sometimes also accused of real things, and the <a href="../firefish/">Firefish</a> case shows how quickly those two questions become impossible to separate.
 				Third, <q>people were cruel to a developer</q> and <q>a developer was criticised and did not like it</q> look identical from outside, and both get claimed.
+				<mark>Admins describe it as an ambient condition rather than an event.</mark>
+				<a href="../bio/roni-laukkarinen/">Roni “Rolle” Laukkarinen</a> listed what makes him anxious as an administrator on <time datetime="2025-01-03">January 3rd, 2025</time> — <q>The Fediverse makes me anxious sometimes.</q><sup><a href="#ref-devharassment">62</a></sup>
+				Top of his list: people who, rather than disagree, will report or pile on <q>or even start a hateful campaign for it</q>.
+				<mark>His own calibration is worth keeping, because it is the opposite of the way this subject is usually argued:</mark> <q>It's not daily or often times even monthly, but it happens.</q> — and <q>I'm glad we mostly get along though.</q>
+				<mark>Six days later it happened to him.</mark>
+				See <a href="../fedi-on-fire/">Fedi on Fire</a> — the best-documented single instance of this pattern anywhere in this time-line, because all of it happened in public and all of it is still readable.<sup><a href="#ref-fedionfire">63</a></sup>
 				<mark>What is not in doubt is the net effect: the Open Social Web keeps losing the people who build it, and it is not mainly losing them to competitors.</mark>
 				For scale beyond this network: a 2024 survey of open-source maintainers found <strong>35%</strong> had experienced harassment or toxic interactions over their work, and <strong>60%</strong> had quit or considered quitting.
 			</dd>
@@ -960,7 +1021,7 @@
 					<em>Mechanism</em>: robots.txt governs crawlers that <em>fetch</em> documents, whereas ActivityPub <em>pushes</em> posts to subscribers — though that distinction does not cover a reader like Fedi on Fire, which was fetching.
 					<em>Expectation</em>: a blog post is a publication, while a post to two hundred followers feels like speech, and the Fediverse was built largely by people for whom that difference is the whole point.
 					<em>Scale</em>: since 2023 the entire Web has been re-litigating whether opt-out is adequate against AI crawling, so the Fediverse is not an outlier in asking the question — it is early.
-					<mark>What is hard to defend is treating the thirty-year-old default as self-evidently illegitimate, or calling a documented API read <q>scraping</q>, when the disagreement is really about a norm the protocol does not encode and never has.</mark>
+					<mark>What is hard to defend is treating the thirty-year-old default as self-evidently illegitimate, or calling a documented API read <q><a href="/web-scraping/">scraping</a></q>, when the disagreement is really about a norm the protocol does not encode and never has.</mark>
 				</p>
 			</dd>
 			<dt><a href="../bio/christine-lemmer-webber/">Is Bluesky decentralized?</a> <span>(<time datetime="2024">2024</time>–)</span></dt>
@@ -1001,6 +1062,7 @@
 			<li><a href="../nostr/">Nostr</a></li>
 			<li><a href="../farcaster/">Farcaster</a></li>
 			<li><a href="../secure-scuttlebutt/">Secure Scuttlebutt</a></li>
+			<li><a href="/web-scraping/">Web Scraping</a></li>
 		</ul>
 	</section>
 	<section>
@@ -1518,11 +1580,35 @@
 				<cite><a href="https://privacy.thenexus.today/start-making-the-fediverse-less-toxic/">5 things white people can do to start making the fediverse less toxic for Black people</a></cite>;
 				<cite><a href="https://techcrunch.com/2024/02/14/bluesky-and-mastodon-users-are-having-a-fight-that-could-shape-the-next-generation-of-social-media">Bluesky and Mastodon users are having a fight that could shape the next generation of social media</a></cite>, TechCrunch, <time datetime="2024-02-14">February 14th, 2024</time>, and the GitHub issue <cite>Opt-out is a terrible default and should be reconsidered</cite>, for the Bridgy Fed abuse;
 				and <cite><a href="https://www.theregister.com/2025/11/19/mastodon_ceo_steps_down/">Mastodon CEO steps down with €1M payout and a deep sigh</a></cite>, The Register, <time datetime="2025-11-19">November 19th, 2025</time>, for Rochko's burnout, the <q>particularly difficult interaction</q> and the payment.
+				Roni <q>Rolle</q> Laukkarinen's admin post is <a href="https://mementomori.social/@rolle/113765131985710494">mementomori.social/@rolle/113765131985710494</a>, <code>created_at</code> <strong>2025-01-03T15:29:11.644Z</strong>, read through the Mastodon API.
+				<em>Note:</em> that post is <strong>general</strong> — it names no person, no instance and no incident, and it is quoted here only as an administrator's description of the ambient risk, not as evidence of any particular attack on him.
 				The maintainer-survey figures are from the 2024 <strong>Tidelift</strong> open-source maintainer survey, <em>not read directly; via reporting</em>, including <cite><a href="https://www.theregister.com/software/2025/02/16/open-source-maintainers-are-feeling-the-squeeze/">Open source maintainers are feeling the squeeze</a></cite>.
 				<strong>A warning about this whole subject.</strong>
 				Almost every source here is an essay, a personal account or one party's blog; there is no systematic data on the Fediverse specifically, and several of the incidents have a second side that is equally sincerely held.
 				This page names <em>no</em> alleged harassers, because none of the available sourcing would support it.
 				<a href="#cite-devharassment-a">&#8617;</a>
+			</li>
+			<li id="ref-fedionfire">
+				Fedi on Fire.
+				The repository <cite><a href="https://github.com/rollecode/fedionfire">rollecode/fedionfire</a></cite> — created <time datetime="2023-10-25">October 25th, 2023</time>, PHP, archived by its owner <time datetime="2026-10-17">October 17th, 2026</time>, described as <q>Watch every Mastodon/Fediverse post in real-time — filter the firehose</q> and credited to <q>fedistream gist by Jackson Palmer, inspired by firesky.tv and mastodon-firehose</q>;
+				and <cite><a href="https://github.com/rollecode/fedionfire/issues/8">The project is shut down · Issue #8</a></cite>, opened <time datetime="2025-01-09">2025-01-09T19:36:00Z</time>, retitled twice, locked, never closed, 3 comments — the source of every quotation attributed to Laukkarinen here, including the <q>mental breakdown</q>, the pause, the apology and the Streaming API rebuttal.
+				The posts: <a href="https://mementomori.social/@rolle/113798481233635051">Laukkarinen's announcement</a>, 2025-01-09T12:50:20.779Z (28 replies, 91 boosts, 146 favourites);
+				<a href="https://fedi.reclaim.technology/notice/ApulcnmWpoKrHqTvuK">DJ Sundog's post</a>, 2025-01-09T18:57:25Z (8 replies, 11 boosts, 23 favourites), and its reply thread;
+				and <a href="https://eldritch.cafe/@amberage/113800049134625072">Mx Amber Alex's reply</a>, 2025-01-09T19:29:05.048Z.
+				All read through the servers' APIs.
+				<strong>On fairness.</strong> The critics quoted here are named because they argued publicly and substantively under their own handles; the purely abusive replies are quoted <em>without</em> attribution, consistent with this page naming no alleged harassers.
+				<strong>On the technical question.</strong> That Fedi on Fire used Mastodon's documented Streaming API, held no database and showed the same public feed as a logged-out web page is established by the repository, by the <a href="https://docs.joinmastodon.org/methods/streaming/">Streaming API documentation</a> Laukkarinen cites, and by contemporaneous replies from third parties. <mark>Whether re-presenting public posts without consent is acceptable is a separate question, on which this page takes no side.</mark>
+				<strong>Coverage caveat.</strong> The reply thread on Laukkarinen's announcement runs past 267,000 characters and only part was read verbatim; the middle of it is unread.
+				<a href="#cite-fedionfire-a">&#8617;</a>
+			</li>
+			<li id="ref-robots">
+				robots.txt and the Web's opt-out default.
+				<cite><a href="https://www.rfc-editor.org/info/rfc9309/">RFC 9309: Robots Exclusion Protocol</a></cite>, Proposed Standard, <time datetime="2022-09">September 2022</time>, by M. Koster, G. Illyes, H. Zeller and L. Sassman — its abstract: <q>This document specifies and extends the "Robots Exclusion Protocol" method originally defined by Martijn Koster in 1994.</q>
+				<cite><a href="https://en.wikipedia.org/wiki/Robots.txt">Robots.txt</a></cite>, English Wikipedia, for the <time datetime="1994-02">February 1994</time> <code>www-talk</code> proposal while Koster was at Nexor, and for Google's July 2019 move to standardise it.
+				<em>Note:</em> the pre-publication drafts <code>draft-koster-rep-00</code> and <code>-12</code> say <q>1996</q> rather than 1994; the published RFC says 1994, and that is what this page uses.
+				For Mastodon's implementation of the same idea: <cite><a href="https://docs-p.joinmastodon.org/user/preferences/">Set your preferences</a></cite>, Mastodon documentation — opting out <q>adds a noindex flag to your public profile and status pages</q>, under Preferences → Public Profile → Privacy and reach since 4.2;
+				and <cite><a href="https://nexusofprivacy.net/mastodon-privacy-remember-that-public-and-unlisted-posts-can-be-indexed-by-search-engines/">Mastodon privacy: you can't really opt out of search engine indexing</a></cite>, Nexus of Privacy, on the flag not being federated, so mirrored copies on other servers remain indexable.
+				<a href="#cite-robots-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
