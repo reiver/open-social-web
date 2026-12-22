@@ -127,6 +127,32 @@
 						<em>How it ended, mostly.</em> The <strong>Morris worm</strong> of <time datetime="1988-11">November 1988</time> spread partly through a hole in the finger daemon, and finger was switched off across the Internet soon afterwards — <mark>the first time the Open Social Web's ancestors learned that a service which answers questions about people from strangers is also an attack surface.</mark>
 					</p>
 				</dd>
+				<dt><time datetime="1975">1975</time> — <a href="../mailing-list/">mailing lists</a></dt>
+				<dd>
+					<strong>MsgGroup</strong>, created by <strong><a href="../bio/steve-walker/">Steve Walker</a></strong>, is the first mailing list on the ARPANET.<sup><a id="cite-mailinglists-a" href="#ref-mailinglists">66</a></sup>
+					<strong><a href="../bio/einar-stefferud/">Einar Stefferud</a></strong> soon took over as moderator, <q>as the list was not automated at first</q> — which is to say the first piece of social software on the Internet was a person, by hand.
+					<mark>And the first list to get big was not a work list.</mark>
+					<strong>SF-LOVERS</strong>, about science fiction, became <q>the most popular unofficial early list</q>, and grew until its moderators were overwhelmed by subscription requests they had to service by hand-editing an aliases file.
+					<p>
+						Automation followed. <strong>LISTSERV</strong>, the first mailing-list management software, arrived on <strong>BITNET</strong> in the mid-1980s — developed from <time datetime="1984">1984</time>, generally dated <time datetime="1986">1986</time>.
+						<strong>Majordomo</strong> followed on the Internet proper in <time datetime="1992-06">June 1992</time>: <strong><a href="../bio/brent-chapman/">Brent Chapman</a></strong> wrote it for <strong>SAGE</strong>, a USENIX group, in about twenty hours and six hundred lines of Perl, modelled directly on LISTSERV.
+					</p>
+					<p>
+						<mark>Mailing lists are the most-used social medium in this entire time-line, and the one the Open Social Web learned the most from without often saying so.</mark>
+						Identity is <code>user@domain</code> — the shape <a href="/finger-protocol/">finger</a> established, that <a href="../webfinger/">WebFinger</a> would re-establish, and that every Fediverse handle still uses.
+						Anyone could run a list server, and they federated by the simple fact of speaking the same protocol.
+						A list owner was an <a href="../mastodon/">instance admin</a> in every meaningful respect — they set the rules, admitted and removed people, and absorbed the abuse for doing it.
+						Lists that disagreed <strong>split</strong>, which is a fork and a defederation at the same time.
+						And the archives were public by default.
+					</p>
+					<p>
+						<mark>It also supplies the standing argument against the whole project, which is why it comes up in every one of these debates.</mark>
+						E-mail is the proof that an open, federated, nobody-owns-it protocol can win completely — and then the proof of what happens next.
+						Spam arrived, filtering became an arms race only large operators could afford to run, and the network consolidated into a handful of providers who now decide in practice whose mail is deliverable.
+						Small mail servers do defederate and get defederated, constantly and silently.
+						<mark>Whether the <a href="../fediverse/">Fediverse</a> and the <a href="../atmosphere/">ATmosphere</a> are heading the same way is, underneath the particulars, what most of the arguments later on this page are really about.</mark>
+					</p>
+				</dd>
 				<dt><time datetime="1978-02-16">February 16th, 1978</time> — <a href="../bbs/">CBBS</a>, the first bulletin board system</dt>
 				<dd>
 					<strong><a href="../bio/ward-christensen/">Ward Christensen</a></strong> and <strong><a href="../bio/randy-suess/">Randy Suess</a></strong> put a microcomputer and a modem on a telephone line in Chicago and let strangers dial in and leave messages for one another.<sup><a id="cite-bbs-a" href="#ref-bbs">56</a></sup>
@@ -481,8 +507,14 @@
 					What it turned out to be is a live-conversation and conferencing platform <em>for</em> the Fediverse — an audience watches and listens live, and can be invited up onto the stage with the speakers.
 					<mark>Crucially, it has no accounts of its own</mark> — you sign in with an existing <a href="../mastodon/">Mastodon</a>, <a href="../pixelfed/">Pixelfed</a>, <a href="../misskey/">Misskey</a> or <a href="../peertube/">PeerTube</a> account.
 					Built from <strong>LittleApe</strong> (front-end), <strong>LogJam</strong> (back-end) and <strong>GoldGorilla</strong> (the video SFU), and licensed <strong>AGPL</strong>.
-					<a href="../fedicon/">FediCon</a>'s speaker pages credit GreatApe to both Krempeaux and <strong><a href="../bio/chris-trottier/">Chris Trottier</a></strong> — the same pairing as <a href="../spacehost/">SpaceHost</a>.<sup><a id="cite-fediconsite-a" href="#ref-fediconsite">59</a></sup>
 					It is an early instance of a pattern that matters a great deal later: <em>an application that uses the Open Social Web for identity, rather than being a social network itself.</em>
+					<p>
+						<strong>Who built it.</strong>
+						GreatApe was founded by <strong>Charles Iliya Krempeaux</strong> and <strong><a href="../bio/massoud-seifi/">Massoud Seifi</a></strong>.<sup><a href="#ref-author">58</a></sup>
+						Seifi is the recurring name in this corner of the time-line rather than the visible one — co-founder of <a href="../spacehost/">SpaceHost</a> with Krempeaux and <strong><a href="../bio/chris-trottier/">Chris Trottier</a></strong>, of GreatApe with Krempeaux, and later of <a href="../crowdbucks/">CrowdBucks</a> with Krempeaux again.
+						<mark>Much of this history is written as though projects were built by their most visible person. They were not.</mark>
+						Others who worked on GreatApe: <strong>Atanaz Ostovar</strong>, <strong>Benyamin Azarkhazin</strong>, <strong>Chet Earl Woodside</strong>, Chris Trottier, <strong>Farzaneh Amini</strong>, <strong>Meysam Mousavi</strong>, <strong>Muhammad Zaid Ali</strong>, <strong>Nariman Movaffaghi</strong>, <strong>Nastaran Ahmadi Bonakdar</strong>, <strong>Sal Rahman</strong> and <strong>Sepideh Farsi</strong>.
+					</p>
 					It then went quiet in public for two and a half years — see <time datetime="2025-05-21">May 2025</time>.
 				</dd>
 				<dt><time datetime="2022-12">December 2022</time> — Jack Dorsey funds Nostr</dt>
@@ -838,7 +870,7 @@
 				</dd>
 				<dt><time datetime="2025-08-01">August 1st–2nd, 2025</time> — <a href="../fedicon/">FediCon</a>, Vancouver</dt>
 				<dd>
-					<mark>The first <strong>FediCon</strong></mark> — <q>A Canadian conference for decentralized social networks and the social web</q> — founded and organized by <strong>Charles Iliya Krempeaux</strong>, the author of this page.<sup><a href="#ref-fediconsite">59</a></sup>
+					<mark>The first <strong>FediCon</strong></mark> — <q>A Canadian conference for decentralized social networks and the social web</q> — founded and organized by <strong>Charles Iliya Krempeaux</strong>, the author of this page.<sup><a id="cite-fediconsite-a" href="#ref-fediconsite">59</a></sup>
 					A <strong>stand-alone, two-day</strong> event at <strong>UBC Robson Square</strong>, 800 Robson Street, Vancouver, in Theatre C300: <q>a selection of curated speakers, lightning talks &amp; demos about apps, protocol features.</q>
 					Krempeaux funded much of it personally and kept ticket prices deliberately low; <a href="../connected-places/">Fediverse Report</a> also credits <strong>Crissy Kuchisabishii Geco</strong>, <strong>Sal Rahman</strong> and <strong><a href="../bio/anuj-ahooja/">Anuj Ahooja</a></strong> as part of the organizing effort.<sup><a id="cite-fedicon-a" href="#ref-fedicon">41</a></sup>
 					<mark>The programme is a good snapshot of who the Open Social Web actually was in 2025.</mark>
@@ -1546,6 +1578,8 @@
 				<strong>Primary information supplied by the author of this page</strong>, Charles Iliya Krempeaux, who was directly involved in the projects concerned.
 				<strong><a href="../spacehost/">SpaceHost</a></strong> was founded by Charles Iliya Krempeaux, Chris Trottier and Massoud Seifi, and <strong>has shut down</strong>.
 				<strong><a href="../crowdbucks/">CrowdBucks</a></strong> was founded by Massoud Seifi and Charles Iliya Krempeaux.
+				<strong><a href="../greatape/">GreatApe</a></strong> was founded by Charles Iliya Krempeaux and Massoud Seifi, and worked on by Atanaz Ostovar, Benyamin Azarkhazin, Chet Earl Woodside, Chris Trottier, Farzaneh Amini, Meysam Mousavi, Muhammad Zaid Ali, Nariman Movaffaghi, Nastaran Ahmadi Bonakdar, Sal Rahman and Sepideh Farsi.
+				<em>Correction:</em> this page previously inferred GreatApe's authorship from the <q>Recognized For</q> credits on <a href="../fedicon/">FediCon</a>'s speaker cards, and got it wrong — those cards list people associated with a project, not the people who founded it.
 				<strong><a href="../fedicon/">FediCon</a></strong> was founded and is organized by Charles Iliya Krempeaux; FediCon 2025 was the first, and stand-alone; FediCon 2026 was the second, and a track of FOSSY 2026.
 				FediCon 2026 ran <strong>August 7th–8th, 2026</strong>; FOSSY 2026 ran <strong>August 6th–9th, 2026</strong>.
 				Recordings of the FediCon 2026 talks are not yet posted.
@@ -1646,6 +1680,17 @@
 				and the <cite><a href="https://www.bluesnews.com/cgi-bin/finger.pl?id=1&amp;time=20020625173211">Blue's News</a></cite> mirror.
 				<em>Attribution note:</em> <strong>RFC 742</strong> (<time datetime="1977-12">December 1977</time>) is credited to <strong>Ken Harrenstien</strong> rather than to Earnest; some secondary sources confuse the two. Earnest wrote the <em>program</em> in 1971; Harrenstien wrote the first <em>specification</em> six years later.
 				<a href="#cite-finger-a">&#8617;</a>
+			</li>
+			<li id="ref-mailinglists">
+				Mailing lists.
+				<cite><a href="https://cs.gordon.edu/courses/cs104/lectures/internet/HIT.html">Hobbes' Internet Timeline</a></cite> — <q>First ARPANET mailing list, MsgGroup, is created by Steve Walker. Einar Stefferud soon took over as moderator as the list was not automated at first.</q>, and SF-LOVERS as <q>the most popular unofficial early list</q>;
+				<cite><a href="https://buttondown.com/blog/email-exploders">Should we bring back email exploders?</a></cite>, for Walker's 1975 proposal and the hand-edited aliases file;
+				<cite><a href="https://www.computerworld.com/article/1552589/timeline-the-evolution-of-online-communities.html">Timeline: The evolution of online communities</a></cite>, Computerworld, which hedges that <q>MSGGROUP, launched in 1975, may have been the first</q> and dates LISTSERV to 1986;
+				<cite><a href="https://en.wikipedia.org/wiki/LISTSERV">LISTSERV</a></cite>, English Wikipedia, which gives the BITNET-era version as 1984–1986;
+				and <cite><a href="https://www.livinginternet.com/l/lji.htm">Majordomo History</a></cite>, Living Internet, plus <cite><a href="https://en.wikipedia.org/wiki/Majordomo_(software)">Majordomo (software)</a></cite> — Brent Chapman, SAGE, <q>about 20 hours</q>, <q>about 600 lines of code in the Perl language</q>, deployed June 1992, modelled on LISTSERV.
+				<em>Not established here:</em> LISTSERV's author is commonly given as Éric Thomas, but no source in this research confirmed it, so the name is left out; the same goes for GNU Mailman's history and the eGroups / Yahoo! Groups story, including its 2020 shutdown.
+				<strong>On the last paragraph.</strong> The <q>e-mail got centralised</q> argument is drawn from long-running practitioner discussion rather than from a study — small-operator deliverability to the large providers, filtering as an arms race, and the observation that <q>email servers already defederate all the time</q>. It is stated here as the standing argument it is, not as a measured finding.
+				<a href="#cite-mailinglists-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
