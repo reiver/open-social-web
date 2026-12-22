@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" vocab="https://schema.org/" typeof="TechArticle" class="article">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="/text-readability/readmode.css" />
+<title>Open Social Web History</title>
+<meta name="author" content="Charles Iliya Krempeaux" />
+<meta name="category" content="activitypub" />
+<meta name="category" content="activitystreams" />
+<meta name="category" content="atmosphere" />
+<meta name="category" content="atproto" />
+<meta name="category" content="bbs" />
+<meta name="category" content="blacksky" />
+<meta name="category" content="bluesky" />
+<meta name="category" content="diaspora" />
+<meta name="category" content="farcaster" />
+<meta name="category" content="fedicon" />
+<meta name="category" content="fediverse" />
+<meta name="category" content="fidonet" />
+<meta name="category" content="history" />
+<meta name="category" content="identica" />
+<meta name="category" content="mastodon" />
+<meta name="category" content="misskey" />
+<meta name="category" content="nostr" />
+<meta name="category" content="open social web" />
+<meta name="category" content="ostatus" />
+<meta name="category" content="peertube" />
+<meta name="category" content="pixelfed" />
+<meta name="category" content="pleroma" />
+<meta name="category" content="social web" />
+<meta name="category" content="statusnet" />
+<meta name="category" content="timeline" />
+<meta name="category" content="usenet" />
+</head>
+<body>
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+	<ol>
+		<li><a href="/">Home</a></li>
+		<li><a href="../">Open Social Web</a></li>
+		<li><a href="./" aria-current="page">History</a></li>
+	</ol>
+</nav>
+
+<main>
+<article>
+	<header>
+		<hgroup>
+			<h1 property="headline">Open Social Web History</h1>
+			<p>
+				a time-line of the decentralized social web — its protocols, its software, its people, its money, and its fights
+			</p>
+		</hgroup>
+		<p>
+			by <a href="https://reiver.link/">Charles Iliya Krempeaux</a>
+		</p>
+	</header>
+	<p>
+		This is a history of the <a href="../">Open Social Web</a> — the <a href="../fediverse/">Fediverse</a>, the <a href="../atmosphere/">ATmosphere</a>, <a href="../nostr/">Nostr</a>, and everything that led up to them.
+	</p>
+	<p>
+		<mark>The <strong>Open Social Web</strong> did not begin in <time datetime="2016">2016</time> with <a href="../mastodon/">Mastodon</a>, and it did not begin in <time datetime="2008">2008</time> with <a href="../identica/">Identi.ca</a> either.
+		It is the latest turn of an argument the Internet has been having with itself since the 1970s — about whether the places people talk to each other should be owned by anybody.</mark>
+	</p>
+	<p>
+		This page is mostly a <strong>time-line</strong>.
+		Each entry is short, and links to a page with more.
+	</p>
+	<section>
+		<h1>How To Read This</h1>
+		<p>
+			A few notes before the time-line itself.
+		</p>
+		<dl>
+			<dt>Dates are given as precisely as the sources allow.</dt>
+			<dd>
+				Where a source gives a day, there is a day.
+				Where the best available source gives only a month or a year, there is only a month or a year.
+				This is deliberate — a <em>false</em> precision would be worse than none.
+			</dd>
+			<dt>Where sources disagree, this page says so.</dt>
+			<dd>
+				A surprising amount of this history is badly recorded.
+				Projects rename themselves, blogs go offline, and the people who were there remember different years.
+				Entries that rest on contested or thin evidence are marked.
+			</dd>
+			<dt>Software has several birthdays.</dt>
+			<dd>
+				First commit, first release, first stable release, first federation, and first time anybody noticed are five different dates, and they can be years apart.
+				This page generally uses the <strong>first public release</strong>, and names the others when they matter.
+			</dd>
+			<dt>The controversies are in the time-line, not quarantined from it.</dt>
+			<dd>
+				The fights are not a footnote to this history.
+				Several of them <em>are</em> the history — they are how the network decided what it was going to be.
+				There is a <a href="#controversies">summary of the contentious topics</a> after the time-line, but each one also appears on the date it happened.
+			</dd>
+		</dl>
+	</section>
+	<section>
+		<h1>Time-Line</h1>
+		<section>
+			<h1>Before The Fediverse (1978–2007)</h1>
+			<p>
+				Everything in this era predates the word <em>fediverse</em>, and most of it predates the idea of a <em>social network</em> as a product.
+				But every piece of it shows up later: the privately owned public room, the store-and-forward gossip, the identity-you-own, the machine-readable relationship, the permission handshake.
+			</p>
+			<dl>
+				<dt><time datetime="1978-02-16">February 16th, 1978</time> — <a href="../bbs/">CBBS</a>, the first bulletin board system</dt>
+				<dd>
+					<strong>Ward Christensen</strong> and <strong>Randy Suess</strong> put a microcomputer and a modem on a telephone line in Chicago and let strangers dial in and leave messages for one another.<sup><a id="cite-bbs-a" href="#ref-bbs">56</a></sup>
+					They wrote it up as <cite>Hobbyist Computerized Bulletin Board</cite> in <cite>Byte</cite> in November 1978, and the pattern spread to tens of thousands of imitators.
+					<mark>A <strong><abbr title="bulletin board system">BBS</abbr></strong> is the nearest ancestor the Open Social Web has.</mark>
+					One machine, owned by one person — the <strong>sysop</strong> — who paid for it, wrote its rules, decided who got an account and who got thrown off, and gave the place a character.
+					<mark>That is an <a href="../mastodon/">instance</a>, thirty-eight years early.</mark>
+					What a BBS did not yet have was anybody to talk to beyond the people dialling that one phone number.
+				</dd>
+				<dt><time datetime="1980">1980</time> — <a href="../usenet/">Usenet</a></dt>
+				<dd>
+					Conceived in <time datetime="1979">1979</time> by Tom Truscott and Jim Ellis, and running between Duke and UNC the following year.
+					No central server; every participating machine carries a copy of a newsgroup and passes it on.
+					<mark>Where a BBS was a <em>place</em>, Usenet was a <em>flow</em></mark> — the same conversation readable from any of thousands of machines, which is the ActivityPub inbox-and-outbox model assembled out of nightly modem calls.
+					Nearly every structural problem the Fediverse would rediscover — spam, moderation without an owner, server operators cutting each other off, the September that never ended — Usenet had first.
+				</dd>
+				<dt><time datetime="1984">1984</time> — <a href="../fidonet/">FidoNet</a></dt>
+				<dd>
+					<strong>Tom Jennings</strong> writes the <strong>Fido</strong> BBS software, and then wires the boards together.<sup><a id="cite-fidonet-a" href="#ref-fidonet">57</a></sup>
+					Each board becomes a <strong>node</strong> with an address of the form <code>zone:net/node</code> — Jennings himself was node 1 — listed in a shared, human-maintained <strong>nodelist</strong>.
+					Once a night, in a window later formalised as <strong>Zone Mail Hour</strong>, the nodes telephoned each other and swapped mail.
+					<mark>Store-and-forward federation between independently owned servers, paid for in long-distance call charges, in 1984.</mark>
+					Roughly 30 nodes by August 1984, a few hundred by early 1985, and somewhere between twenty and forty thousand at its peak in the 1990s.
+					<em>Dates contested:</em> the Fido software is variously dated 1983 and early 1984, with the first public FidoNet release in June 1984.
+				</dd>
+				<dt><time datetime="1986">1986</time> — EchoMail</dt>
+				<dd>
+					<strong>Jeff Rush</strong>, in Dallas, adds <strong>EchoMail</strong> to FidoNet — not private mail passed between two people, but <em>public conversations replicated onto every node that chooses to carry them</em>.<sup><a href="#ref-fidonet">57</a></sup>
+					<mark>This, not the nodelist, is the actual invention.</mark>
+					A thread you read on your local board, posted to by somebody whose board you have never dialled, running on a machine whose owner you could not name — and every sysop free to carry an echo or to refuse it.
+					<mark>Carrying, and declining to carry, is <a href="../fediblock/">defederation</a> under an older name.</mark>
+					<em>Date contested:</em> sources give 1985, February 1986, and 1987.
+				</dd>
+				<dt><time datetime="1994">1994</time>–<time datetime="2000">2000</time> — the mass Internet absorbs the BBS world</dt>
+				<dd>
+					Commercial Internet access arrives, the Web arrives, and inside about five years the BBS scene is gone — its users, its sysops and its habits poured into the mass Internet.
+					<mark>In spirit the early mass Internet <em>is</em> the BBS world's successor</mark>: an enormous number of small, independently run, differently governed places, found by link and by word of mouth, each one with an owner you could name and write to.
+					What did not survive the move was <strong>the federation</strong>.
+					FidoNet's boards talked to each other; the websites that replaced them did not, and the platforms that replaced <em>those</em> made a business of not talking to each other.
+					<mark>Nearly everything in the rest of this time-line is an attempt to win that property back</mark> — and, from 2008 onward, to win it back without requiring every operator to dial every other operator at a fixed hour each night.
+				</dd>
+				<dt><time datetime="2000">2000</time> — <a href="../foaf/">FOAF</a></dt>
+				<dd>
+					<strong>Friend of a Friend</strong> — an RDF vocabulary for describing people and the links between them, so that a social graph could live in files on the open Web instead of inside one company's database.
+					The <em>semantic web</em> answer to social networking.
+					It did not win, but the ambition is the same one <a href="../activitystreams/">ActivityStreams</a> would inherit.
+				</dd>
+				<dt><time datetime="2003">2003</time> — <a href="../xfn/">XFN</a>, and then <a href="../microformats/">microformats</a></dt>
+				<dd>
+					<strong>Tantek Çelik</strong>, <strong>Matt Mullenweg</strong> and <strong>Eric Meyer</strong> introduce <strong>XFN</strong> (the XHTML Friends Network) — relationships expressed as attributes on the links in your blogroll.<sup><a id="cite-indieweb-a" href="#ref-indieweb">6</a></sup>
+					<strong>XFN 1.1</strong>, in <time datetime="2004">2004</time>, adds <code>rel="me"</code>, which is still the identity primitive the <a href="../indieweb/">IndieWeb</a> is built on, and which <a href="../mastodon/">Mastodon</a> still uses for profile-link verification today.
+					In <time datetime="2004-02">February 2004</time>, Çelik and <strong>Kevin Marks</strong> coin the word <strong>microformats</strong>.
+				</dd>
+				<dt><time datetime="2005">2005</time> — <a href="../openid/">OpenID</a></dt>
+				<dd>
+					<q>A protocol for using a web address as an identity to sign-in to websites.</q><sup><a href="#ref-indieweb">6</a></sup>
+					The first serious attempt at <strong>decentralized identity</strong> for ordinary people.
+					It was largely abandoned — the IndieWeb replaced it with web sign-in and <strong>IndieAuth</strong> — but the idea it was reaching for is exactly what <a href="../did-plc/">DID-PLC</a> and <code>did:web</code> are reaching for now.
+				</dd>
+				<dt><time datetime="2007">2007</time> — <a href="../oauth/">OAuth</a> and <a href="../opensocial/">OpenSocial</a></dt>
+				<dd>
+					<strong>OAuth</strong> gave one site permission to act on another on your behalf, without handing over your password.
+					<strong>OpenSocial</strong>, pushed by Google, tried to standardize social APIs across the walled gardens — people, friends, activities, persistence.<sup><a href="#ref-indieweb">6</a></sup>
+					OAuth survived and is load-bearing everywhere.
+					OpenSocial did not: a standard between walled gardens turns out to be a standard nobody has an incentive to keep.
+				</dd>
+				<dt><time datetime="2007-12">December 2007</time> — the <a href="../diso/">DiSo Project</a></dt>
+				<dd>
+					<q>An initiative to facilitate the creation of open, non-proprietary and interoperable building blocks for the decentralized social web.</q><sup><a id="cite-diso-a" href="#ref-diso">7</a></sup>
+					Mostly WordPress plugins, built on microformats plus OpenID and OAuth.
+					Its archive runs to <time datetime="2010-02">February 2010</time>.
+					It is the first project to state the goal of the Open Social Web in roughly the words still used for it.
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>The First Federated Social Networks (2008–2012)</h1>
+			<p>
+				This is when it actually happens: server software that an ordinary person could install, that talked to <em>other people's installations</em>, carrying short public posts.
+			</p>
+			<dl>
+				<dt><time datetime="2008-05-18">May 18th, 2008</time> — <a href="../identica/">the first post on the Fediverse</a></dt>
+				<dd>
+					<strong><a href="../evan-prodromou/">Evan Prodromou</a></strong> posts <q>This is my first post.</q> on <a href="../identica/">Identi.ca</a>.
+					It is <code>identi.ca/notice/1</code>.<sup><a id="cite-evan-a" href="#ref-evan">1</a></sup>
+					(<em>Evan</em> is short for <strong>Evangelo</strong>. Both forms appear throughout the record — sometimes on the same page — and both are correct.<sup><a href="#ref-author">58</a></sup>
+					This page uses <em>Evan</em>, the form he publishes under.)
+					<mark>This is, as best anyone can establish, <strong>the first post on the Fediverse</strong>.</mark>
+					Prodromou has marked the anniversary publicly more than once — <q>Fifteen years ago tomorrow I published the first …</q> in <time datetime="2023">2023</time>, and <q>Sixteen years ago tomorrow …</q> in <time datetime="2024">2024</time> — and both resolve to this date.
+				</dd>
+				<dt><time datetime="2008-07-02">July 2nd, 2008</time> — Identi.ca opens to the public</dt>
+				<dd>
+					Over <strong>8,000 registrations and 19,000 updates in the first 24 hours</strong>.<sup><a id="cite-identica-a" href="#ref-identica">2</a></sup>
+					It ran on <strong><a href="../laconica/">Laconica</a></strong> — a name alluding to Spartan terseness — and federated with <strong><a href="../openmicroblogging/">OpenMicroBlogging</a></strong>, a protocol that <q>could handle only basic plaintext exchanges.</q><sup><a id="cite-omb-a" href="#ref-omb">4</a></sup>
+					Prodromou's own account: <q>I started StatusNet in May of 2008 and launched Identi.ca in July of 2008.</q><sup><a id="cite-fosdem10-a" href="#ref-fosdem10">3</a></sup>
+				</dd>
+				<dt><time datetime="2009-08-28">August 28th, 2009</time> — Laconica becomes <a href="../statusnet/">StatusNet</a></dt>
+				<dd>
+					Renamed at version 0.8.1; the company behind it was renamed from <strong>Control Yourself</strong> to <strong>StatusNet Inc.</strong><sup><a href="#ref-omb">4</a></sup>
+				</dd>
+				<dt><time datetime="2010-03-03">March 3rd, 2010</time> — <a href="../ostatus/">OStatus</a> replaces OpenMicroBlogging</dt>
+				<dd>
+					StatusNet 0.9.0 ships <strong>OStatus</strong>, which covered far more event types and was assembled from existing Web technologies — <a href="../websub/">PubSubHubbub</a>, <a href="../activitystreams/">Activity Streams 1.0</a>, Salmon, <a href="../webfinger/">WebFinger</a>.<sup><a href="#ref-omb">4</a></sup>
+					<mark>This is the network the word <em>fediverse</em> was originally coined to describe.</mark>
+				</dd>
+				<dt><time datetime="2010-04">April 2010</time> — the <a href="../diaspora/">Diaspora</a> Kickstarter</dt>
+				<dd>
+					Four NYU students raise <strong>over $200,000 from more than 6,000 backers</strong> to build a Facebook alternative — an enormous sum for a crowdfunded software project in 2010, and the first time decentralized social networking was a mainstream news story.<sup><a id="cite-diaspora-a" href="#ref-diaspora">8</a></sup>
+					The consumer alpha shipped <time datetime="2010-11-23">November 23rd, 2010</time>.
+					Diaspora used <strong>its own</strong> protocol, and called its network <q>The Federation</q> — a separate thing from the OStatus fediverse, and a lasting source of confusion.
+				</dd>
+				<dt><time datetime="2010">2010</time> — Mistpark, which becomes <a href="../friendica/">Friendica</a></dt>
+				<dd>
+					<strong>Mike Macgirvin</strong>'s <strong>Mistpark</strong> → <strong>Friendika</strong> → <strong>Friendica</strong> (renamed <time datetime="2011">2011</time>).
+					It spoke <strong>DFRN</strong> <em>and</em> OStatus <em>and</em> the Diaspora protocol: <mark>the first Fediverse software to bridge multiple protocols at once.</mark><sup><a id="cite-friendica-a" href="#ref-friendica">9</a></sup>
+					Everything later written about bridging — including the <a href="../bridgy-fed/">Bridgy Fed</a> fight of 2024 — is arguing with a problem Friendica solved first and quietly.
+				</dd>
+				<dt><time datetime="2012-05-25">May 25th, 2012</time> — the word <q>fediverse</q></dt>
+				<dd>
+					A blend of <strong>federation</strong> and <strong>universe</strong>.
+					The earliest known use is a tweet by <strong>Mark Eckenwiler</strong>: <q>Fully accessible from my part of the fediverse</q>.<sup><a id="cite-fediverse-word-a" href="#ref-fediverse-word">11</a></sup>
+					<em>Contested.</em> Other accounts credit Marjolein Katsma in 2013; the earliest W3C use is 2013; and Wikipedia's own statement about the term is tagged <em>citation needed</em>, with a talk-page note that <q>it's hard to find a reliable source, because this term is mainly used internally by users of these social networks.</q>
+				</dd>
+				<dt><time datetime="2012-07">July 2012</time> — Red / Redmatrix, and the <a href="../zot/">Zot</a> protocol</dt>
+				<dd>
+					Macgirvin again.
+					<strong>Zot</strong> encrypted federation traffic on the wire, minimised metadata, and — the part nothing else has matched since — fully supported <strong>nomadic identity</strong>: <mark>your account can live on several servers at once, so losing one does not lose you.</mark><sup><a href="#ref-friendica">9</a></sup>
+					Redmatrix was renamed <strong><a href="../hubzilla/">Hubzilla</a></strong> in early <time datetime="2015">2015</time>.
+					<em>Date contested:</em> the Join the Fediverse wiki puts Zot in 2011; Hubzilla's own timeline says 2012.
+				</dd>
+				<dt><time datetime="2012-12-18">December 18th, 2012</time> — the end of StatusNet</dt>
+				<dd>
+					Prodromou announces StatusNet will be wound up and replaced by a new company, <strong>E14N</strong>, and a new product, <strong><a href="../pump-io/">pump.io</a></strong>.<sup><a id="cite-gnusocial-a" href="#ref-gnusocial">5</a></sup>
+					In <time datetime="2013-06">June 2013</time> Identi.ca converts to pump.io and StatusNet merges into <strong><a href="../gnu-social/">GNU social</a></strong>.
+					<mark>This is the Fediverse's near-death experience: the flagship instance changed protocols, the network it had built fragmented, and it took the better part of a decade to recover.</mark>
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>Standardization (2013–2018)</h1>
+			<p>
+				The decade's quiet, decisive work.
+				No users, no press, a mailing list — and at the end of it, a protocol with a specification that outlived every company that had tried to own one.
+			</p>
+			<dl>
+				<dt><time datetime="2013">2013</time> — <a href="../webfinger/">WebFinger</a></dt>
+				<dd>
+					<strong>RFC 7033</strong>.
+					Ask a domain about <code>user@domain</code> and get back structured information about them.
+					It is the reason a Fediverse address looks like an email address, and it is still how almost every ActivityPub server finds almost every other one.
+				</dd>
+				<dt><time datetime="2014-05-11">May 11th, 2014</time> — <a href="../secure-scuttlebutt/">Secure Scuttlebutt</a></dt>
+				<dd>
+					<strong>Dominic Tarr</strong>, who <q>lived on a sailboat with unreliable internet connection, and became interested in creating an offline-friendly secure gossip protocol for social networking.</q><sup><a id="cite-ssb-a" href="#ref-ssb">10</a></sup>
+					Each account is an <strong>append-only log</strong> plus a keypair; peers authenticate with the <strong>Secret Handshake</strong> protocol.
+					<mark>No servers at all.</mark>
+					It is the road the Open Social Web did not take, and the clearest demonstration of what is lost and gained by taking it.
+				</dd>
+				<dt><time datetime="2014-07">July 2014</time> — the <a href="../w3c-social-web-working-group/">W3C Social Web Working Group</a></dt>
+				<dd>
+					Chartered to standardize the social web.
+					It ran until roughly <time datetime="2018-02">February 2018</time>, and it is the single most consequential institution in this history.<sup><a id="cite-w3c-ap-a" href="#ref-w3c-ap">12</a></sup>
+				</dd>
+				<dt><time datetime="2014">2014</time> — <a href="../misskey/">Misskey</a></dt>
+				<dd>
+					Begun by the Japanese engineer <strong>Eiji “syuilo” Shinoda</strong> — originally as <strong>bulletin board software</strong>; contributors later added short <q>Notes</q> and a timeline.<sup><a id="cite-misskey-a" href="#ref-misskey">17</a></sup>
+					The name is said to come from the lyrics of <q>Brain Diver</q> by May'n.
+					<mark>Misskey is the Fediverse's second tradition</mark> — a largely Japanese-language lineage that developed in parallel to the Anglophone one, with its own aesthetics, its own norms, and eventually its own large family of forks.
+					<em>Month of first release not established.</em>
+				</dd>
+				<dt><time datetime="2016-10-26">October 26th, 2016</time> — <a href="../pleroma/">Pleroma</a></dt>
+				<dd>
+					First commit, by an anonymous developer known as <strong>lain</strong>, originally as an alternative front-end for GNU social.<sup><a id="cite-pleroma-a" href="#ref-pleroma">15</a></sup>
+					Lightweight enough to run on hardware Mastodon could not, which made it the software of choice for small and single-user instances — and, in time, for instances that the rest of the network did not want.
+					First stable backend release, <strong>0.9.9</strong>, <time datetime="2019-02-22">February 22nd, 2019</time>.
+				</dd>
+				<dt><time datetime="2017-01-12">January 12th, 2017</time> — <a href="../webmention/">Webmention</a> becomes a W3C Recommendation</dt>
+				<dd>
+					The IndieWeb's reply protocol: one page telling another that it has linked to it.<sup><a id="cite-w3c-webmention-a" href="#ref-w3c-webmention">13</a></sup>
+					A different answer to the same question ActivityPub answers, and the two have coexisted ever since.
+				</dd>
+				<dt><time datetime="2017-05-23">May 23rd, 2017</time> — <a href="../activitystreams/">ActivityStreams 2.0</a> becomes a W3C Recommendation</dt>
+				<dd>
+					Together with the <strong>Activity Vocabulary</strong>.<sup><a href="#ref-w3c-ap">12</a></sup>
+					<mark>This, not ActivityPub, is the actual data model of the Fediverse</mark> — the <code>Create</code>, <code>Note</code>, <code>Follow</code>, <code>Announce</code> and <code>Actor</code> that every implementation passes around.
+				</dd>
+				<dt><time datetime="2018-01-23">January 23rd, 2018</time> — <a href="../activitypub/">ActivityPub</a> becomes a W3C Recommendation</dt>
+				<dd>
+					<mark>The founding document of the modern Open Social Web.</mark>
+					W3C's own description: <q>a decentralized social networking protocol based upon the ActivityStreams 2.0 data format</q>, and <q>based upon experience gained from implementing and working with the OStatus and Pump.io protocols.</q><sup><a href="#ref-w3c-ap">12</a></sup>
+					Proposed Recommendation had come on <time datetime="2017-12-05">December 5th, 2017</time>.
+					Work then moved to the <strong><a href="../socialcg/">Social Web Community Group</a></strong> (SocialCG).
+					<mark>Everything after this date in the Fediverse half of this time-line is downstream of this one document.</mark>
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>Mastodon And The Growing Fediverse (2016–2021)</h1>
+			<p>
+				A standard with no users is a hobby.
+				What turned ActivityPub into a network was one piece of software that ordinary people were willing to look at — and then, quickly, a lot of other software in its wake.
+			</p>
+			<dl>
+				<dt><time datetime="2016-10-06">October 6th, 2016</time> — <a href="../mastodon/">Mastodon</a></dt>
+				<dd>
+					<strong>Eugen Rochko</strong> announces Mastodon on Hacker News.<sup><a id="cite-mastodon-origin-a" href="#ref-mastodon-origin">14</a></sup>
+					joinmastodon.org dates <q>the first public launch</q> to October 2016; the first code is dated <time datetime="2016-03-16">March 16th, 2016</time>; and in a later interview Rochko remembered the Hacker News post as November.
+					The project's own blog says <strong>October 6th</strong>, and that is what this page uses.
+					In <time datetime="2016-12">December 2016</time> <q>reblog</q> was renamed <strong>boost</strong>.
+					<mark>Mastodon's real contribution was not the protocol — it adopted ActivityPub only in 2017 — it was deciding that a federated social network could have a <em>pleasant</em> interface.</mark>
+				</dd>
+				<dt><time datetime="2017">2017</time> — <a href="../masto-host/">masto.host</a>, the first Fediverse hosting company</dt>
+				<dd>
+					<strong>Hugo Gameiro</strong> starts <strong>masto.host</strong>, because installing and maintaining a Mastodon instance was not accessible to most non-technical people.
+					Its own terms record going <q>from 0 to running 100 Mastodon servers</q> in the first six months.<sup><a id="cite-mastohost-a" href="#ref-mastohost">21</a></sup>
+					It is a <em>one-person company</em> — legally <q>WAP – Web Access Platforms, Unipessoal, LDA</q>, <q>100% owned and administrated by Hugo Gameiro</q> — and, remarkably, is still formally in <strong>open beta</strong>.
+					<mark>Managed hosting is the piece of infrastructure that made <q>run your own server</q> a real option rather than a slogan.</mark>
+					<em>Date reported, not confirmed:</em> the FediForum directory says <q>Since 2017</q>; the earliest dated posts on its own blog are from <time datetime="2018-12">December 2018</time>.
+				</dd>
+				<dt><time datetime="2017">2017</time> — <a href="../peertube/">PeerTube</a> begins</dt>
+				<dd>
+					<strong>Chocobozzz</strong> builds a peer-to-peer YouTube alternative on <strong>WebTorrent</strong>, and is contacted the same year by <strong>Framasoft</strong>, the French non-profit, which takes over backing it.<sup><a id="cite-peertube-a" href="#ref-peertube">19</a></sup>
+					First beta <time datetime="2018-03">March 2018</time>; a KissKissBankBank crowdfunding in <time datetime="2018-05">May 2018</time> raised <strong>€53,100 from 1,381 donations</strong> against a €20,000 goal; <strong>version 1.0</strong> shipped <time datetime="2018-10-11">October 11th, 2018</time>.
+					<mark>PeerTube is the proof that the Fediverse is not just microblogging.</mark>
+				</dd>
+				<dt><time datetime="2018-12-25">December 25th, 2018</time> — <a href="../pixelfed/">Pixelfed</a></dt>
+				<dd>
+					<strong>Daniel Supernault</strong> releases a federated, ad-free, chronological-by-default Instagram alternative.<sup><a id="cite-pixelfed-a" href="#ref-pixelfed">20</a></sup>
+					By <time datetime="2026-06">June 2026</time> it is around <strong>100,000 monthly active users across 680–750 servers</strong> — the largest image-sharing platform on the Fediverse.
+				</dd>
+				<dt><time datetime="2019-07">July 2019</time> — <a href="../gab/">Gab</a> forks Mastodon, and the network defederates it</dt>
+				<dd>
+					<mark>The first great test of what <q>open</q> means.</mark>
+					Gab switched to a Mastodon fork — explicitly to get around app-store bans, since shipping Mastodon's client API let existing Mastodon apps reach Gab.
+					Mastodon published a statement condemning it, and the network cut Gab off almost universally.<sup><a id="cite-gab-a" href="#ref-gab">24</a></sup>
+					The licence permitted the fork; the <strong>server covenant</strong>, which requires active moderation against racism and similar harms, did not cover it, and the community enforced that socially rather than legally.
+					<mark>This established the Fediverse's actual governing mechanism: not law, not the spec, but the collective willingness of server operators to stop talking to you.</mark>
+					A sequel followed — Gab stopped publishing updated source after a <time datetime="2021-03">March 2021</time> breach, and only complied after Mastodon's lawyers sent a cease-and-desist on <time datetime="2021-10-21">October 21st, 2021</time>.
+				</dd>
+				<dt><time datetime="2019-09-07">September 7th–8th, 2019</time> — <a href="../apconf/">ActivityPub Conference</a>, Prague</dt>
+				<dd>
+					<q>The world's first conference for ActivityPub.</q><sup><a id="cite-apconf-a" href="#ref-apconf">39</a></sup>
+					Free to attend, funded by the organizers themselves, held immediately after Rebooting Web of Trust.
+					One day of talks, one day of unconference.
+					<strong>Christopher Lemmer Webber</strong> keynoted — <q>ActivityPub: Past, Present, Future</q>.
+					Recordings went on PeerTube, which was the point.
+					An online <strong>APConf 2020</strong> followed; its documentation is thin and some of its video may be lost.
+				</dd>
+				<dt><time datetime="2019">2019</time> — <a href="../lemmy/">Lemmy</a></dt>
+				<dd>
+					A federated link aggregator — Reddit's shape on ActivityPub.
+					It joined the Fediverse properly around late <time datetime="2020">2020</time>, and sat almost unused for three years waiting for an event that had not happened yet.<sup><a id="cite-threadiverse-a" href="#ref-threadiverse">27</a></sup>
+				</dd>
+				<dt><time datetime="2019">2019</time> – <time datetime="2021-01">January 2021</time> — <a href="../playvicious-social/">playvicious.social</a></dt>
+				<dd>
+					<mark>A Black-run Mastodon instance, run by <strong>Ro</strong>, that shut down after a sustained harassment campaign — and the single most important thing that has happened to the Fediverse's politics.</mark>
+					The team had built tooling to block racist instances, and was attacked, including racially, for doing so.<sup><a id="cite-playvicious-a" href="#ref-playvicious">53</a></sup>
+					<strong>Marcia X</strong> described <q>a campaign of stalkers, bots, and denial of service attacks</q>; the team said <q>our safety was starting to become a real risk.</q>
+					Ro closed it <q>after watching as his moderators were traumatized.</q>
+					He went on to build <strong><a href="../the-bad-space/">The Bad Space</a></strong>, a shared blocklist — which drew its own wave of hostility, including a DDoS against his site, from people never identified.
+					<mark>PlayVicious is the standing counter-argument to the claim that federation is automatically safer: defederation only protects you if other people are willing to use it on your behalf.</mark>
+					<em>The exact shutdown date is not established here</em> — the primary statement, <q>Goodbye Playvicious.social</q>, is currently unreachable behind a broken TLS certificate.
+				</dd>
+				<dt><time datetime="2019-12">December 2019</time> — <a href="../bluesky/">Bluesky</a> is announced</dt>
+				<dd>
+					<strong>Jack Dorsey</strong>, then CEO of Twitter, announces a project <q>to explore the possibility of decentralizing Twitter.</q><sup><a id="cite-bluesky-a" href="#ref-bluesky">31</a></sup>
+					For two years it is a mailing list and a research report.
+				</dd>
+				<dt><time datetime="2020-11-07">November 7th, 2020</time> — <a href="../nostr/">Nostr</a></dt>
+				<dd>
+					The pseudonymous Bitcoin developer <strong>fiatjaf</strong> publishes <strong>Nostr</strong> — <q>Notes and Other Stuff Transmitted by Relays</q>.<sup><a id="cite-nostr-a" href="#ref-nostr">36</a></sup>
+					<mark>Radically simpler than ActivityPub: no accounts, no servers that own you — just a keypair, signed events, and dumb relays that store and forward them.</mark>
+					Identity <em>is</em> the key, which solves migration completely and makes key loss unrecoverable.
+					The first client, <strong>Branle</strong>, came within a month; the formal <strong>NIPs</strong> repository only in <time datetime="2022-05">May 2022</time>.
+					<em>One source gives March 2020 instead — conflict.</em>
+				</dd>
+				<dt><time datetime="2020">2020</time> — <a href="../farcaster/">Farcaster</a></dt>
+				<dd>
+					<strong>Dan Romero</strong> and <strong>Varun Srinivasan</strong>, both ex-Coinbase, found Farcaster under <strong>Merkle Manufactory</strong>.<sup><a id="cite-farcaster-a" href="#ref-farcaster">38</a></sup>
+					A decentralized social protocol with its identity registry <em>on-chain</em> — the third major answer to the question, and the one that ties the network to a blockchain.
+				</dd>
+				<dt><time datetime="2021-08">August 2021</time> — <a href="../jay-graber/">Jay Graber</a> takes over Bluesky</dt>
+				<dd>
+					Hired to lead Bluesky and the <strong>Authenticated Data Experiment</strong> (ADX), which would be renamed the <strong><a href="../atproto/">AT Protocol</a></strong>.
+					In <time datetime="2021-10">October 2021</time> she incorporates <strong>Bluesky Social</strong> as an independent company; Dorsey is reported to have put in <strong>$13M</strong> of seed funding, and joined the board in <time datetime="2022-02">February 2022</time>.<sup><a href="#ref-bluesky">31</a></sup>
+				</dd>
+				<dt><time datetime="2021-08">August 2021</time> — Mastodon becomes a non-profit (the first time)</dt>
+				<dd>
+					A German <em>gemeinnützige GmbH</em>.<sup><a id="cite-mastodon-nonprofit-a" href="#ref-mastodon-nonprofit">43</a></sup>
+					Worth noting because the <time datetime="2025">2025</time> restructuring is often reported as if it were the first.
+				</dd>
+				<dt><time datetime="2021-10">October 2021</time> — <a href="../truth-social/">Truth Social</a> and the AGPL</dt>
+				<dd>
+					Shortly before launch, reporting establishes that Truth Social is built on Mastodon, while its terms describe its source as <strong>proprietary</strong>.<sup><a id="cite-truthsocial-a" href="#ref-truthsocial">25</a></sup>
+					Rochko said that would be a licence violation; the <strong>Software Freedom Conservancy</strong> said it could sue.
+					Truth Social released its source and came into compliance.
+					<mark>The AGPL worked exactly as designed — which is the most underrated fact in this entire history.</mark>
+					It has never federated.
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>The Great Migration (2022–2023)</h1>
+			<p>
+				The Open Social Web spent fourteen years being technically interesting and socially irrelevant.
+				Then somebody bought Twitter.
+			</p>
+			<dl>
+				<dt><time datetime="2022-06-24">June 24th, 2022</time> — <a href="../akkoma/">Akkoma</a> forks Pleroma</dt>
+				<dd>
+					<strong>FloatingGhost</strong> forks Pleroma.
+					The reason, in Akkoma's own FAQ: <q>Long story. Boils down to not having faith that pleroma dev will ever recover.</q><sup><a id="cite-akkoma-a" href="#ref-akkoma">16</a></sup>
+					The repo describes it as <q>a faster-paced fork … tailored specifically to the corner of the fediverse inhabited by the project creator and contributors.</q>
+					<mark>A fork over governance and culture rather than features — a pattern that will repeat relentlessly from here on.</mark>
+				</dd>
+				<dt><time datetime="2022-10-27">October 27th, 2022</time> — Musk completes the Twitter takeover</dt>
+				<dd>
+					Within eleven days Mastodon registrations go from <strong>60–80 per hour</strong> to <strong>thousands per hour</strong>; Rochko reports <strong>489,003 new users</strong> and monthly actives above <strong>one million</strong>.<sup><a id="cite-exodus2022-a" href="#ref-exodus2022">26</a></sup>
+					Instance count goes from under 4,000 to nearly 6,000 by <time datetime="2022-11-13">November 13th</time>; over <strong>500,000 people join the Fediverse</strong> in November 2022 alone.
+					<mark>This is the moment the Open Social Web stopped being a research project.</mark>
+					It is also when it discovered that an influx is not the same as a community, and that volunteer moderators do not scale with hype.
+					<em>Figures conflict:</em> Rochko elsewhere gives ~300,000 → 2.5 million MAU over the same period.
+				</dd>
+				<dt><time datetime="2022-11-03">November 3rd, 2022</time> — <a href="../greatape/">GreatApe</a> surfaces</dt>
+				<dd>
+					The first public post about <strong>GreatApe</strong> is made by <strong>Charles Iliya Krempeaux</strong>, the author of this page, six days after the Twitter takeover: a 1000&#215;1000 logo, the hashtag <code>#GreatApe</code>, and a full stop.<sup><a id="cite-greatape-a" href="#ref-greatape">23</a></sup>
+					No explanation at all.
+					What it turned out to be is a live-conversation and conferencing platform <em>for</em> the Fediverse — an audience watches and listens live, and can be invited up onto the stage with the speakers.
+					<mark>Crucially, it has no accounts of its own</mark> — you sign in with an existing <a href="../mastodon/">Mastodon</a>, <a href="../pixelfed/">Pixelfed</a>, <a href="../misskey/">Misskey</a> or <a href="../peertube/">PeerTube</a> account.
+					Built from <strong>LittleApe</strong> (front-end), <strong>LogJam</strong> (back-end) and <strong>GoldGorilla</strong> (the video SFU), and licensed <strong>AGPL</strong>.
+					<a href="../fedicon/">FediCon</a>'s speaker pages credit GreatApe to both Krempeaux and <strong>Chris Trottier</strong> — the same pairing as <a href="../spacehost/">SpaceHost</a>.<sup><a id="cite-fediconsite-a" href="#ref-fediconsite">59</a></sup>
+					It is an early instance of a pattern that matters a great deal later: <em>an application that uses the Open Social Web for identity, rather than being a social network itself.</em>
+					It then went quiet in public for two and a half years — see <time datetime="2025-05-21">May 2025</time>.
+				</dd>
+				<dt><time datetime="2022-12">December 2022</time> — Jack Dorsey funds Nostr</dt>
+				<dd>
+					On <time datetime="2022-12-15">December 15th</time>, Dorsey donates <strong>14.17171699 BTC</strong> — roughly $250,000 — to fiatjaf, who announces the next day that he is splitting it with <strong>William Casarin (jb55)</strong>, the <strong>Damus</strong> developer.<sup><a href="#ref-nostr">36</a></sup>
+					<mark>The same man had announced Bluesky three years earlier. He is now funding both of its competitors.</mark>
+				</dd>
+				<dt><time datetime="2023-02-01">February 1st, 2023</time> — Damus, and Nostr's moment</dt>
+				<dd>
+					Damus hits the App Store; Dorsey announces it and it gains <strong>~100,000 users within half an hour</strong>.<sup><a href="#ref-nostr">36</a></sup>
+					Nostr's user figures jump by millions in weeks.
+					Little of it sticks — see 2025 below.
+				</dd>
+				<dt><time datetime="2023-02">February 2023</time> — Bluesky's invite-only beta</dt>
+				<dd>
+					The app opens to a waitlist; invite codes become a minor economy of their own.<sup><a href="#ref-bluesky">31</a></sup>
+					The AT Protocol specifications had been published publicly in <time datetime="2022-10">October 2022</time>.
+				</dd>
+				<dt><time datetime="2023-02">February 2023</time> — <a href="../spacehost/">SpaceHost</a></dt>
+				<dd>
+					<mark>The <strong>second</strong> hosting company on the Fediverse</mark>, after <a href="../masto-host/">masto.host</a>.
+					Founded by <strong>Charles Iliya Krempeaux</strong> (the author of this page), <strong>Chris Trottier</strong> and <strong>Massoud Seifi</strong>.<sup><a id="cite-author-a" href="#ref-author">58</a></sup>
+					Its pitch: <q>A shift in social media is happening right now — it is called the <em>Fediverse</em></q>, and <q>fully managed hosting for all of the <em>Fediverse</em></q> — <mark>not just Mastodon</mark>, but <q>Mastodon, Pixelfed, Calckey, Lemmy, Gitea, and more.</q><sup><a id="cite-spacehost-a" href="#ref-spacehost">22</a></sup>
+					Trottier announced it on Mastodon in early February 2023.
+					<strong>SpaceHost has shut down.</strong>
+					The <code>fediverse/fediparty</code> directory dates the closure to <time datetime="2025">2025</time>; <code>spacehost.dev</code> is nonetheless still serving a page, and still taking waitlist signups, as of <time datetime="2026-12-22">December 22nd, 2026</time>.
+				</dd>
+				<dt><time datetime="2023-03-13">March 13th, 2023</time> — Automattic buys the <a href="../wordpress-activitypub/">WordPress ActivityPub plugin</a></dt>
+				<dd>
+					Automattic acquires the plugin and hires its one developer, <strong>Matthias Pfefferle</strong>.<sup><a id="cite-publishers-a" href="#ref-publishers">50</a></sup>
+					Version <strong>1.0.0</strong> ships <time datetime="2023-09-14">September 14th, 2023</time>: a self-hosted WordPress blog becomes a followable Fediverse account, with replies arriving back as comments.
+					<mark>Potentially the largest single expansion of the Fediverse ever, since it is latent in a very large fraction of the Web.</mark>
+					<strong>Medium</strong> announced a Mastodon server the same year; <strong>Tumblr</strong> announced ActivityPub support and never shipped it.
+				</dd>
+				<dt><time datetime="2023-06">June 2023</time> — the Reddit API revolt builds the <a href="../threadiverse/">threadiverse</a></dt>
+				<dd>
+					Reddit's API pricing changes drive a mass exodus.
+					<strong>Kbin</strong> goes from <strong>300 users on June 12th to over 30,000</strong> in under a week; Lemmy and Kbin together add well over 100,000 accounts in a fortnight.<sup><a href="#ref-threadiverse">27</a></sup>
+					The word <strong>threadiverse</strong> first appears on Lemmy on <time datetime="2023-06-04">June 4th, 2023</time>.
+					<mark>Proof that the Fediverse can absorb a refugee wave from a platform other than Twitter</mark> — and, in the longer run, proof of how much of such a wave leaks away: Lemmy's monthly actives peaked at 72,600 and were around 43,000 by <time datetime="2026-06">June 2026</time>.
+				</dd>
+				<dt><time datetime="2023-06-19">June 19th, 2023</time> — the <a href="../anti-meta-fedi-pact/">Anti-Meta Fedi Pact</a></dt>
+				<dd>
+					Before <a href="../threads/">Threads</a> has said a word about ActivityPub, instance admins begin signing a pledge to block it pre-emptively.<sup><a id="cite-threads-a" href="#ref-threads">29</a></sup>
+					<mark>The most important argument the Fediverse has ever had with itself</mark>: is federating with a surveillance-advertising giant a victory for the open protocol, or the <q>embrace, extend, extinguish</q> move that kills it?
+					Both sides are still arguing, and both have been partly right.
+				</dd>
+				<dt><time datetime="2023-07-04">July 4th, 2023</time> — Threads says it will federate</dt>
+				<dd>
+					Adam Mosseri confirms ActivityPub integration is in progress, about a month after Threads launched.<sup><a href="#ref-threads">29</a></sup>
+					Testing starts <time datetime="2023-12">December 2023</time> with a very small group of accounts.
+				</dd>
+				<dt><time datetime="2023-07">July 2023</time> — <a href="../firefish/">Calckey becomes Firefish</a></dt>
+				<dd>
+					The most prominent Misskey fork renames itself at its 1.0 release, partly because of a name clash.<sup><a id="cite-firefish-a" href="#ref-firefish">18</a></sup>
+					It was, briefly, the fastest-growing software on the Fediverse.
+					Then its lead developer stepped back and it stalled — sources variously date the effective end to <q>late 2023</q> and to mid-<time datetime="2024">2024</time>.
+					<mark>Hundreds of instances were stranded on unmaintained software.</mark>
+					<strong>Iceshrimp</strong> had forked from Firefish 1.0.3 in 2023 and is now rewritten in C# as <strong>Iceshrimp.NET</strong>; <strong>Sharkey</strong>, a soft fork of Misskey by Transfem.org that tracks upstream, became the main migration target.
+					<mark>The clearest case study in the Fediverse's real dependency risk: not servers, but maintainers.</mark>
+				</dd>
+				<dt><time datetime="2023-07-24">July 24th, 2023</time> — the <a href="../csam-report/">Stanford child-safety report</a></dt>
+				<dd>
+					<strong>David Thiel</strong> and <strong>Renée DiResta</strong> of the Stanford Internet Observatory publish <cite>Child Safety on Federated Social Media</cite>: sampling the public timelines of the top 25 accessible Mastodon instances over two days, they found <strong>112 matches of known CSAM</strong>.<sup><a id="cite-csam-a" href="#ref-csam">28</a></sup>
+					<mark>The report's structural point is the one that matters: tools like PhotoDNA were built for centrally managed services, and a volunteer admin has neither the legal standing nor the access to use them.</mark>
+					It was received badly by much of the Fediverse, partly because of how it was reported, and it remains the most-cited argument that federation makes trust-and-safety harder rather than easier.
+				</dd>
+				<dt><time datetime="2023-10">October 2023</time> — Farcaster goes permissionless</dt>
+				<dd>
+					Anyone can register an identity without approval.<sup><a href="#ref-farcaster">38</a></sup>
+				</dd>
+				<dt><time datetime="2023-12-18">December 18th, 2023</time> — <a href="../flipboard/">Flipboard</a> federates</dt>
+				<dd>
+					Flipboard adds ActivityPub, brings <strong>over 1,000 of its magazines</strong> into the Fediverse in <time datetime="2024-02-13">February 2024</time>, and by <time datetime="2024-08-13">August 2024</time> lets its users follow anyone in the Fediverse, Threads included.<sup><a href="#ref-publishers">50</a></sup>
+				</dd>
+				<dt><time datetime="2023">2023</time> — <a href="../fediforum/">FediForum</a> and <a href="../fediverse-report/">Fediverse Report</a></dt>
+				<dd>
+					Two pieces of connective tissue arrive in the same year: <strong>FediForum</strong>, a semi-annual online unconference,<sup><a id="cite-fediforum-a" href="#ref-fediforum">40</a></sup> and <strong>Fediverse Report</strong>, <strong>Laurens Hof</strong>'s weekly newsletter — <q>a curated blog, giving you links and context to all the news that is happening in the fediverse.</q><sup><a id="cite-connectedplaces-a" href="#ref-connectedplaces">45</a></sup>
+					<mark>A network with no company has no press office; Hof's archive has become the de facto public record of this period.</mark>
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>Many Networks (2024)</h1>
+			<p>
+				Up to this point, <q>the Open Social Web</q> and <q>the Fediverse</q> were nearly synonyms.
+				In 2024 that stopped being true, and the interesting questions moved to the seams between networks.
+			</p>
+			<dl>
+				<dt><time datetime="2024-01">January 2024</time> — Farcaster Frames</dt>
+				<dd>
+					<strong>Frames</strong> turn a post into an interactive app embedded in the feed, and developer activity spikes.<sup><a href="#ref-farcaster">38</a></sup>
+					A <strong>$150M Series A led by Paradigm</strong> follows in <time datetime="2024-05">2024</time>, bringing Farcaster's total to roughly <strong>$180M</strong> — more capital than the rest of the Open Social Web combined, by a wide margin.
+				</dd>
+				<dt><time datetime="2024-02-06">February 6th, 2024</time> — Bluesky opens to the public</dt>
+				<dd>
+					A year after the invite-only beta.<sup><a id="cite-bsky-growth-a" href="#ref-bsky-growth">32</a></sup>
+					Within about a week it is nearing <strong>5 million</strong> sign-ups.
+					<strong>Federation</strong> starts rolling out the same month: people can host their own data and identity if they want to.
+				</dd>
+				<dt><time datetime="2024-02">February 2024</time> — the <a href="../bridgy-fed/">Bridgy Fed</a> consent fight</dt>
+				<dd>
+					<strong>Ryan Barrett</strong> announces that his Fediverse↔Bluesky bridge will make Fediverse accounts discoverable and followable from Bluesky <strong>without their authors opting in</strong>.<sup><a id="cite-bridgy-a" href="#ref-bridgy">30</a></sup>
+					<mark>The backlash is severe, and it is not really about the bridge.</mark>
+					One camp: opt-out <q>violated their consent</q>, and public does not mean <em>available for republication anywhere</em>.
+					The other: <q>the Fediverse is opt-out by design; connections flow until they don't</q>, and the bridge <q>only activates when a Bluesky user specifically requests to follow someone across it.</q>
+					By <time datetime="2024-06-05">June 5th, 2024</time> the bridge ships <strong>opt-in on both sides</strong>, via a <q>discoverable opt-in</q> — a DM asking you whether you want to be bridged.
+					Barrett's own verdict: the backlash was <q>probably warranted to some degree</q> and <q>it obviously would have been better to figure out beforehand.</q>
+				</dd>
+				<dt><time datetime="2024-03">March 2024</time> — Threads federation goes live</dt>
+				<dd>
+					Live in the US, Canada and Japan; Meta's engineering team says Threads has <q>entered the fediverse.</q><sup><a href="#ref-threads">29</a></sup>
+					In <time datetime="2024-04">April 2024</time> the White House's <strong>@POTUS</strong> account federates — reportedly the first presidential account on the Fediverse.
+					<mark>The numbers are the story: as of <time datetime="2025-01-17">January 17th, 2025</time>, roughly <strong>25,900 of about 200 million</strong> Threads accounts had opted in.</mark>
+					Both predictions were wrong. Threads did not flood the Fediverse, and Threads did not meaningfully join it either.
+				</dd>
+				<dt><time datetime="2024-03">March 2024</time> — <a href="../loops/">Loops</a> is announced</dt>
+				<dd>
+					Supernault's federated short-form video platform; first release <time datetime="2024-10-25">October 25th, 2024</time>, ActivityPub support added <time datetime="2025-10-14">October 14th, 2025</time>.<sup><a href="#ref-pixelfed">20</a></sup>
+					<em>Three sources, three different start dates.</em>
+				</dd>
+				<dt><time datetime="2024-05">May 2024</time> — Dorsey leaves the Bluesky board</dt>
+				<dd>
+					Having by then put substantial money into Nostr instead.<sup><a href="#ref-bluesky">31</a></sup>
+				</dd>
+				<dt><time datetime="2024-07-08">July 8th, 2024</time> — <a href="../ghost/">Ghost</a> federates</dt>
+				<dd>
+					Ghost federates its own newsletter — the first federated Ghost instance — and open-sources its ActivityPub work.<sup><a href="#ref-publishers">50</a></sup>
+					With WordPress and Flipboard, the shape of a second Fediverse becomes visible: <mark>publishing tools federating, rather than social networks.</mark>
+				</dd>
+				<dt><time datetime="2024-08-31">late August – September 2024</time> — Brazil bans X, and Bluesky takes off</dt>
+				<dd>
+					A Brazilian court bans X.
+					Bluesky's user base grows about 50% in a week to over <strong>9 million</strong>, and passes <strong>10 million by September 16th</strong>; over <strong>85% of new users are Brazilian</strong>.<sup><a href="#ref-bsky-growth">32</a></sup>
+					Downloads in Brazil rose, per Appfigures, by <strong>1,018,952%</strong>.
+					<mark>The Open Social Web's second mass migration, and the first one that did not go to the Fediverse.</mark>
+				</dd>
+				<dt><time datetime="2024-09">September 2024</time> — <a href="../mozilla-social/">Mozilla.social</a> closes</dt>
+				<dd>
+					Mozilla announces it is shutting its Mastodon instance; it closes <time datetime="2024-12-17">December 17th, 2024</time>, and reporting says <strong>60 people working on Mozilla Social were laid off</strong>.<sup><a id="cite-mozilla-a" href="#ref-mozilla">51</a></sup>
+					<mark>The counter-example to the WordPress/Flipboard/Ghost story: a large, sympathetic, well-funded organisation tried the Fediverse and left.</mark>
+				</dd>
+				<dt><time datetime="2024-11">November 2024</time> — Bluesky's election surge</dt>
+				<dd>
+					Roughly <strong>15 million users on November 13th</strong> to <strong>22.5 million by November 25th</strong>.<sup><a href="#ref-bsky-growth">32</a></sup>
+					Bluesky's own 2024 moderation report gives the year as <strong>2.89M → 25.94M users</strong>, with <strong>66,308</strong> accounts deleted by moderators.
+				</dd>
+				<dt><time datetime="2024-11-22">November 22nd, 2024</time> — <q>How decentralized is Bluesky really?</q></dt>
+				<dd>
+					<strong><a href="../christine-lemmer-webber/">Christine Lemmer-Webber</a></strong> — co-author of <a href="../activitypub/">ActivityPub</a> — publishes the essay that defines the terms of the ActivityPub/ATProto argument ever since.<sup><a id="cite-dustycloud-a" href="#ref-dustycloud">33</a></sup>
+					Her conclusion: <q>Under these definitions, Bluesky and ATProto are not meaningfully decentralized, and are not federated either.</q>
+					Her specifics: DMs run entirely through <q>a single central node run by Bluesky themselves</q> and are not end-to-end encrypted; signing keys are held <strong>custodially</strong> by Bluesky.
+					<mark>She also grants the point that matters most to the other side — that Bluesky is a genuinely useful Twitter replacement whose real design goal is <strong>credible exit</strong>, not decentralization as such.</mark>
+					Bluesky's <strong>Bryan Newbold</strong> replied; her follow-up of <time datetime="2024-12-13">December 13th, 2024</time> said the exchange had been thoughtful on both sides and had <em>confirmed</em> rather than resolved her concerns.
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>Institutions And Money (2025)</h1>
+			<p>
+				2025 is the year the Open Social Web tried to grow up: foundations, nonprofits, trademarks, paid services, and a very visible lesson in what happens when the shared infrastructure runs out of funding.
+			</p>
+			<dl>
+				<dt><time datetime="2025-01-13">January 13th, 2025</time> — Mastodon moves to a nonprofit</dt>
+				<dd>
+					Mastodon announces it will transfer its name, copyrights and other assets to a new nonprofit, <q>so no single person controls it.</q>
+					The blog post is titled <cite>The people should own the town square</cite>.<sup><a href="#ref-mastodon-nonprofit">43</a></sup>
+					A US <strong>501(c)(3)</strong> was established, with a European nonprofit to wholly own <strong>Mastodon GmbH</strong>.
+					<mark>This is Rochko voluntarily dismantling his own position as the Fediverse's single most powerful individual</mark> — a response to years of criticism that the dominant implementation of an open standard had a benevolent dictator.
+					He stepped down as CEO on <time datetime="2025-11-18">November 18th, 2025</time>, staying on as an adviser.
+				</dd>
+				<dt><time datetime="2025-01-14">January 14th, 2025</time> — Pixelfed ships mobile apps</dt>
+				<dd>
+					Official Android and iOS apps; Android passed 10,000 downloads in about two days.<sup><a href="#ref-pixelfed">20</a></sup>
+					A Kickstarter raised roughly <strong>CA$138,000 from over 2,100 backers</strong> to fund a <strong>Pixelfed Foundation</strong>.
+					<em>Contentious:</em> critics raised key-person risk, noting that Supernault was carrying several large projects at once and was <q>the only moderator</q> of a flagship server with over 200,000 monthly active users.
+				</dd>
+				<dt><time datetime="2025-02-07">February 7th, 2025</time> — social.coop defederates Threads</dt>
+				<dd>
+					A member vote opened <time datetime="2025-01-11">January 11th</time>, after Meta changed its speech policy, and the co-op blocked threads.net.<sup><a href="#ref-threads">29</a></sup>
+					<mark>The Anti-Meta Fedi Pact's argument, settled democratically by one instance for itself — which is, structurally, the only way the Fediverse ever settles anything.</mark>
+				</dd>
+				<dt><time datetime="2025-03-04">March 2025</time> — <a href="../iftas/">IFTAS</a> shuts down most of its services</dt>
+				<dd>
+					The Fediverse's main independent trust-and-safety organisation — shared moderation tooling, CSAM detection, moderator support — <strong>runs out of funding</strong> and closes most of what it was doing.<sup><a id="cite-iftas-a" href="#ref-iftas">44</a></sup>
+					<mark>The sharpest illustration of the Open Social Web's central unsolved problem: the costly, unglamorous, network-wide work has no business model, and volunteers cannot absorb it.</mark>
+					IFTAS was still publishing research on moderator burnout in <time datetime="2026-11">November 2026</time>.
+				</dd>
+				<dt><time datetime="2025-03-22">March 22nd–23rd, 2025</time> — <a href="../atmosphereconf/">AtmosphereConf</a>, Seattle</dt>
+				<dd>
+					The ATmosphere's own conference: <strong>179</strong> in-person registrations and <strong>186</strong> for the livestream.<sup><a id="cite-atmosphereconf-a" href="#ref-atmosphereconf">42</a></sup>
+				</dd>
+				<dt><time datetime="2025-05-09">May 9th, 2025</time> — <q>Bluesky without Bluesky PBC</q></dt>
+				<dd>
+					ATProto's application software splits into separately runnable components, and third parties start actually running them.<sup><a href="#ref-connectedplaces">45</a></sup>
+					<mark>The beginning of the answer to Lemmer-Webber's essay — not a rebuttal in words but in deployed infrastructure.</mark>
+				</dd>
+				<dt><time datetime="2025-05-21">May 21st, 2025</time> — GreatApe's public MVP</dt>
+				<dd>
+					After <q>using GreatApe internally since 2023</q>, Krempeaux hosts <q>the first public GreatApe conversation</q>, and reports the same evening that it <q>went well</q> and <q>was a successful test.</q><sup><a href="#ref-greatape">23</a></sup>
+					<code>greatape.social</code> opens to everyone.
+					By <time datetime="2025-06-06">June 6th, 2025</time>, answering a question put at <a href="../fediforum/">FediForum</a>, he writes: <q>The answer is — it already exists. It is called GreatApe.</q> — <q>You can try an early MVP here.</q>
+					<mark>The interesting part is what he did with <a href="../activitypub/">ActivityPub</a>.</mark>
+					GreatApe's WebSocket API was reworked so that the socket is simultaneously an ActivityPub <strong>outbox and inbox</strong>, with a live conference exposed as an actor — an <code>endpoints.inoutbox</code> pointing at <code>wss://greatape.social/@reiver@mastodon.social/conf</code>.
+					<mark>Real-time video and audio expressed <em>as</em> ActivityPub, rather than bolted on beside it</mark> — one answer to a question the protocol has never had a good one for.
+				</dd>
+				<dt><time datetime="2025-06-09">June 9th, 2025</time> — Bounce</dt>
+				<dd>
+					A tool for porting a social graph <em>across protocols</em>.<sup><a href="#ref-connectedplaces">45</a></sup>
+					Where Bridgy Fed bridged, Bounce <strong>moves</strong> — which reframes the whole bridging argument, because migrating is not the same as mirroring and raises none of the same consent problems.
+				</dd>
+				<dt><time datetime="2025-06-19">June 2025</time> — <a href="../blacksky/">Blacksky</a> launches a moderation relay</dt>
+				<dd>
+					<strong><a href="../rudy-fraser/">Rudy Fraser</a></strong>'s <strong>Blacksky</strong> — begun shortly after Bluesky launched, with the explicit intention <q>to become Black Twitter for Bluesky</q> — ships a relay that aggregates moderation actions from labelers across the network into a single feed, so that custom-feed builders can use network-wide moderation.<sup><a id="cite-blacksky-a" href="#ref-blacksky">34</a></sup>
+					<mark>Blacksky is the most important thing built on ATProto by somebody other than Bluesky, and the strongest practical argument that the protocol's openness is real.</mark>
+					By early <time datetime="2026">2026</time> it runs its own <strong>relay</strong> (at <code>atproto.africa</code>), <strong>PDS</strong>, moderation stack and app, with its own trust-and-safety team and its own rules about whom to carry.
+					Fraser's stated goal is for the community to outlive both his company <em>and Bluesky</em>.
+					<mark>Its unresolved problem is money</mark>: it is funded by community donations, and as of late 2026 those donations explicitly do <em>not</em> pay the salaries of the five people working on it full time.
+				</dd>
+				<dt><time datetime="2025-06-24">June 24th, 2025</time> — Fediverse Report becomes <a href="../connected-places/">Connected Places</a></dt>
+				<dd>
+					Hof relaunches, widening scope from the Fediverse to <q>Bluesky and the ATmosphere, Mastodon, the fediverse, and the open social web.</q><sup><a href="#ref-connectedplaces">45</a></sup>
+					<mark>A publication renaming itself because <q>the Fediverse</q> had stopped being a big enough word is a reasonable marker for when the Open Social Web became plural.</mark>
+					The same week: Mastodon announced and then retracted new terms of service for mastodon.social, and Threads' ActivityPub implementation advanced.
+				</dd>
+				<dt><time datetime="2025-08-01">August 1st–2nd, 2025</time> — <a href="../fedicon/">FediCon</a>, Vancouver</dt>
+				<dd>
+					<mark>The first <strong>FediCon</strong></mark> — <q>A Canadian conference for decentralized social networks and the social web</q> — founded and organized by <strong>Charles Iliya Krempeaux</strong>, the author of this page.<sup><a href="#ref-fediconsite">59</a></sup>
+					A <strong>stand-alone, two-day</strong> event at <strong>UBC Robson Square</strong>, 800 Robson Street, Vancouver, in Theatre C300: <q>a selection of curated speakers, lightning talks &amp; demos about apps, protocol features.</q>
+					Krempeaux funded much of it personally and kept ticket prices deliberately low; <a href="../connected-places/">Fediverse Report</a> also credits <strong>Crissy Kuchisabishii Geco</strong>, <strong>Sal Rahman</strong> and <strong>Anuj Ahooja</strong> as part of the organizing effort.<sup><a id="cite-fedicon-a" href="#ref-fedicon">41</a></sup>
+					<mark>The programme is a good snapshot of who the Open Social Web actually was in 2025.</mark>
+					<a href="../evan-prodromou/">Evan Prodromou</a> on <q>Connecting the Social Web</q>;
+					<strong>Daniel Supernault</strong> (<a href="../pixelfed/">Pixelfed</a>, <a href="../loops/">Loops</a>) on building platforms users actually want;
+					<strong>Anuj Ahooja</strong> on <q>The Last Network Effect</q>;
+					<strong>Julian Lam</strong> (NodeBB) on <q>Solving ActivityPub's Hard Problems — backfill, discovery, permanence, and more</q>;
+					<strong>Johannes Ernst</strong> (<a href="../fediforum/">FediForum</a>) on growing the open social web from millions to billions;
+					<strong>Boris Mann</strong> on building non-microblog apps with <a href="../atproto/">ATProto</a>;
+					<strong>Janet Vertesi</strong> of Princeton on building a social movement toward alternatives;
+					<strong>Ben Pate</strong> (Emissary);
+					<strong>Dawn Walker</strong> and <strong>Johanna Botari</strong> on CoSocial and <q>FediUrbanism</q>;
+					<strong>Christopher Joseph Alemany</strong> on <strong>SocialBC</strong>;
+					and a <em>We Distribute</em> live panel with <strong>Sean Tilley</strong> and <strong>Damon Outlaw</strong>.
+					<strong>Chris Trottier</strong> hosted an <em>AllYourBases</em> panel.
+					<strong><a href="../crowdbucks/">CrowdBucks</a></strong> — a Fediverse crowdfunding, tipping and payment platform founded by <strong>Massoud Seifi</strong> and <strong>Charles Iliya Krempeaux</strong> — was demoed there by Krempeaux.<sup><a href="#ref-author">58</a></sup>
+					Thirteen recordings went up on PeerTube, at the <strong>FediCon Videos</strong> channel on <code>spectra.video</code>, under <strong>CC BY-SA 4.0</strong>.
+				</dd>
+				<dt><time datetime="2025-08-27">August 27th, 2025</time> — SocialHub struggles</dt>
+				<dd>
+					<strong>SocialHub</strong>, the main ActivityPub community forum, <q>has been struggling how to continue the operation.</q><sup><a id="cite-socialhub-a" href="#ref-socialhub">55</a></sup>
+					The same disease as IFTAS, in a smaller organ.
+				</dd>
+				<dt><time datetime="2025-09">September 2025</time> — Mastodon starts selling services, and <q>Blueskyism</q></dt>
+				<dd>
+					Mastodon announces paid hosting and support services for the open social web — a nonprofit looking for revenue that is not donations.<sup><a href="#ref-mastodon-nonprofit">43</a></sup>
+					In the same month, after Charlie Kirk's murder, political calls for censorship and crackdowns in the US <q>started to include Bluesky</q>.<sup><a href="#ref-connectedplaces">45</a></sup>
+					<mark>The first time an Open Social Web network was treated by a government as a political target in its own right.</mark>
+				</dd>
+				<dt><time datetime="2025-10-29">October 29th, 2025</time> — coordination, and why it is hard</dt>
+				<dd>
+					Hof's piece on moderation coordination states the structural bind plainly: the Fediverse needs better moderation systems, and the very property that makes it the Fediverse makes building them collectively almost impossible.<sup><a href="#ref-connectedplaces">45</a></sup>
+				</dd>
+				<dt><time datetime="2025-12-10">December 10th, 2025</time> — the European Commission fines X €120M</dt>
+				<dd>
+					Under the <strong>Digital Services Act</strong>.<sup><a href="#ref-connectedplaces">45</a></sup>
+					<mark>Regulation enters this history as a force in its own right — and, from 2026 onward, becomes arguably the dominant one.</mark>
+				</dd>
+				<dt><time datetime="2025">2025</time> — Nostr plateaus</dt>
+				<dd>
+					A September 2025 analysis concludes Nostr's growth has <strong>stalled</strong> despite real improvements in client quality; a Nostr app builder writes at the end of the year that activity <q>has not only flatlined, but may have even declined.</q><sup><a id="cite-nostr2026-a" href="#ref-nostr2026">37</a></sup>
+					A 2026 estimate puts the genuinely active base in the <strong>high hundreds of thousands</strong>.
+					<mark>Nostr's technical bet — pure keypair identity, no servers that own you — remains the most elegant in the Open Social Web, and its social bet, a user base drawn almost entirely from Bitcoin culture, remains its binding constraint.</mark>
+				</dd>
+			</dl>
+		</section>
+		<section>
+			<h1>2026</h1>
+			<p>
+				The most recent year, and the one where the three big stories are regulation, standardization, and consolidation.
+			</p>
+			<dl>
+				<dt><time datetime="2026-01-21">January 21st, 2026</time> — <a href="../neynar/">Neynar</a> acquires Farcaster</dt>
+				<dd>
+					Romero and Srinivasan step away from day-to-day development; Neynar takes over maintaining the protocol.<sup><a href="#ref-farcaster">38</a></sup>
+					Romero had conceded in late 2025 that the team <q>hadn't found a sustainable growth mechanic for social.</q>
+					In <time datetime="2026-02">February 2026</time> both founders joined <strong>Tempo</strong>, a stablecoin payments venture.
+					The sale <q>sparks outrage</q> among users.
+					<mark>Of the four protocol families in this time-line, Farcaster raised by far the most money and is the first to have its stewardship sold.</mark>
+				</dd>
+				<dt><time datetime="2026-01">January 2026</time> — the ATProto standardization charter</dt>
+				<dd>
+					A working-group charter for the AT Protocol is published, beginning its move out of a single company's hands.<sup><a id="cite-bsky2026-a" href="#ref-bsky2026">49</a></sup>
+				</dd>
+				<dt><time datetime="2026-01">January 2026</time> — the Modal Foundation</dt>
+				<dd>
+					<strong><a href="../free-our-feeds/">Free Our Feeds</a></strong> fulfils its commitment to launch a public-interest tech foundation: the <strong>Modal Foundation</strong>, based in the Netherlands.<sup><a id="cite-freeourfeeds-a" href="#ref-freeourfeeds">52</a></sup>
+					<strong><a href="../eurosky/">Eurosky</a></strong> — building European social-media infrastructure on ATProto, aimed at developers and companies rather than consumers — becomes one of its initiatives.
+					<mark>The explicit goal is ATProto infrastructure that does not depend on an American company.</mark>
+				</dd>
+				<dt><time datetime="2026-03-19">March 19th, 2026</time> — Bluesky's $100M Series B</dt>
+				<dd>
+					Led by <strong>Bain Capital Crypto</strong>.<sup><a href="#ref-bsky2026">49</a></sup>
+					In the same month <strong>Jay Graber steps down as CEO</strong>, becoming Chief Innovation Officer, with <strong>Toni Schneider</strong> taking over.
+					<mark>Both facts are contentious inside the network</mark> — crypto-aligned capital in a protocol whose users were largely attracted by <em>not</em> being a crypto project, and a founder transition at the company that still operates most of the network's infrastructure.
+					<em>Reported by secondary sources; the exact dates vary between them.</em>
+				</dd>
+				<dt><time datetime="2026-03-26">March 26th–29th, 2026</time> — AtmosphereConf, Vancouver</dt>
+				<dd>
+					The second edition, and the venue at which the <strong>IETF chartering of the Authenticated Transfer Protocol working group</strong> was announced.<sup><a href="#ref-atmosphereconf">42</a></sup>
+					Hof's write-up, <cite>Reflections on AtmosphereConf</cite>, describes the network as a subculture with a <q>We Can Just Do Things</q> temperament.<sup><a href="#ref-connectedplaces">45</a></sup>
+				</dd>
+				<dt><time datetime="2026-04-15">April 2026</time> — the Sovereign Tech Agency funds Mastodon</dt>
+				<dd>
+					German public money for Mastodon's server-administration tooling.<sup><a id="cite-sovereigntech-a" href="#ref-sovereigntech">54</a></sup>
+					<mark>A third funding model, after donations and commercial services: the Open Social Web as public infrastructure.</mark>
+				</dd>
+				<dt><time datetime="2026-05-01">May 1st, 2026</time> — <q>Federation Has a European Legal Problem</q></dt>
+				<dd>
+					What the <strong>Russmedia</strong> ruling means for ActivityPub and ATProto.<sup><a id="cite-eulaw-a" href="#ref-eulaw">47</a></sup>
+					One of a run of 2026 pieces — on an EU ruling on algorithmic amplification in <time datetime="2026-07">July</time>, and on a German court in <time datetime="2026-09">September</time> that named Mastodon and Bluesky as <em>positive</em> examples of networks that could retain hosting protection — all circling the same question: <mark>European law is written for platforms, and a federated network is not one.</mark>
+				</dd>
+				<dt><time datetime="2026-05-11">May 11th, 2026</time> — the ATP working group is created at the IETF</dt>
+				<dd>
+					The <strong>Authenticated Transfer Protocol</strong> enters formal standards work.<sup><a href="#ref-bsky2026">49</a></sup>
+					<mark>ATProto's answer to the oldest criticism levelled at it — that unlike ActivityPub it was one company's protocol with no standards body behind it.</mark>
+				</dd>
+				<dt><time datetime="2026-07-03">July 3rd, 2026</time> — <a href="../atproto-spaces/">ATProto Spaces</a></dt>
+				<dd>
+					Proposal <strong>0016</strong> lands in <code>bluesky-social/proposals</code>, originally as <q>permissioned data</q>; it is renamed to <strong>Atproto Spaces</strong> around <time datetime="2026-09">late September 2026</time>.<sup><a id="cite-spaces-a" href="#ref-spaces">35</a></sup>
+					<mark>ATProto's attempt at the thing it has never had: data that is not public.</mark>
+					A <strong>space</strong> is <q>an authorization and sync boundary representing a shared social context</q> — not a server, not a place where data lives, but a boundary: a group of records and a rule about who may read them, with each user's records staying on that user's own PDS.
+					Private posts, group chats, paid newsletters, drafts, bookmarks, mutes.
+					Still a proposal as of <time datetime="2026-12">December 2026</time>; the implementation pull request is open and unmerged.
+				</dd>
+				<dt><time datetime="2026-07-29">July 29th, 2026</time> — Blacksky's public beta</dt>
+				<dd>
+					Blacksky Algorithms opens its public beta, with apps for iOS and Android.<sup><a href="#ref-blacksky">34</a></sup>
+					<em>Reported on Wikipedia; not verified here against a primary source.</em>
+				</dd>
+				<dt><time datetime="2026-08-07">August 7th, 2026</time> — Bluesky and the AT Protocol trademark</dt>
+				<dd>
+					Bluesky takes ownership of the <strong>AT Protocol</strong> trademark, framed as being <q>to shield the ecosystem and make sure it can be used as widely as possible.</q><sup><a href="#ref-bsky2026">49</a></sup>
+					<mark>Read generously it is defensive; read sceptically it is one company holding the name of a protocol it is simultaneously handing to the IETF.</mark>
+					On <time datetime="2026-08-13">August 13th, 2026</time> <strong>Bluesky Protocol Services</strong> launches as a separate brand for the public infrastructure Bluesky runs — a formal separation of <em>the company's app</em> from <em>the company's infrastructure</em>.
+				</dd>
+				<dt><time datetime="2026-08-07">August 7th–8th, 2026</time> — <a href="../fedicon/">FediCon 2026</a>, inside FOSSY</dt>
+				<dd>
+					<mark>The second FediCon</mark> — no longer stand-alone, but <q>Part of: FOSSY 2026</q>, co-located on the <strong>UBC campus</strong> in Vancouver, with ticketing handled through FOSSY.<sup><a href="#ref-fediconsite">59</a></sup>
+					<strong>FediCon ran August 7th–8th; FOSSY ran August 6th–9th.</strong><sup><a href="#ref-author">58</a></sup>
+					Recordings of the 2026 talks have not been posted as of <time datetime="2026-12-22">December 22nd, 2026</time>.
+					<a href="../evan-prodromou/">Evan Prodromou</a> keynoted with <q>10 Ways To Grow The Fediverse</q> and <strong>Daniel Supernault</strong> with <q>Loops: One Year Later</q>; the programme also carried <strong>Julian Lam</strong>, <strong>Maho Pacheco</strong> (BadgeFed), <strong>Dmitry Skavish</strong> (Welley, <q>Groups, Channels, and a New DID Approach</q>), <strong>Django Doucet</strong> (<a href="../wordpress-activitypub/">WordPress-ActivityPub</a>), <strong>Vagrant Cascadian</strong> (Debian, on off-grid inter-neighbourhood networks), <strong>Matt Baer</strong> (Write.as, WriteFreely), <strong>Ben Pate</strong>, and <strong>Anthony Zone</strong> on a <em>FireSide Fedi</em> panel.
+					<mark>Folding a protocol conference into a general free-software conference is itself a statement</mark> — that the open social web is now one part of the wider free-software world rather than a scene that needs its own room.
+				</dd>
+				<dt><time datetime="2026">2026</time> — Mastodon 4.6, 4.7, and the 5.0 preview</dt>
+				<dd>
+					<strong>4.6</strong> brought <strong>Collections</strong> (Mastodon's answer to starter packs) and redesigned profiles; <strong>4.7</strong> was mostly back-end — encrypted private keys, smoother migrations, and the ability to recognise a remote account that has changed its handle via its underlying ActivityPub identifier, though users still cannot change their own.<sup><a id="cite-mastodon2026-a" href="#ref-mastodon2026">48</a></sup>
+					A <strong>5.0 preview</strong> appeared on mastodon.social in <time datetime="2026-10">October 2026</time> with a redesigned web interface and a pop-out composer; <q>reception has been fairly mixed.</q>
+					A <strong>Discovery Week</strong> study concluded that Mastodon's interface is hard for newcomers — <mark>a decade-old criticism, finally measured by the project itself.</mark>
+				</dd>
+				<dt><time datetime="2026-11">November 2026</time> — the EU KIDS Act</dt>
+				<dd>
+					The proposed Act dominates European fediverse discussion; Hof's argument is that it <q>makes it harder to escape Mark Zuckerberg</q>, because compliance burdens written for very large platforms fall hardest on the small ones.<sup><a href="#ref-eulaw">47</a></sup>
+					<mark>The defining risk of this era: that regulation aimed at Big Tech makes running a 200-person Mastodon server illegal by accident.</mark>
+				</dd>
+				<dt><time datetime="2026-12">December 2026</time> — <a href="../activitypub/">ActivityPub 1.1</a>, first public working draft</dt>
+				<dd>
+					The W3C publishes the first public working draft of <strong>ActivityPub 1.1</strong> — <q>almost nine years after ActivityPub became a web standard.</q><sup><a id="cite-ap11-a" href="#ref-ap11">46</a></sup>
+					The Social Web Working Group had been <strong>re-chartered in 2026</strong> to produce it.
+					<mark>The protocol that ran the Fediverse for nine years without a revision is finally being revised</mark> — and Hof's accompanying piece, <cite>Who Looks After ActivityPub?</cite>, asks the question that the whole decade has been dodging: who, exactly, decides?
+				</dd>
+			</dl>
+		</section>
+	</section>
+	<section id="controversies">
+		<h1>Controversies And Contentious Topics</h1>
+		<p>
+			These are gathered here for reference; each is also in the time-line, on its date.
+			<mark>They are not scandals attached to the history — several of them <em>are</em> how the Open Social Web decided what it was.</mark>
+		</p>
+		<dl>
+			<dt><a href="../gab/">Gab</a>, and what an open licence permits <span>(<time datetime="2019">2019</time>)</span></dt>
+			<dd>
+				Free software cannot stop you being used by people you despise.
+				The Fediverse's answer — mass defederation — established that <strong>the network's governance is social, not legal</strong>.
+				The people who find that reassuring and the people who find that terrifying are both describing the same mechanism.
+			</dd>
+			<dt><a href="../playvicious-social/">PlayVicious</a>, <a href="../fediblock/">#Fediblock</a>, and <a href="../the-bad-space/">The Bad Space</a> <span>(<time datetime="2021">2021</time>–)</span></dt>
+			<dd>
+				Whether the Fediverse is structurally hostile to Black users, and whether shared blocklists are a safety tool or an unaccountable power.
+				The closure of playvicious.social, and the harassment and DDoS that followed Ro's blocklist work, are the hardest facts in this history to argue away.
+			</dd>
+			<dt><a href="../threads/">Threads</a> and the <a href="../anti-meta-fedi-pact/">Anti-Meta Fedi Pact</a> <span>(<time datetime="2023">2023</time>–)</span></dt>
+			<dd>
+				Does federating with Meta prove the protocol won, or start the <q>embrace, extend, extinguish</q> clock?
+				Settled, so far, by instances individually — and by the striking fact that almost no Threads user opted in.
+			</dd>
+			<dt><a href="../csam-report/">The Stanford CSAM report</a> <span>(<time datetime="2023">2023</time>)</span></dt>
+			<dd>
+				Whether decentralization makes child-safety enforcement structurally harder, and whether the Fediverse's reaction to being told so was defensiveness or a fair objection to how it was reported.
+			</dd>
+			<dt><a href="../bridgy-fed/">Bridging, and consent</a> <span>(<time datetime="2024">2024</time>)</span></dt>
+			<dd>
+				Is a public post on an open protocol <em>already</em> consented to republication anywhere, or does reach require permission?
+				The Fediverse's two self-images — an open network, and a set of consenting communities — are genuinely incompatible here, and the Bridgy Fed fight is where that became impossible to ignore.
+			</dd>
+			<dt><a href="../christine-lemmer-webber/">Is Bluesky decentralized?</a> <span>(<time datetime="2024">2024</time>–)</span></dt>
+			<dd>
+				Credible exit versus actual federation; custodial keys; a single relay and a single DM service.
+				The most intellectually serious disagreement in the Open Social Web, conducted largely in good faith by both sides, and not resolved.
+			</dd>
+			<dt>Who pays for the commons? <span>(<time datetime="2025">2025</time>–)</span></dt>
+			<dd>
+				<a href="../iftas/">IFTAS</a> shutting down, SocialHub struggling, <a href="../blacksky/">Blacksky</a> unable to pay its own full-time contributors, Mastodon selling services, the Sovereign Tech Agency stepping in.
+				<mark>No answer yet, and this is the problem most likely to decide how this history ends.</mark>
+			</dd>
+			<dt>Capital <span>(<time datetime="2024">2024</time>–)</span></dt>
+			<dd>
+				Bluesky's crypto-aligned investors and $100M Series B; Farcaster's $180M and subsequent sale to <a href="../neynar/">Neynar</a>; Nostr's dependence on Jack Dorsey's donations.
+				Three different ways of funding an open protocol, and three different sets of people with reason to worry.
+			</dd>
+			<dt>Governance, and the single maintainer <span>(ongoing)</span></dt>
+			<dd>
+				Mastodon's dismantling of its own BDFL structure; <a href="../firefish/">Firefish</a>'s collapse when one developer stepped back; <a href="../pixelfed/">Pixelfed</a>'s key-person risk; the <a href="../akkoma/">Akkoma</a> fork; <q>Who Looks After ActivityPub?</q>
+				<mark>The recurring discovery that a decentralized network can still have terrifyingly centralized dependencies — on people.</mark>
+			</dd>
+			<dt>Regulation <span>(<time datetime="2025">2025</time>–)</span></dt>
+			<dd>
+				The DSA, the Russmedia ruling, the EU rulings on algorithmic amplification, the proposed EU KIDS Act, and age-verification laws.
+				All of it written on the assumption that an online service has an owner.
+			</dd>
+		</dl>
+	</section>
+	<section>
+		<h1>See Also</h1>
+		<ul>
+			<li><a href="../">Open Social Web</a></li>
+			<li><a href="../fediverse/">Fediverse</a></li>
+			<li><a href="../atmosphere/">ATmosphere</a></li>
+			<li><a href="../activitypub/">ActivityPub</a></li>
+			<li><a href="../atproto/">AT-Protocol (<abbr title="AT-Protocol">ATProto</abbr>)</a></li>
+			<li><a href="../nostr/">Nostr</a></li>
+			<li><a href="../farcaster/">Farcaster</a></li>
+			<li><a href="../secure-scuttlebutt/">Secure Scuttlebutt</a></li>
+		</ul>
+	</section>
+	<section>
+		<h1>References</h1>
+		<p>
+			Sources are grouped by subject.
+			Where a claim rests on a source that could not be read directly, or on a community wiki rather than a primary record, the entry says so.
+		</p>
+		<ol>
+			<li id="ref-evan">
+				The first post on the Fediverse.
+				<cite><a href="https://identi.ca/evan/note/Y0QwGyc1QYilqqawkDrQlg">note by Evan Prodromou</a></cite>, Identi.ca.
+				Prodromou's own anniversary posts —
+				<cite><a href="https://cosocial.ca/@evan/110385636249899888">Fifteen years ago tomorrow I published the first …</a></cite>, <time datetime="2023-05-17">May 17th, 2023</time>, and
+				<cite><a href="https://cosocial.ca/@evan/112457047627977316">Sixteen years ago tomorrow I published the first …</a></cite>, <time datetime="2024-05-17">May 17th, 2024</time>.
+				Corroborated independently by <cite><a href="https://web.gnusocial.jp/post/2023/06/01/7046/">投稿ベースの分散SNS誕生15周年</a></cite>, <time datetime="2023-06-01">June 1st, 2023</time>, which also gives 2008-05-18.
+				<a href="#cite-evan-a">&#8617;</a>
+			</li>
+			<li id="ref-identica">
+				<cite><a href="https://en.wikipedia.org/wiki/Identi.ca">Identi.ca</a></cite>, English Wikipedia.
+				Source of the July 2nd, 2008 public launch and the first-24-hours figures.
+				<a href="#cite-identica-a">&#8617;</a>
+			</li>
+			<li id="ref-fosdem10">
+				<cite><a href="https://archive.fosdem.org/2010/interview/evan-prodromou.html">Interview: Evan Prodromou</a></cite>, FOSDEM 2010.
+				<q>I started StatusNet in May of 2008 and launched Identi.ca in July of 2008.</q>
+				<a href="#cite-fosdem10-a">&#8617;</a>
+			</li>
+			<li id="ref-omb">
+				OpenMicroBlogging, Laconica, StatusNet and OStatus.
+				<cite><a href="https://en.wikipedia.org/wiki/OpenMicroBlogging">OpenMicroBlogging</a></cite>, English Wikipedia;
+				<cite><a href="https://www.limswiki.org/index.php/StatusNet">StatusNet</a></cite>, LIMSWiki;
+				and <cite><a href="https://im.youronly.one/yuki/kb/ddfon/federated-social-network-timeline/">The federated SNS timeline (a fediverse history)</a></cite>, a community-maintained timeline.
+				Sources of the 2009-08-28 rename at 0.8.1 and the 2010-03-03 OStatus switch at 0.9.0.
+				<a href="#cite-omb-a">&#8617;</a>
+			</li>
+			<li id="ref-gnusocial">
+				<cite><a href="https://en.wikipedia.org/wiki/GNU_social">GNU social</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Pump.io">Pump.io</a></cite>, English Wikipedia.
+				The 2012-12-18 end-of-StatusNet announcement, E14N, and the June 2013 merge.
+				<a href="#cite-gnusocial-a">&#8617;</a>
+			</li>
+			<li id="ref-indieweb">
+				<cite><a href="https://indieweb.org/timeline">timeline</a></cite>,
+				<cite><a href="https://indieweb.org/OpenID">OpenID</a></cite> and
+				<cite><a href="https://indieweb.org/standards">specifications</a></cite>, IndieWeb wiki;
+				<cite><a href="https://indieauth.com/history">The History of IndieAuth</a></cite>;
+				<cite><a href="https://book.micro.blog/microformats/">Microformats</a></cite>, <cite>Indie Microblogging</cite>;
+				and <cite><a href="https://www.w3.org/2005/Incubator/socialweb/wiki/OneLiners">OneLiners</a></cite>, W3C Social Web XG wiki (the OpenSocial description).
+				<a href="#cite-indieweb-a">&#8617;</a>
+			</li>
+			<li id="ref-diso">
+				<cite><a href="https://diso-project.org/">DiSo Project</a></cite>.
+				Archive runs December 2007 – February 2010.
+				<a href="#cite-diso-a">&#8617;</a>
+			</li>
+			<li id="ref-diaspora">
+				<cite><a href="https://en.wikipedia.org/wiki/Diaspora_(social_network)">Diaspora (social network)</a></cite>, English Wikipedia, and
+				<cite><a href="https://fediverse.party/en/diaspora/">diaspora</a></cite>, Fediverse.Party.
+				<a href="#cite-diaspora-a">&#8617;</a>
+			</li>
+			<li id="ref-friendica">
+				Friendica, Red/Redmatrix, Hubzilla and Zot.
+				<cite><a href="https://hubzilla.org/page/info/timeline">Hubzilla Timeline and History</a></cite> (the project's own);
+				<cite><a href="https://joinfediverse.wiki/index.php?title=History_of_the_Fediverse">History of the Fediverse</a></cite>, Join the Fediverse wiki;
+				and <cite><a href="https://nexusofprivacy.net/mastodon-a-partial-history/">Mastodon: a partial history (DRAFT)</a></cite>, Nexus of Privacy.
+				These disagree on whether Zot is 2011 or 2012; this page follows Hubzilla's own timeline.
+				<a href="#cite-friendica-a">&#8617;</a>
+			</li>
+			<li id="ref-ssb">
+				<cite><a href="https://en.wikipedia.org/wiki/Secure_Scuttlebutt">Secure Scuttlebutt</a></cite>, English Wikipedia, and
+				André Staltz, <cite><a href="https://staltz.com/an-off-grid-social-network.html">An off-grid social network</a></cite>.
+				Wikipedia flags the <q>created in 2014 by Dominic Tarr</q> claim with <em>citation needed</em>; the 2014-05-11 first release is given consistently across the wiki-derived sources.
+				<a href="#cite-ssb-a">&#8617;</a>
+			</li>
+			<li id="ref-fediverse-word">
+				The word <q>fediverse</q>.
+				Wiktionary, <cite>Fediverse</cite> — etymology <q>Blend of federation + universe</q>, earliest known Twitter use cited as Mark Eckenwiler, <time datetime="2012-05-25">May 25th, 2012</time>.
+				See also <cite><a href="https://socialhub.activitypub.rocks/t/clarifying-the-origin-and-evolution-of-the-term-the-fediverse/4605">Clarifying the origin and evolution of the term “the fediverse”</a></cite>, SocialHub, and
+				<cite><a href="https://en.wikipedia.org/wiki/Talk:Fediverse">Talk:Fediverse</a></cite>, English Wikipedia, where the difficulty of sourcing the term is discussed directly.
+				<em>Well supported, not independently verified.</em>
+				<a href="#cite-fediverse-word-a">&#8617;</a>
+			</li>
+			<li id="ref-w3c-ap">
+				The W3C record.
+				<cite><a href="https://www.w3.org/news/2018/activitypub-is-now-a-w3c-recommendation/">ActivityPub is now a W3C Recommendation</a></cite>, <time datetime="2018-01-23">January 23rd, 2018</time>;
+				<cite><a href="https://www.w3.org/standards/history/activitypub/">ActivityPub publication history</a></cite>;
+				<cite><a href="https://www.w3.org/groups/wg/social/publications/">Publications</a></cite>, Social Web Working Group;
+				<cite><a href="https://activitypub.rocks/">ActivityPub Rocks!</a></cite> (the specifications table, source of the 2017-05-23 ActivityStreams 2.0 date);
+				and <cite><a href="https://w3.org/TR/social-web-protocols">Social Web Protocols</a></cite>.
+				<a href="#cite-w3c-ap-a">&#8617;</a>
+			</li>
+			<li id="ref-w3c-webmention">
+				<cite><a href="https://www.w3.org/news/2017/webmention-is-a-w3c-recommendation/">Webmention is a W3C Recommendation</a></cite> and
+				<cite><a href="https://www.w3.org/standards/history/webmention/">Webmention publication history</a></cite>, W3C.
+				Recommendation <time datetime="2017-01-12">January 12th, 2017</time>.
+				<em>Note:</em> exact Recommendation dates for WebSub and Micropub, and for WebFinger (RFC 7033), were not pinned down for this page; years only are given in the text.
+				<a href="#cite-w3c-webmention-a">&#8617;</a>
+			</li>
+			<li id="ref-mastodon-origin">
+				Mastodon's founding.
+				<cite><a href="https://blog.joinmastodon.org/2018/10/mastodons-2-year-anniversary/">Mastodon's 2 Year Anniversary</a></cite>, Mastodon Blog — the source of the October 6th, 2016 Hacker News date;
+				<cite><a href="https://joinmastodon.org/about">About</a></cite>, joinmastodon.org;
+				<cite><a href="https://en.wikipedia.org/wiki/Eugen_Rochko">Eugen Rochko</a></cite>, English Wikipedia (the 2016-03-16 initial release);
+				and <cite><a href="https://changelog.com/podcast/315">Changelog Interviews, Episode 315</a></cite>, in which Rochko recalls November rather than October.
+				<a href="#cite-mastodon-origin-a">&#8617;</a>
+			</li>
+			<li id="ref-pleroma">
+				<cite><a href="https://pleroma.social/blog/2019/02/22/pleroma-0.9.9/">Pleroma's First Release! 0.9.9</a></cite> and
+				<cite><a href="https://pleroma.social/blog/2019/06/28/pleroma-1.0.0/">Pleroma 1.0.0</a></cite>, Pleroma Blog.
+				The project's own blog gives <q>the first commit in Pleroma happened 2016, on October 26th</q>; a Wikipedia mirror gives 2017-03-17 for the first commit to the backend repository.
+				<a href="#cite-pleroma-a">&#8617;</a>
+			</li>
+			<li id="ref-akkoma">
+				<cite><a href="https://akkoma.social/">Be very cool on the internet</a></cite> (Akkoma's site and FAQ);
+				the repository README at <cite><a href="https://github.com/Hostdon/akkoma">Hostdon/akkoma</a></cite>;
+				and <cite><a href="https://www.wikiwand.com/en/articles/Akkoma">Akkoma</a></cite>.
+				The long-form fork explanation is dated <time datetime="2022-06-24">June 24th, 2022</time> at <code>coffee-and-dreams.uk</code>.
+				<em>Not read directly; cited from Akkoma's FAQ.</em>
+				<a href="#cite-akkoma-a">&#8617;</a>
+			</li>
+			<li id="ref-misskey">
+				<cite><a href="https://en.wikipedia.org/wiki/Misskey">Misskey</a></cite>, English Wikipedia, and
+				<cite><a href="https://misskey-hub.net/en/docs/misskey.html">What is Misskey?</a></cite>, Misskey Hub.
+				Year 2014; month and exact first release not established.
+				<a href="#cite-misskey-a">&#8617;</a>
+			</li>
+			<li id="ref-firefish">
+				Calckey, Firefish, Iceshrimp and Sharkey.
+				<cite><a href="https://beehaw.org/post/6709040">Calckey rebrands to Firefish</a></cite>, Beehaw;
+				<cite><a href="https://web.gnusocial.jp/post/2023/07/21/7586/">改版: Firefish v1.0</a></cite>, <time datetime="2023-07-21">July 21st, 2023</time>;
+				<cite><a href="https://thelemmy.club/post/6907637">Firefish has been abandoned.</a></cite>;
+				<cite><a href="https://butthurtfork.com/fork/firefish">Firefish (Calckey) — The Butthurt Fork</a></cite>;
+				and <cite><a href="https://jayeless.net/wiki/fediverse.html">Fediverse</a></cite>, Jayeless.net.
+				<strong>All community sources.</strong> They disagree on whether Firefish effectively ended in late 2023 or mid-2024; both readings are given in the text.
+				<a href="#cite-firefish-a">&#8617;</a>
+			</li>
+			<li id="ref-peertube">
+				<cite><a href="https://en.wikipedia.org/wiki/PeerTube">PeerTube</a></cite>, English Wikipedia;
+				<cite><a href="https://framablog.org/2018/10/15/peertube-1-0-the-free-libre-and-federated-video-platform/">PeerTube 1.0: the free/libre and federated video platform</a></cite>, Framablog, <time datetime="2018-10-15">October 15th, 2018</time>;
+				and the campaign wall at <cite><a href="https://www.kisskissbankbank.com/en/projects/peertube-a-free-and-federated-video-platform/wall">PeerTube, a free and federated video platform</a></cite>, KissKissBankBank.
+				Nothing supported the sometimes-cited 2015 start; 2017 is what the sources give.
+				<a href="#cite-peertube-a">&#8617;</a>
+			</li>
+			<li id="ref-pixelfed">
+				Pixelfed and Loops.
+				<cite><a href="https://en.wikipedia.org/wiki/Pixelfed">Pixelfed</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Loops_(app)">Loops (app)</a></cite>, English Wikipedia;
+				<cite><a href="https://techcrunch.com/2025/01/14/decentralized-instagram-alternative-pixelfed-launches-mobile-apps/">Decentralized Instagram alternative Pixelfed launches mobile apps</a></cite>, TechCrunch, <time datetime="2025-01-14">January 14th, 2025</time>;
+				<cite><a href="https://wedistribute.org/2024/03/loops-by-pixelfed/">Pixelfed introduces Loops, a Short-Form Video App</a></cite> and
+				<cite><a href="https://wedistribute.org/2025/08/big-updates-are-coming-to-loops/">Big Updates Are Coming to Loops</a></cite>, We Distribute;
+				and <cite><a href="https://pixelfed.blog/press/pixelfed-kickstarter-2025.pdf">Press release</a></cite>, pixelfed.blog.
+				Sources give three different start dates for Loops — a 2019 Pixelfed feature, a March 2024 announcement, an October 2024 release.
+				<a href="#cite-pixelfed-a">&#8617;</a>
+			</li>
+			<li id="ref-mastohost">
+				<cite><a href="https://masto.host/">Masto.host</a></cite>, with
+				<cite><a href="https://masto.host/tos">Terms of Service</a></cite> and
+				<cite><a href="https://masto.host/privacy/">Privacy Policy</a></cite> — the sources of the <q>0 to running 100 Mastodon servers</q> line, the WAP/Unipessoal corporate structure, and the open-beta status.
+				The <q>Since 2017</q> founding date is from the directory listing at
+				<cite><a href="https://connect.fediforum.org/open-social-web-platform-managed-hosting/masto.host/">masto.host</a></cite>, FediForum Connect, and is <strong>not confirmed by a primary source</strong>.
+				<a href="#cite-mastohost-a">&#8617;</a>
+			</li>
+			<li id="ref-spacehost">
+				<cite><a href="https://spacehost.dev/">SpaceHost</a></cite> — read directly <time datetime="2026-12-22">December 22nd, 2026</time>; a single page, no dates, no pricing, no named operator, with the waitlist still live. <code>/about/</code> and <code>/blog/</code> both 404.
+				Chris Trottier's announcement, <cite><a href="https://mastodon.social/@atomicpoet/109819344666098449">🥳 HOORAY! 🥳 #SpaceHost is ta…</a></cite>, dates the launch to early February 2023.
+				<cite><a href="https://codeberg.org/fediverse/fediparty/wiki/Hosting-services-offering-managed-fediverse-servers">Hosting services offering managed fediverse servers</a></cite>, <code>fediverse/fediparty</code> on Codeberg, lists it as Canadian and <q>Shut down in 2025</q> — which the live site contradicts.
+				<a href="#cite-spacehost-a">&#8617;</a>
+			</li>
+			<li id="ref-greatape">
+				GreatApe.
+				<cite><a href="https://codeberg.org/greatape/littleape">greatape/littleape</a></cite>, Codeberg, and the earlier <code>reiver/greatape_old</code> repository;
+				with <cite><a href="https://mastodon.social/@atomicpoet/109547979293804109">a post by Chris Trottier</a></cite> dating public discussion to around December 2022.
+				Source of the sign-in-with-Mastodon/Pixelfed/Misskey/PeerTube design, the LittleApe / LogJam / GoldGorilla components, and the AGPL licensing.
+				<strong>The dates come from the author's own Mastodon posts</strong>, identified by him and read through the Mastodon API:
+				<a href="https://mastodon.social/@reiver/109280772735288142">the first public post</a>, <code>created_at</code> <strong>2022-11-03T16:17:39.759Z</strong> — a single 1000&#215;1000 PNG, the text <code>#GreatApe</code> and a full stop, posted from Tusky, with no alt text;
+				and the <a href="https://mastodon.social/@reiver/tagged/greatape?boosts=1"><code>#GreatApe</code> tag timeline</a>, which carries the 2025-04-15 login-flow thread, the <q>first public GreatApe conversation</q> posts of 2025-05-21, the 2025-05-22 <q>We have been using GreatApe internally since 2023</q> and <q>push out a public release</q> posts, the 2025-05-29/30 ActivityPub inbox-outbox thread, and the 2025-06-06 <q>You can try an early MVP here</q> post.
+				Chris Trottier's <a href="https://mastodon.social/@atomicpoet/109547979293804109">post of 2022-12-20</a> is later, and is what secondary coverage had been dating the project from.
+				<em>Note:</em> the tag timeline's web page needs JavaScript and returns nothing to a plain fetch; the API does not.
+				<a href="#cite-greatape-a">&#8617;</a>
+			</li>
+			<li id="ref-gab">
+				<cite><a href="https://blog.joinmastodon.org/2019/07/statement-on-gabs-fork-of-mastodon/">Gab switches to Mastodon's code</a></cite>, Mastodon Blog, <time datetime="2019-07">July 2019</time> (updated with the October 2021 cease-and-desist), and
+				<cite><a href="https://en.wikipedia.org/wiki/Gab_(social_network)">Gab (social network)</a></cite>, English Wikipedia.
+				<strong>Note:</strong> the Gab-side account here comes largely from Mastodon's own statement and reporting that relies on it.
+				<a href="#cite-gab-a">&#8617;</a>
+			</li>
+			<li id="ref-truthsocial">
+				<cite><a href="https://www.vice.com/en/article/truth-social-is-mastodon-trump/">Mastodon's Founder Says Trump's New Social Network Is Just Mastodon</a></cite>, Vice.
+				The licence at issue is the <strong>AGPLv3</strong>, not the plain GPL — a distinction frequently got wrong.
+				<a href="#cite-truthsocial-a">&#8617;</a>
+			</li>
+			<li id="ref-exodus2022">
+				The November 2022 migration.
+				<cite><a href="https://techcrunch.com/2022/11/03/decentralized-social-network-mastodon-grows-to-655k-users-in-wake-of-elon-musks-twitter-takeover">Decentralized social network Mastodon grows to 655K users…</a></cite> and
+				<cite><a href="https://techcrunch.com/2022/11/07/boosted-by-twitter-drama-mastodon-reaches-1-million-active-monthly-users">Boosted by Twitter drama, Mastodon reaches 1 million active monthly users</a></cite>, TechCrunch;
+				<cite><a href="https://www.bloomberg.com/news/articles/2022-11-07/mastodon-struggles-to-keep-up-with-surge-of-new-users-fleeing-twitter">Mastodon Struggles to Keep Up With Flood of Twitter Defectors</a></cite>, Bloomberg, <time datetime="2022-11-07">November 7th, 2022</time> (the 489,003 figure);
+				<cite><a href="https://www.npr.org/2022/11/10/1135243276/mastodon-twitter-elon-musk">NPR</a></cite>;
+				and <cite><a href="https://www.neowin.net/news/half-a-million-people-join-the-fediverse-in-november-most-joining-mastodon/">Half a million people join the fediverse in November</a></cite>, Neowin.
+				Rochko's own MAU figures differ between accounts; both are given in the text.
+				<a href="#cite-exodus2022-a">&#8617;</a>
+			</li>
+			<li id="ref-threadiverse">
+				<cite><a href="https://fediversereport.com/lemmy-and-kbin/">Lemmy and Kbin</a></cite>, Fediverse Report;
+				<cite><a href="https://thenexusofprivacy.net/8-days-later-draft-kbin-lemmy-landed-gentry/">Eight days later: Kbin, Lemmy, the landed gentry, and the rise of the “threadiverse”</a></cite>, Nexus of Privacy;
+				<cite><a href="https://lemmy.world/post/24319468">[Fedi history clarification] The term “threadiverse”…</a></cite>, lemmy.world;
+				and <cite><a href="https://cenotaph.prose.sh/threadiverse">The Threadiverse — An introductory primer</a></cite>.
+				The later MAU figures are from informal, user-run statistics.
+				<a href="#cite-threadiverse-a">&#8617;</a>
+			</li>
+			<li id="ref-csam">
+				David Thiel and Renée DiResta.
+				<cite><a href="https://stacks.stanford.edu/file/druid:vb515nd6874/20230724-fediverse-csam-report.pdf">Child Safety on Federated Social Media</a></cite>, Stanford Internet Observatory, <time datetime="2023-07-24">July 24th, 2023</time>
+				(<a href="https://purl.stanford.edu/vb515nd6874">permanent record</a>).
+				See also <cite><a href="https://fsi.stanford.edu/news/addressing-child-exploitation-federated-social-media">Addressing Child Exploitation on Federated Social Media</a></cite>, Stanford FSI, and
+				<cite><a href="https://www.w3.org/wiki/ActivityPub/Primer/Detecting_and_Reporting_CSAM">ActivityPub/Primer/Detecting and Reporting CSAM</a></cite>, W3C wiki.
+				<a href="#cite-csam-a">&#8617;</a>
+			</li>
+			<li id="ref-threads">
+				<cite><a href="https://wiki.social.coop/wiki/Federation_with_Threads">Federation with Threads</a></cite>, social.coop wiki — the most carefully dated record of this sequence, including the June 19th, 2023 Anti-Meta Fedi Pact discussion and the February 7th, 2025 defederation vote;
+				<cite><a href="https://www.federatedmind.com/threads-enters-the-fediverse/">Threads Entered the Fediverse (With Caveats)</a></cite>, Federated Mind (the Arizona State University opt-in figures);
+				and <cite><a href="https://lists.w3.org/Archives/Public/public-swicg/2023Dec/0046.html">Re: Threads testing federation via ActivityPub</a></cite>, W3C SWICG list.
+				The state of Threads federation in 2026 is <strong>disputed between sources</strong>.
+				<a href="#cite-threads-a">&#8617;</a>
+			</li>
+			<li id="ref-bridgy">
+				<cite><a href="https://techcrunch.com/2024/06/05/bluesky-and-mastodon-users-can-now-talk-to-each-other-with-bridgy-fed">Bluesky and Mastodon users can now talk to each other with Bridgy Fed</a></cite>, TechCrunch, <time datetime="2024-06-05">June 5th, 2024</time>;
+				Ryan Barrett, <cite><a href="https://snarfed.org/2024-01-21_moderate-people-not-code">Moderate people, not code</a></cite>;
+				<cite><a href="https://wedistribute.org/2024/02/tear-down-walls-not-bridges/">Tear Down Walls, and Build Bridges</a></cite>, We Distribute;
+				<cite><a href="https://www.uncharted-worlds.org/blog/2024/02/opt-in-versus-opt-out/">Opt-in versus opt-out</a></cite>;
+				<cite><a href="https://nexusofprivacy.net/consent-for-fediverse-developers/">Eight tips about consent for fediverse developers</a></cite>, Nexus of Privacy;
+				and <cite><a href="https://www.wrecka.ge/bridges-scruples/">Bridges &amp; scruples</a></cite>.
+				<a href="#cite-bridgy-a">&#8617;</a>
+			</li>
+			<li id="ref-bluesky">
+				<cite><a href="https://en.wikipedia.org/wiki/Bluesky">Bluesky</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Jay_Graber">Jay Graber</a></cite>, English Wikipedia.
+				Sources for the December 2019 announcement, the August 2021 hire, ADX, the October 2021 incorporation, the February 2022 board seat and the May 2024 departure.
+				<a href="#cite-bluesky-a">&#8617;</a>
+			</li>
+			<li id="ref-bsky-growth">
+				<cite><a href="https://bsky.social/about/blog/01-17-2025-moderation-2024">Bluesky 2024 Moderation Report</a></cite>, <time datetime="2025-01-17">January 17th, 2025</time> — the 2.89M → 25.94M and 66,308 figures, from Bluesky itself;
+				<cite><a href="https://techcrunch.com/2024/09/16/bluesky-now-has-10-million-users/">Bluesky now has more than 10M users</a></cite> and
+				<cite><a href="https://techcrunch.com/2024/08/31/bluesky-tops-app-charts-and-sees-all-time-highs-after-brazil-bans-x">Bluesky tops app charts and sees all-time highs after Brazil bans X</a></cite>, TechCrunch;
+				<cite><a href="https://www.cnbc.com/2024/09/04/social-media-platform-bluesky-attracts-millions-in-brazil-after-judge-bans-musks-x-.html">Social media platform Bluesky attracts millions in Brazil after judge bans Musk's X</a></cite>, CNBC;
+				and <cite><a href="https://dc.fortune.com/2024/02/14/bluesky-user-growth-federation-moderation-x-twitter-mastodon-threads-meta-jay-graber">Fortune</a></cite>, <time datetime="2024-02-14">February 14th, 2024</time>, for the federation rollout.
+				The day-level November 2024 figures are secondary.
+				<a href="#cite-bsky-growth-a">&#8617;</a>
+			</li>
+			<li id="ref-dustycloud">
+				Christine Lemmer-Webber,
+				<cite><a href="https://dustycloud.org/blog/how-decentralized-is-bluesky/">How decentralized is Bluesky really?</a></cite>, <time datetime="2024-11-22">November 22nd, 2024</time>, and
+				<cite><a href="https://dustycloud.org/blog/re-re-bluesky-decentralization/">Re: Re: Bluesky and Decentralization</a></cite>, <time datetime="2024-12-13">December 13th, 2024</time>.
+				Bryan Newbold's <cite>Reply on Bluesky and Decentralization</cite> is <em>not read directly here</em>; it is described via Lemmer-Webber's follow-up.
+				See also <cite><a href="https://simonwillison.net/2024/Nov/22/how-decentralized-is-bluesky-really/">Simon Willison's link blog</a></cite>.
+				<a href="#cite-dustycloud-a">&#8617;</a>
+			</li>
+			<li id="ref-blacksky">
+				<cite><a href="https://en.wikipedia.org/wiki/Blacksky">Blacksky</a></cite>, English Wikipedia (including the July 29th, 2026 public beta, <em>not independently verified</em>);
+				<cite><a href="https://blackskyweb.xyz/blog/">Publications</a></cite>, Blacksky Algorithms;
+				<cite><a href="https://opencollective.com/blacksky">Blacksky Algorithms</a></cite>, Open Collective (the funding figures);
+				<cite><a href="https://nonprofitquarterly.org/building-blacksky/">Building #Blacksky</a></cite>, Nonprofit Quarterly;
+				<cite><a href="https://cyber.harvard.edu/people/rudy-fraser">Rudy Fraser</a></cite>, Berkman Klein Center;
+				<cite><a href="https://wedistribute.org/podcast/blacksky-rudy-fraser/">Decentered S1E6: Beautiful Blacksky with Rudy Fraser</a></cite>, We Distribute;
+				and <cite><a href="https://plurality.leaflet.pub/3mfergx7i7c2b">Rethinking Bluesky's “Decentralization”: An Assessment as of January 2026</a></cite>.
+				Much of the origin story is self-reported in interviews.
+				<a href="#cite-blacksky-a">&#8617;</a>
+			</li>
+			<li id="ref-spaces">
+				<cite><a href="https://github.com/bluesky-social/proposals/blob/main/0016-permissioned-data/README.md">Proposal 0016, “Atproto Spaces”</a></cite>, <code>bluesky-social/proposals</code>;
+				<cite><a href="https://github.com/bluesky-social/proposals/pull/94">Permissioned data</a></cite> (PR #94, by dholms) and
+				<cite><a href="https://github.com/bluesky-social/proposals/pull/115">0016: Consistently rename to atproto spaces</a></cite> (PR #115);
+				the work-in-progress implementation at <cite><a href="https://github.com/bluesky-social/atproto/pull/5187">bluesky-social/atproto#5187</a></cite>;
+				and this site's own <cite><a href="/atproto/space/">AT-Protocol (ATProto) Spaces</a></cite>.
+				The July 3rd, 2026 merge date comes from a third-party GitHub issue and is <strong>secondhand</strong>; no official Bluesky announcement with a date was found.
+				<a href="#cite-spaces-a">&#8617;</a>
+			</li>
+			<li id="ref-nostr">
+				<cite><a href="https://en.wikipedia.org/wiki/Nostr">Nostr</a></cite>, English Wikipedia;
+				<cite><a href="https://www.forbes.com/sites/digital-assets/2023/05/30/bitcoin-social-network-nostr-creator-fiatjaf-/">Meet @Fiatjaf, The Mysterious Nostr Creator…</a></cite>, Forbes, <time datetime="2023-05-30">May 30th, 2023</time>;
+				and <cite><a href="https://nostrcompass.org/en/newsletters/2025-12-31-newsletter/">Nostr Compass #3</a></cite> (the Dorsey donation amount and date, and the NIPs repository timing).
+				One source gives March 2020 rather than November 7th, 2020 for the protocol's launch.
+				Wikipedia notes reporting linking fiatjaf's identity to far-right content.
+				<a href="#cite-nostr-a">&#8617;</a>
+			</li>
+			<li id="ref-nostr2026">
+				<cite><a href="https://nostr.co.uk/news/q1-2026-ecosystem-roundup/">Q1 2026 Ecosystem Roundup: Polls, Wallets, and the Desktop Push</a></cite>, Nostr.co.uk;
+				<cite><a href="https://leonacosta.medium.com/nostr-is-centralizing-by-design-da67b8f53966">Nostr Is Centralizing. By Design.</a></cite>;
+				and reviews at <cite><a href="https://www.bitcoinproducts.com/blog/damus-review-nostr-growth-2026">bitcoinproducts.com</a></cite>.
+				<strong>All secondary commentary</strong>; no official Nostr statistics exist to check them against.
+				<a href="#cite-nostr2026-a">&#8617;</a>
+			</li>
+			<li id="ref-farcaster">
+				<cite><a href="https://www.coindesk.com/business/2026/01/21/farcaster-founders-step-back-as-neynar-acquires-struggling-crypto-social-app">Farcaster founders step back as Neynar acquires struggling crypto social app</a></cite>, CoinDesk, <time datetime="2026-01-21">January 21st, 2026</time>;
+				<cite><a href="https://fediversereport.com/what-is-farcaster-and-why-did-it-raise-150m-usd/">What is Farcaster, and why did it raise 150M USD?</a></cite>, Fediverse Report;
+				<cite><a href="https://decrypt.co/resources/farcaster-explained-the-blockchain-powered-decentralized-social-media-protocol">What Is Farcaster?</a></cite>, Decrypt;
+				<cite><a href="https://thedefiant.io/newsletter/defi-daily/farcaster-sale-sparks-outrage">Farcaster Sale Sparks Outrage</a></cite>, The Defiant;
+				and <cite><a href="https://iq.wiki/wiki/farcaster">Farcaster</a></cite>, IQ.wiki.
+				Sources disagree on whether the founding year is 2020 or 2021, and on the exact funding totals.
+				<a href="#cite-farcaster-a">&#8617;</a>
+			</li>
+			<li id="ref-apconf">
+				Christopher Lemmer Webber, <cite><a href="https://dustycloud.org/blog/activitypub-conf-2019/">ActivityPub Conf 2019</a></cite>, and the
+				<cite><a href="https://dustycloud.org/misc/APConfSpeakers.pdf">List of Speakers, September 7th &amp; 8th 2019</a></cite>.
+				APConf 2020 is documented only in SocialHub category threads.
+				<a href="#cite-apconf-a">&#8617;</a>
+			</li>
+			<li id="ref-fediforum">
+				<cite><a href="https://fediforum.org/events/">Events</a></cite>, FediForum, and
+				<cite><a href="https://indieweb.org/FediForum">FediForum</a></cite>, IndieWeb wiki.
+				<a href="#cite-fediforum-a">&#8617;</a>
+			</li>
+			<li id="ref-fedicon">
+				FediCon.
+				<cite><a href="https://connectedplaces.online/reports/fediverse-report-128/">Fediverse Report</a></cite> — the source for FediCon 2025 being the first edition, organized by Charles Krempeaux and largely self-funded, and for the CrowdBucks reveal;
+				andrés ignacio torres, <cite><a href="https://aitorres.com/blog/i-went-to-fedicon-2025/">I went to FediCon 2025!</a></cite>;
+				<cite><a href="https://community.nodebb.org/topic/18932/final-thoughts-re-fedicon-2025">Final thoughts re: FediCon 2025</a></cite>, NodeBB community;
+				and <cite><a href="https://roost.tools/blog/trust-safety-across-the-fediverse-roost-fossy-fedicon-2026/">T&amp;S Across the Fediverse: ROOST at FOSSY 2026</a></cite>, for FediCon 2026 running as a track inside FOSSY.
+				<a href="#cite-fedicon-a">&#8617;</a>
+			</li>
+			<li id="ref-atmosphereconf">
+				<cite><a href="https://atproto.com/off-protocol/slowly-then-quickly-what-atmosphereconf-made-visible">Slowly, Then Quickly: What AtmosphereConf Made Visible</a></cite>, atproto.com;
+				<cite><a href="https://2026.atmosphereconf.org/event/aQ1J9GE">2026 Atmosphere Report</a></cite>, ATmosphereConf 2026;
+				and <cite><a href="https://blog.atmosphere.community/a/3msi23vfxxs2y-atmosphereconf-follow-up-feedback-wanted">ATmosphereConf Follow Up: Feedback Wanted!</a></cite> (the 179 / 186 registration figures for Seattle).
+				<a href="#cite-atmosphereconf-a">&#8617;</a>
+			</li>
+			<li id="ref-mastodon-nonprofit">
+				<cite><a href="https://blog.joinmastodon.org/2025/01/the-people-should-own-the-town-square/">The people should own the town square</a></cite>, Mastodon Blog, <time datetime="2025-01-13">January 13th, 2025</time>;
+				<cite><a href="https://techcrunch.com/2025/01/13/mastodon-announces-transition-to-nonprofit-structure/">Mastodon announces transition to nonprofit structure</a></cite> and
+				<cite><a href="https://techcrunch.com/2025/11/18/mastodon-ceo-steps-down-as-the-social-network-restructures">Mastodon CEO steps down as the social network restructures</a></cite>, TechCrunch;
+				<cite><a href="https://blog.joinmastodon.org/2021/08/mastodon-now-a-non-profit-organisation/">Mastodon now a non-profit organisation</a></cite>, Mastodon Blog, <time datetime="2021-08">August 2021</time> — the earlier, German non-profit step;
+				and <cite><a href="https://techcrunch.com/2025/09/19/mastodon-has-a-new-plan-to-make-money-hosting-and-support-services-for-the-open-social-web">Mastodon has a new plan to make money</a></cite>, TechCrunch, <time datetime="2025-09-19">September 19th, 2025</time>.
+				<a href="#cite-mastodon-nonprofit-a">&#8617;</a>
+			</li>
+			<li id="ref-iftas">
+				<cite><a href="https://connectedplaces.online/fediverse-report-106/">Fediverse Report – #106</a></cite>, <time datetime="2025-03-04">March 4th, 2025</time> — <q>IFTAS shutting down most of its services following a lack of funding</q>;
+				and <cite><a href="https://connectedplaces.online/fediverse-report-october-2026/">Fediverse Report – October 2026</a></cite>, for the later IFTAS research on moderator challenges.
+				<a href="#cite-iftas-a">&#8617;</a>
+			</li>
+			<li id="ref-connectedplaces">
+				Laurens Hof's reporting, which is the de facto public record for much of 2023–2026.
+				<cite><a href="https://connectedplaces.online/">Connected Places</a></cite>, with its
+				<cite><a href="https://connectedplaces.online/about/">About</a></cite>,
+				<cite><a href="https://connectedplaces.online/reports/">Reports archive</a></cite> and
+				<cite><a href="https://connectedplaces.online/analysis/">Analysis</a></cite> pages;
+				and the frozen predecessor <cite><a href="https://fediversereport.com/">Fediverse Report</a></cite> with its
+				<cite><a href="https://fediversereport.com/about/">About</a></cite> and
+				<cite><a href="https://fediversereport.com/all-posts-archive/">archive</a></cite>.
+				Specific pieces drawn on include <cite>Bluesky without Bluesky PBC</cite> (2025-05-09), <cite>Bounce, and how the Open Social Web is continually changing</cite> (2025-06-09), <cite>“Blueskyism”, Political Violence, and Open Social Networks Under Authoritarianism</cite> (2025-09-19), <cite>On the coordination for better moderation systems</cite> (2025-10-29), <cite>SocialHub and the Substrate of Decentralised Networks</cite> (2025-08-27), <cite>The Digital Services Act and Theories of Power</cite> (2025-12-10) and <cite>Reflections on AtmosphereConf</cite> (2026-04-03).
+				<a href="#cite-connectedplaces-a">&#8617;</a>
+			</li>
+			<li id="ref-ap11">
+				<cite><a href="https://connectedplaces.online/who-looks-after-activitypub/">Who Looks After ActivityPub?</a></cite>, Connected Places, <time datetime="2026-12-21">December 21st, 2026</time> — <q>The W3C has published the first public working draft of ActivityPub 1.1, almost nine years after ActivityPub became a web standard.</q>
+				With the <cite><a href="https://www.w3.org/2026/01/social-web-wg-charter.html">Social Web Working Group Charter</a></cite>, W3C, 2026.
+				<a href="#cite-ap11-a">&#8617;</a>
+			</li>
+			<li id="ref-eulaw">
+				European law and the open social web, all via Connected Places:
+				<cite><a href="https://connectedplaces.online/federation-has-a-european-legal-problem/">Federation Has a European Legal Problem</a></cite> (2026-05-01, the Russmedia ruling);
+				<cite><a href="https://connectedplaces.online/the-algorithm-singular/">The Algorithm, Singular</a></cite> (2026-07-07);
+				<cite><a href="https://connectedplaces.online/the-algorithm-apparently-chronological/">The Algorithm, Apparently Chronological</a></cite> (2026-09-21, the German court);
+				<cite><a href="https://connectedplaces.online/the-platform-singular/">The Platform, Singular</a></cite> (2026-11-26, the EU KIDS Act);
+				and <cite><a href="https://connectedplaces.online/fediverse-report-november-2026/">Fediverse Report – November 2026</a></cite>.
+				<a href="#cite-eulaw-a">&#8617;</a>
+			</li>
+			<li id="ref-mastodon2026">
+				<cite><a href="https://blog.joinmastodon.org/2026/02/fosdem-2026-recap/">FOSDEM 2026 Recap</a></cite> and the <cite>Trunk &amp; Tidbits</cite> series, Mastodon Blog;
+				<cite><a href="https://alternativeto.net/news/2026/8/mastodon-4-7-adds-encrypted-private-keys-smoother-migrations-and-fediverse-protocol-updates/">Mastodon 4.7 adds encrypted private keys, smoother migrations &amp; Fediverse protocol updates</a></cite>, AlternativeTo;
+				and <cite><a href="https://connectedplaces.online/fediverse-news-summer-2026/">Fediverse News – Summer 2026</a></cite> and
+				<cite><a href="https://connectedplaces.online/fediverse-report-october-2026/">Fediverse Report – October 2026</a></cite>, Connected Places.
+				<a href="#cite-mastodon2026-a">&#8617;</a>
+			</li>
+			<li id="ref-bsky2026">
+				Bluesky and ATProto in 2026.
+				<cite><a href="https://atproto.com/blog">Blog</a></cite> and
+				<cite><a href="https://atproto.com/blog/introducing-bluesky-protocol-services">Introducing Bluesky Protocol Services</a></cite>, atproto.com.
+				<strong>The Series B, the CEO transition, the trademark and the IETF dates in the text come from secondary aggregators and press summaries, and the sources disagree with one another</strong> — one August 2026 write-up still names Graber as CEO.
+				These entries should be treated as reported rather than confirmed.
+				<a href="#cite-bsky2026-a">&#8617;</a>
+			</li>
+			<li id="ref-publishers">
+				The publishing platforms.
+				<cite><a href="https://techcrunch.com/2023/03/13/wordpress-com-owner-automattic-acquires-an-activitypub-plugin-so-blogs-can-join-the-fediverse/">Automattic acquires an ActivityPub plugin</a></cite>, TechCrunch, <time datetime="2023-03-13">March 13th, 2023</time>;
+				<cite><a href="https://techcrunch.com/2023/09/14/wordpress-blogs-can-now-be-followed-in-the-fediverse-including-mastodon/">WordPress blogs can now be followed in the fediverse</a></cite>, TechCrunch, <time datetime="2023-09-14">September 14th, 2023</time>;
+				the plugin itself at <cite><a href="https://github.com/Automattic/wordpress-activitypub">Automattic/wordpress-activitypub</a></cite>;
+				<cite><a href="https://techcrunch.com/2023/12/18/flipboard-becomes-a-federated-app-with-support-for-activitypub/">Flipboard becomes a federated app</a></cite>,
+				<cite><a href="https://techcrunch.com/2024/02/13/flipboard-just-brought-over-1000-of-its-social-magazines-to-mastodon-and-the-fediverse">Flipboard brought over 1,000 of its social magazines to the fediverse</a></cite> and
+				<cite><a href="https://techcrunch.com/2024/08/13/flipboard-users-can-now-follow-anyone-in-the-fediverse-including-those-on-threads/">Flipboard users can now follow anyone in the fediverse</a></cite>, TechCrunch;
+				and <cite><a href="https://techcrunch.com/2024/07/08/substack-rival-ghost-federates-its-first-newsletter">Substack rival Ghost federates its first newsletter</a></cite>, TechCrunch, <time datetime="2024-07-08">July 8th, 2024</time>.
+				<a href="#cite-publishers-a">&#8617;</a>
+			</li>
+			<li id="ref-mozilla">
+				<cite><a href="https://wedistribute.org/2024/09/mozilla-social-shutting-down/">Mozilla.Social is Shutting Down</a></cite>, We Distribute, <time datetime="2024-09">September 2024</time>.
+				Shutdown date December 17th, 2024; the 60-layoffs figure is from this reporting.
+				A May 2026 blog claiming Mozilla would shutter a Mastodon server <q>in December</q> appears to be a garbled recycling of this 2024 story and is <strong>not used here</strong>.
+				<a href="#cite-mozilla-a">&#8617;</a>
+			</li>
+			<li id="ref-freeourfeeds">
+				<cite><a href="https://freeourfeeds.com/projects">Projects</a></cite>, Free Our Feeds;
+				<cite><a href="https://free-our-feeds.ghost.io/free-our-feeds-update-7-january-2026/">Free Our Feeds – Update #7, January 2026</a></cite>;
+				<cite><a href="https://www.eurosky.social/about">About</a></cite> and
+				<cite><a href="https://www.eurosky.social/faq">FAQ</a></cite>, Eurosky;
+				and <cite><a href="https://openfuture.eu/blog/eurosky-dawns-building-infrastructure-for-sovereign-social-media/">Eurosky dawns</a></cite>, Open Future.
+				<a href="#cite-freeourfeeds-a">&#8617;</a>
+			</li>
+			<li id="ref-playvicious">
+				PlayVicious, #Fediblock and The Bad Space.
+				<cite><a href="https://academic.oup.com/book/60528/chapter/523077644">Rage and Joy: Playvicious, #Fediblock, the BadSpace, and the Politics of Defederation</a></cite>, Oxford University Press — the only peer-reviewed treatment found;
+				<cite><a href="https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of-mastodon-and-the-fediverse/">A (partial) queer, trans, and non-binary history of Mastodon and the fediverse</a></cite>, We Distribute, <time datetime="2023-06">June 2023</time> — the source of the Marcia X quotations;
+				<cite><a href="https://fossacademic.tech/2022/12/24/Playvicous-Christmas.html">FOSS Academic</a></cite>;
+				<cite><a href="https://nora.codes/post/the-fediverse-is-already-dead/">The Fediverse is Already Dead</a></cite>;
+				<cite><a href="https://dotart.blog/welshpixie/defense-of-the-bad-space">Defense of The Bad Space</a></cite>;
+				and <cite><a href="https://thenexusofprivacy.net/the-bad-space/">It's possible to talk about The Bad Space without being racist or anti-trans</a></cite>.
+				<strong>Not read directly:</strong> the primary statement, <cite>Goodbye Playvicious.social — Statement</cite> at <code>weirderearth.de/goodbyepv.html</code>, which currently fails with a TLS certificate mismatch; the We Distribute article, which timed out; and the Internet Archive, which this session could not reach.
+				<mark>The exact shutdown date is therefore not established on this page.</mark>
+				<a href="#cite-playvicious-a">&#8617;</a>
+			</li>
+			<li id="ref-sovereigntech">
+				<cite><a href="https://connectedplaces.online/reports/fr159-sovereign-tech-agency-funds-mastodon/">FR#159 – Sovereign Tech Agency funds Mastodon</a></cite>, Connected Places, <time datetime="2026-04-15">April 15th, 2026</time>.
+				<a href="#cite-sovereigntech-a">&#8617;</a>
+			</li>
+			<li id="ref-socialhub">
+				<cite><a href="https://connectedplaces.online/socialhub-and-the-substrate-of-decentralised-networks/">SocialHub and the Substrate of Decentralised Networks</a></cite>, Connected Places, <time datetime="2025-08-27">August 27th, 2025</time>.
+				<a href="#cite-socialhub-a">&#8617;</a>
+			</li>
+			<li id="ref-bbs">
+				CBBS, and the first bulletin board system.
+				<cite><a href="https://en.wikipedia.org/wiki/CBBS">CBBS</a></cite>,
+				<cite><a href="https://en.wikipedia.org/wiki/Bulletin_board_system">Bulletin board system</a></cite>,
+				<cite><a href="https://en.wikipedia.org/wiki/Ward_Christensen">Ward Christensen</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Randy_Suess">Randy Suess</a></cite>, English Wikipedia;
+				<cite><a href="https://www.northernpublicradio.org/education/2021-02-15/this-week-in-illinois-history-worlds-first-bbs-goes-live-feb-16-1978">This Week In Illinois History: World's First BBS Goes Live (Feb. 16, 1978)</a></cite>, Northern Public Radio;
+				<cite><a href="https://www.edn.com/blizzard-brings-about-bulletin-board-systems-january-16-1978/">Blizzard brings about bulletin board systems, January 16, 1978</a></cite>, EDN;
+				and <cite><a href="https://dfarq.homeip.net/first-bbs-goes-online-feb-16-1978/">First BBS goes online Feb. 16, 1978</a></cite>, The Silicon Underground.
+				The primary write-up is Ward Christensen and Randy Suess, <cite>Hobbyist Computerized Bulletin Board</cite>, <cite>Byte</cite>, November 1978 — <em>not read directly</em>.
+				The sources agree on the February 16th, 1978 launch; they disagree on when work started, how long the build took, and how much the Great Blizzard of 1978 really had to do with it.
+				<a href="#cite-bbs-a">&#8617;</a>
+			</li>
+			<li id="ref-fidonet">
+				FidoNet and EchoMail.
+				<cite><a href="https://en.wikipedia.org/wiki/FidoNet">FidoNet</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Tom_Jennings">Tom Jennings</a></cite>, English Wikipedia;
+				Tom Jennings' own <cite><a href="https://cdn.preterhuman.net/texts/underground/BBSes/FIDONET/JENNINGS/HISTORY/fido_info1.html">What is Fido?</a></cite>;
+				<cite><a href="https://www.sensitiveresearch.com/Archive/Plutopia-interviews/translate-capture.html">Interviews with me</a></cite>, Tom Jennings;
+				and <cite><a href="https://medium.com/@jolalf/fidonet-computer-network-store-and-forward-case-study-37101d76ed7f">FidoNet Computer Network: Store and Forward — Case Study</a></cite>.
+				<strong>The dates here are genuinely unsettled.</strong>
+				The Fido software is dated 1983 by some sources and early 1984 by others; EchoMail is credited to Jeff Rush in 1985, in February 1986, and in 1987, depending on who is telling it; and the peak node count is given as both ~20,000 and ~40,000.
+				Randy Bush's 1992 <cite>FidoNet: Technology, Tools, and History</cite> is the standard account — <em>not read directly</em>.
+				<a href="#cite-fidonet-a">&#8617;</a>
+			</li>
+			<li id="ref-author">
+				<strong>Primary information supplied by the author of this page</strong>, Charles Iliya Krempeaux, who was directly involved in the projects concerned.
+				<strong><a href="../spacehost/">SpaceHost</a></strong> was founded by Charles Iliya Krempeaux, Chris Trottier and Massoud Seifi, and <strong>has shut down</strong>.
+				<strong><a href="../crowdbucks/">CrowdBucks</a></strong> was founded by Massoud Seifi and Charles Iliya Krempeaux.
+				<strong><a href="../fedicon/">FediCon</a></strong> was founded and is organized by Charles Iliya Krempeaux; FediCon 2025 was the first, and stand-alone; FediCon 2026 was the second, and a track of FOSSY 2026.
+				FediCon 2026 ran <strong>August 7th–8th, 2026</strong>; FOSSY 2026 ran <strong>August 6th–9th, 2026</strong>.
+				Recordings of the FediCon 2026 talks are not yet posted.
+				The FediCon 2026 speaker's name is <strong>Anthony Zone</strong>, not <q>Anthony Ozone</q> as the speaker list on the site renders it.
+				<q>Evan S. Prodromou</q> and <q>Evangelo S. Prodromou</q> are <strong>both correct</strong> — <em>Evan</em> is the short form of <em>Evangelo</em>, and he often uses it.
+				<em>First-hand testimony, recorded here as such.</em>
+				<a href="#cite-author-a">&#8617;</a>
+			</li>
+			<li id="ref-fediconsite">
+				FediCon's own pages and recordings.
+				<cite><a href="https://fedicon.ca/2025/">FediCon 2025</a></cite> — the dates, the UBC Robson Square venue and Theatre C300, the self-description, the full speaker and talk list, and the <q>Recognized For</q> credits (which is where GreatApe, #SpaceHost and AllYourBases are attributed to Krempeaux and Trottier);
+				<cite><a href="https://fedicon.ca/">FediCon</a></cite> — the live 2026 edition, <q>Part of: FOSSY 2026</q>, the UBC campus venue, FOSSY ticketing, and the sample running order;
+				and the <cite><a href="https://spectra.video/c/fedicon_videos/videos">FediCon Videos</a></cite> channel on <code>spectra.video</code> — 13 talks, CC BY-SA 4.0, published August 3rd–19th, 2025.
+				See also <a href="https://techhub.social/@fedicon">@fedicon@techhub.social</a> and the <code>#FediCon</code>, <code>#FediCon2025</code> and <code>#FediCon2026</code> hashtags.
+				<em>Note:</em> the 2026 page gives its dates two ways — <q>Aug 7 – 8 / 2026</q> in the dates box and the schedule, and <q>August 6 – 9, 2026</q> in the header and footer.
+				The organizer has confirmed that <strong>August 7th–8th are FediCon and August 6th–9th are FOSSY</strong>; this page uses the former.<sup><a href="#ref-author">58</a></sup>
+				The channel holds no FediCon 2026 talks because, as of December 2026, they have not been posted.
+				The 2026 page also spells one speaker's name two ways — <q>Anthony Ozone</q> in the speaker list and <q>Anthony Zone</q> in the schedule; the organizer has confirmed that <strong>Anthony Zone</strong> is correct, and that is what this page uses.<sup><a href="#ref-author">58</a></sup>
+				<a href="#cite-fediconsite-a">&#8617;</a>
+			</li>
+		</ol>
+	</section>
+	<footer>
+		<include src="../author.html"></include>
+		<include src="../license.html"></include>
+	</footer>
+</article>
+</main>
+</body>
+</html>
