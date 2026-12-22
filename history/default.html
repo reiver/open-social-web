@@ -138,6 +138,20 @@
 					<mark>Carrying, and declining to carry, is <a href="../fediblock/">defederation</a> under an older name.</mark>
 					<em>Date contested:</em> sources give 1985, February 1986, and 1987.
 				</dd>
+				<dt><time datetime="1994-02">February 1994</time> — <a href="../robots-txt/">robots.txt</a>, and the Web's default</dt>
+				<dd>
+					<strong>Martijn Koster</strong>, then at Nexor, proposes the <strong>Robots Exclusion Protocol</strong> on the <code>www-talk</code> mailing list after a badly behaved crawler.<sup><a id="cite-robots-a" href="#ref-robots">64</a></sup>
+					<mark>Its shape is the part that matters, and it has governed the Web ever since: <strong>fetching is permitted by default</strong>, and a publisher who does not want it says so, in a file, after the fact.</mark>
+					Opt-out, not opt-in. No handshake, no permission, no prior consent.
+					It stayed an unwritten convention for a quarter of a century, honoured because almost everybody chose to honour it, and was finally written down as <strong>RFC 9309</strong> in <time datetime="2022-09">September 2022</time>.
+					<p>
+						<mark>This is the single most important piece of inherited context for the arguments later in this time-line, and it is the one most often left out of them.</mark>
+						The <a href="../fediverse/">Fediverse</a> is not adjacent to the Web. It <em>is</em> the Web — <a href="../activitypub/">ActivityPub</a> is HTTP, actors are URLs, <a href="../webfinger/">WebFinger</a> is an HTTP lookup, and a public post is a public document served over HTTP from a public server.
+						Everything in it arrives already carrying a thirty-year-old default that says <em>public means fetchable unless you said otherwise</em>.
+						<mark>Mastodon did not reject that default — it adopted the mechanism</mark>, offering a per-account setting that adds a <code>noindex</code> flag to public profile and status pages. Opt-out, in the Web's own idiom.
+						It adopted it <em>incompletely</em>, though: the flag is not federated, so a post mirrored onto another server can still be indexed there, which is why <q>you can't really opt out of search engine indexing</q> on Mastodon.
+					</p>
+				</dd>
 				<dt><time datetime="1994">1994</time>–<time datetime="2000">2000</time> — the mass Internet absorbs the BBS world</dt>
 				<dd>
 					Commercial Internet access arrives, the Web arrives, and inside about five years the BBS scene is gone — its users, its sysops and its habits poured into the mass Internet.
@@ -933,7 +947,21 @@
 			<dt><a href="../bridgy-fed/">Bridging, and consent</a> <span>(<time datetime="2024">2024</time>)</span></dt>
 			<dd>
 				Is a public post on an open protocol <em>already</em> consented to republication anywhere, or does reach require permission?
-				The Fediverse's two self-images — an open network, and a set of consenting communities — are genuinely incompatible here, and the Bridgy Fed fight is where that became impossible to ignore.
+				The Fediverse's two self-images — an open network, and a set of consenting communities — are genuinely incompatible here, and the <a href="../bridgy-fed/">Bridgy Fed</a> fight is where that became impossible to ignore. <a href="../fedi-on-fire/">Fedi on Fire</a> is the same argument eleven months later, with a person at the end of it.
+				<p>
+					<mark>Both fights are usually conducted as though the Fediverse were starting from a blank page. It is not.</mark>
+					It is part of the Web, and the Web has had a settled answer since <a href="../robots-txt/">February 1994</a>: <strong>public by default, opt-out by convention</strong>.<sup><a href="#ref-robots">64</a></sup>
+					That answer is not an oversight or a Big Tech imposition — it is the oldest norm the Web has, it is what makes linking, archiving, search and the <a href="../usenet/">Usenet</a>-descended habit of quoting possible at all, and the Fediverse's own software implements it in the Web's own idiom, via <code>noindex</code>.
+					<mark>So the opt-in position is a <em>departure</em> from the Web's default, not a restatement of it — and the arguments would be much clearer if they were conducted that way.</mark>
+				</p>
+				<p>
+					<strong>The departure can still be argued for, and is.</strong>
+					Three reasons are offered, and each has force.
+					<em>Mechanism</em>: robots.txt governs crawlers that <em>fetch</em> documents, whereas ActivityPub <em>pushes</em> posts to subscribers — though that distinction does not cover a reader like Fedi on Fire, which was fetching.
+					<em>Expectation</em>: a blog post is a publication, while a post to two hundred followers feels like speech, and the Fediverse was built largely by people for whom that difference is the whole point.
+					<em>Scale</em>: since 2023 the entire Web has been re-litigating whether opt-out is adequate against AI crawling, so the Fediverse is not an outlier in asking the question — it is early.
+					<mark>What is hard to defend is treating the thirty-year-old default as self-evidently illegitimate, or calling a documented API read <q>scraping</q>, when the disagreement is really about a norm the protocol does not encode and never has.</mark>
+				</p>
 			</dd>
 			<dt><a href="../bio/christine-lemmer-webber/">Is Bluesky decentralized?</a> <span>(<time datetime="2024">2024</time>–)</span></dt>
 			<dd>
