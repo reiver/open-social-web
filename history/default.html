@@ -139,6 +139,11 @@
 					<p>
 						<em>How it ended, mostly.</em> The <strong>Morris worm</strong> of <time datetime="1988-11">November 1988</time> spread partly through a hole in the finger daemon, and finger was switched off across the Internet soon afterwards — <mark>the first time the Open Social Web's ancestors learned that a service which answers questions about people from strangers is also an attack surface.</mark>
 					</p>
+					<p>
+						<em>Earnest disputed where the hole was.</em> Writing in 1995 he said finger <q>was rewritten for Unix, but the author of the Unix version was not careful about security, and a loophole in it was exploited much later by the infamous Internet Worm</q> — on his account the flaw was in somebody else's reimplementation, not in the program he wrote.
+						<mark>He also could not date his own invention consistently</mark>, giving <time datetime="1972">1972</time> in one list and <time datetime="1975">1975</time> for the networked version in another, while almost every secondary source says <time datetime="1971">1971</time>, a year none of his own accounts supports.
+						See <a href="../bio/lester-donald-earnest/">Lester Donald Earnest</a>.
+					</p>
 				</dd>
 				<dt><time datetime="1975">1975</time> — <a href="../mailing-list/">mailing lists</a></dt>
 				<dd>
@@ -461,6 +466,34 @@
 					In <time datetime="2016-12">December 2016</time> <q>reblog</q> was renamed <strong>boost</strong>.
 					<mark>Mastodon's real contribution was not the protocol — it adopted ActivityPub only in 2017 — it was deciding that a federated social network could have a <em>pleasant</em> interface.</mark>
 				</dd>
+				<dt><time datetime="2017-04">April 2017</time> — the safety features, and who built them</dt>
+				<dd>
+					<mark>Nearly everything that makes <a href="../mastodon/">Mastodon</a> feel unlike Twitter was designed and built, in a few months, by the queer and trans people who had just arrived on it.</mark><sup><a id="cite-queerhistory-a" href="#ref-queerhistory">72</a></sup>
+					<strong>Shel Raphen</strong>, then Mastodon's volunteer coordinator and project manager, put it plainly:
+					<q>When everyone joined there wasn't per-post privacy or CWs or anything that people associate with Mastodon today. The new wave of queer users came up with, designed, pushed for, and implemented those features.</q>
+					Locked accounts, private posts, blocking, muting, reporting, <strong>content warnings</strong> and instance-level blocking all date from this window.
+					<a href="../bio/christine-lemmer-webber/">Christine Lemmer-Webber</a>'s summary is blunter still — <q>Queer people built the Fediverse</q> — and she notes that <strong>four of the five authors of the ActivityPub standard identify as queer</strong>.
+					<a href="../bio/eugen-rochko/">Eugen Rochko</a>'s own account of the growth: <q>Queer people joined, and Furries. It comes in waves.</q>
+					<p>
+						<mark>It did not go well for the people who built it.</mark>
+						In April 2017 Raphen designed an onboarding <strong>welcome modal</strong>; Rochko criticised it sharply and rewrote it, and Raphen said the changes <q>broke the pedagogy and curriculum built into the design of the onboarding modals</q>, which other contributors had already reviewed and approved.
+						Ana Valens called the episode <q>a breaking point for the queer community</q>.
+						<mark>Progress on onboarding stalled after it, and onboarding is still the complaint most often made about Mastodon nine years later.</mark>
+					</p>
+					<p>
+						<strong>Allie Hart</strong> drew the structural conclusion at the time, and it is the sharpest thing anybody has written about how open-source communities use their early adopters:
+					</p>
+					<blockquote>
+						<p>
+							Queer users could leave <em>en masse</em> without harming the project's survivability, which means that the reciprocity of their relationship has been terminated — queer users still depend on the project, but the project no longer depends on its queer users.
+						</p>
+					</blockquote>
+					<p>
+						So they forked it. <strong>Glitch-soc</strong> was pulled together explicitly as <q>a space for queer devs who had been pushed out of mainline Mastodon development</q>, with a stated focus on trans women and <q>creating a safe place where their contributions would be heard.</q>
+						It shipped <strong>local-only posts</strong> in <time datetime="2017-06">June 2017</time>, and was first with user-defined profile metadata, collapsible statuses, user-controlled layout and images inside content warnings.
+						<mark>Glitch-soc became the most widely deployed Mastodon fork, and local-only posts were adopted by <strong>Hometown</strong> and most other Fediverse software — but still not by mainline Mastodon, so most large instances do not have them.</mark>
+					</p>
+				</dd>
 				<dt><time datetime="2017">2017</time> — <a href="../masto-host/">masto.host</a>, the first Fediverse hosting company</dt>
 				<dd>
 					<strong><a href="../bio/hugo-gameiro/">Hugo Gameiro</a></strong> starts <strong>masto.host</strong>, because installing and maintaining a Mastodon instance was not accessible to most non-technical people.
@@ -474,6 +507,57 @@
 					<strong><a href="../bio/chocobozzz/">Chocobozzz</a></strong> builds a peer-to-peer YouTube alternative on <strong>WebTorrent</strong>, and is contacted the same year by <strong>Framasoft</strong>, the French non-profit, which takes over backing it.<sup><a id="cite-peertube-a" href="#ref-peertube">19</a></sup>
 					First beta <time datetime="2018-03">March 2018</time>; a KissKissBankBank crowdfunding in <time datetime="2018-05">May 2018</time> raised <strong>€53,100 from 1,381 donations</strong> against a €20,000 goal; <strong>version 1.0</strong> shipped <time datetime="2018-10-11">October 11th, 2018</time>.
 					<mark>PeerTube is the proof that the Fediverse is not just microblogging.</mark>
+				</dd>
+				<dt><time datetime="2017">2017</time>–<time datetime="2020-12">December 2020</time> — <a href="../playvicious-social/">playvicious.social</a></dt>
+				<dd>
+					<mark>A Black-led Mastodon instance, run by <strong><a href="../bio/are0h/">Are0h</a></strong>, that was harassed off the network — and the single most important thing that has happened to the Fediverse's politics.</mark>
+					It ran for about three years.<sup><a id="cite-playvicious-a" href="#ref-playvicious">53</a></sup>
+					The team had built tooling to block racist instances, and was attacked, including racially, for doing so.
+					<strong><a href="../bio/marcia-x/">Marcia X</a></strong> — the artist who had created the <a href="../fediblock/"><code>#FediBlock</code></a> hashtag, the Fediverse's main mechanism for warning admins about instances spreading harassment — said the instance had been under attack from its founding, and that around <time datetime="2019">2019</time> it changed character — <q>It's one thing to have people say ridiculous things in your mentions, but it was a proper harassment campaign—stalkers, cyber stalkers, bots scraping my accounts, people squatting on your timeline and taking screenshots of it and posting it elsewhere.</q>
+					<em>Fast Company</em> adds that there were also denial-of-service attacks and other attempts to get the instance shut down.
+					<mark>Why it closed:</mark> <q>Our safety was starting to become a real risk and also our mental health for that matter … We couldn't handle it anymore.</q>
+					<mark>Various <q>fediblock</q> sites and accounts have since appeared without credit, or compensation, to the people who created it.</mark>
+					Are0h closed it <q>after watching as his moderators were traumatized.</q>
+					His pinned post read: <q>My commitment to progress is not based on being liked. I just want us to get free.</q>
+					<p>
+						<mark>The statement the Fediverse remembers was not written by PlayVicious.</mark>
+						It was written by the moderators of <strong>Weirder Earth</strong>, a mostly white instance, who open by saying what had happened in four words — <q>Playvicious was harrassed off the Fediverse</q> — and then make the claim the argument has turned on ever since:
+					</p>
+					<blockquote>
+						<p>
+							The Fediverse is anti-Black. That doesn't mean every single person in it is intentionally anti-Black, but the structure of the Fediverse works in a way that harrassment can go on and on and it is often not visible to people who aren't at the receiving end of it.
+						</p>
+					</blockquote>
+					<p>
+						<mark>Note that the charge is <em>structural</em>, not a count of racists</mark>, and that the mechanism they name is the same one that makes this whole subject so hard to adjudicate: <q>They know it's hard to take action if they send their shit as DMs and put on an &quot;innocent&quot; facade.</q>
+						They also name the failure mode of defederation itself: <q>People whom &quot;everyone likes&quot; get away with a ton of stuff before finally *some* instances will isolate their circles. Always not all.</q>
+						And they are explicit about their own position — <q>we're a mostly white mod team on a mostly white instance, so this gets reflected a lot in this text.</q>
+					</p>
+					<p>
+						Are0h went on to build <strong><a href="../the-bad-space/">The Bad Space</a></strong>, a shared blocklist — which drew its own wave of hostility, including a DDoS against his site, from people never identified.
+						<mark>PlayVicious is the standing counter-argument to the claim that federation is automatically safer: defederation only protects you if other people are willing to use it on your behalf.</mark>
+					</p>
+					<p>
+						<em>Dates — now settled.</em> The Weirder Earth statement gives no shutdown date, saying only <q>the last 3 years</q>, and this page previously declined to pick one.
+						<mark><em>Fast Company</em>, reporting in <time datetime="2022-11-30">November 2022</time>, is explicit: <q>By December 2020, the site was gone, without even a public archive to preserve its content.</q></mark>
+						The same piece dates the founding, and the beginning of the attacks, to <time datetime="2017">2017</time>.
+						Its possible successor, it notes, is <strong>blacktwitter.io</strong>, started as a landing place for people leaving Musk's network; Marcia X thought its scale might let it absorb attacks that the smaller playvicious.social could not.
+					</p>
+				</dd>
+				<dt><time datetime="2018">2018</time> — trending hashtags, and the Battle of Wil Wheaton</dt>
+				<dd>
+					Two fights in one year, both about the same thing: whether Mastodon's anti-abuse claims survived contact with its feature roadmap.<sup><a href="#ref-queerhistory">72</a></sup>
+					<p>
+						In <time datetime="2018-05">May</time>–<time datetime="2018-06">June 2018</time>, <strong>trending hashtags</strong> shipped <em>with no way for admins to turn them off</em>, and the objection was immediate.
+						<strong>maloki</strong>: <q>You can't have anti-abuse tools by actively creating tools that are very likely to be used for abuse, without consulting people who know and understand anti-abuse.</q>
+						The feature was withdrawn and reimplemented in 2019.
+					</p>
+					<p>
+						In <time datetime="2018-08">August 2018</time>, <strong>Wil Wheaton</strong> arrived — a celebrity who had caused real harm to trans people — and the LGBTQ+ community blocked and reported him off the network within days.
+						Rochko said publicly he was <q>unhappy with how the situation was resolved</q>.
+						<mark>The episode is usually told as a story about mobs; the more useful reading is Nolan Lawson's, that it exposed how weak Mastodon's moderation tooling was.</mark>
+						Writing five years later, Jon Pincus observed that the tools <q>haven't improved significantly</q>.
+					</p>
 				</dd>
 				<dt><time datetime="2018-12-25">December 25th, 2018</time> — <a href="../pixelfed/">Pixelfed</a></dt>
 				<dd>
@@ -502,16 +586,6 @@
 				<dd>
 					A federated link aggregator — Reddit's shape on ActivityPub.
 					It joined the Fediverse properly around late <time datetime="2020">2020</time>, and sat almost unused for three years waiting for an event that had not happened yet.<sup><a id="cite-threadiverse-a" href="#ref-threadiverse">27</a></sup>
-				</dd>
-				<dt><time datetime="2019">2019</time> – <time datetime="2021-01">January 2021</time> — <a href="../playvicious-social/">playvicious.social</a></dt>
-				<dd>
-					<mark>A Black-run Mastodon instance, run by <strong><a href="../bio/ro/">Ro</a></strong>, that shut down after a sustained harassment campaign — and the single most important thing that has happened to the Fediverse's politics.</mark>
-					The team had built tooling to block racist instances, and was attacked, including racially, for doing so.<sup><a id="cite-playvicious-a" href="#ref-playvicious">53</a></sup>
-					<strong><a href="../bio/marcia-x/">Marcia X</a></strong> described <q>a campaign of stalkers, bots, and denial of service attacks</q>; the team said <q>our safety was starting to become a real risk.</q>
-					Ro closed it <q>after watching as his moderators were traumatized.</q>
-					He went on to build <strong><a href="../the-bad-space/">The Bad Space</a></strong>, a shared blocklist — which drew its own wave of hostility, including a DDoS against his site, from people never identified.
-					<mark>PlayVicious is the standing counter-argument to the claim that federation is automatically safer: defederation only protects you if other people are willing to use it on your behalf.</mark>
-					<em>The exact shutdown date is not established here</em> — the primary statement, <q>Goodbye Playvicious.social</q>, is currently unreachable behind a broken TLS certificate.
 				</dd>
 				<dt><time datetime="2019-12">December 2019</time> — <a href="../bluesky/">Bluesky</a> is announced</dt>
 				<dd>
@@ -1162,7 +1236,7 @@
 			<dd>
 				<mark>The thread that runs through more of this history than any other, and the one that is least often written down.</mark>
 				Developers, instance admins and moderators attacked — typically not by a mass, but by a very small number of extremely persistent people.
-				<a href="../bio/ro/">Ro</a> and the <a href="../playvicious-social/">playvicious.social</a> moderators; the DDoS on <a href="../the-bad-space/">The Bad Space</a>; <a href="../bio/ryan-barrett/">Ryan Barrett</a>'s legal threats and personal attacks over <a href="../bridgy-fed/">Bridgy Fed</a>; <a href="../blacksky/">Blacksky</a>'s founder and moderators; the lead developers who, in Emma's words, <q>almost … call it quits when they've been subjects of abuse, harassment, or death threats</q>; the dozen instances that went dark in nine months; <a href="../bio/eugen-rochko/">Eugen Rochko</a> leaving after a decade citing burnout.<sup><a href="#ref-devharassment">62</a></sup>
+				<a href="../bio/are0h/">Are0h</a> and the <a href="../playvicious-social/">playvicious.social</a> moderators; the DDoS on <a href="../the-bad-space/">The Bad Space</a>; <a href="../bio/ryan-barrett/">Ryan Barrett</a>'s legal threats and personal attacks over <a href="../bridgy-fed/">Bridgy Fed</a>; <a href="../blacksky/">Blacksky</a>'s founder and moderators; the lead developers who, in Emma's words, <q>almost … call it quits when they've been subjects of abuse, harassment, or death threats</q>; the dozen instances that went dark in nine months; <a href="../bio/eugen-rochko/">Eugen Rochko</a> leaving after a decade citing burnout.<sup><a href="#ref-devharassment">62</a></sup>
 				<mark>Three things make it unusually hard to write about honestly.</mark>
 				First, much of it happens in followers-only posts and DMs, <em>where only the target can see it</em> — so it is largely unfalsifiable in both directions.
 				Second, the people targeted are sometimes also accused of real things, and the <a href="../firefish/">Firefish</a> case shows how quickly those two questions become impossible to separate.
@@ -1657,13 +1731,16 @@
 			<li id="ref-playvicious">
 				PlayVicious, #Fediblock and The Bad Space.
 				<cite><a href="https://academic.oup.com/book/60528/chapter/523077644">Rage and Joy: Playvicious, #Fediblock, the BadSpace, and the Politics of Defederation</a></cite>, Oxford University Press — the only peer-reviewed treatment found;
-				<cite><a href="https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of-mastodon-and-the-fediverse/">A (partial) queer, trans, and non-binary history of Mastodon and the fediverse</a></cite>, We Distribute, <time datetime="2023-06">June 2023</time> — the source of the Marcia X quotations;
+				<cite><a href="https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of-mastodon-and-the-fediverse/">A (partial) queer, trans, and non-binary history of Mastodon and the fediverse</a></cite>, We Distribute, <time datetime="2023-06-29">June 29th, 2023</time> — read in full (see reference 72). <mark>Correction: it is <em>not</em> the origin of the Marcia X quotations.</mark> It cites them from Sean Captain, <cite><a href="https://www.fastcompany.com/90817452/can-mastodon-be-a-twitter-refuge-for-marginalized-groups">Can Mastodon be a Twitter refuge for marginalized groups?</a></cite>, <strong>Fast Company</strong>, <time datetime="2022-11-30">November 30th, 2022</time>, <mark>which has now been read in full, supplied by the author of this page</mark>, and which is the source of the December 2020 shutdown date, the account of the harassment campaign in Marcia X's own words, and the note about blacktwitter.io.
+				<em>A second correction follows from reading it:</em> this page previously rendered <q>stalkers, bots, and denial of service attacks</q> as a quotation from Marcia X. It is not; it compressed their words and the reporter's. The quotation now given is verbatim;
 				<cite><a href="https://fossacademic.tech/2022/12/24/Playvicous-Christmas.html">FOSS Academic</a></cite>;
 				<cite><a href="https://nora.codes/post/the-fediverse-is-already-dead/">The Fediverse is Already Dead</a></cite>;
 				<cite><a href="https://dotart.blog/welshpixie/defense-of-the-bad-space">Defense of The Bad Space</a></cite>;
 				and <cite><a href="https://thenexusofprivacy.net/the-bad-space/">It's possible to talk about The Bad Space without being racist or anti-trans</a></cite>.
-				<strong>Not read directly:</strong> the primary statement, <cite>Goodbye Playvicious.social — Statement</cite> at <code>weirderearth.de/goodbyepv.html</code>, which currently fails with a TLS certificate mismatch; the We Distribute article, which timed out; and the Internet Archive, which this session could not reach.
-				<mark>The exact shutdown date is therefore not established on this page.</mark>
+				<cite>Goodbye Playvicious.social — Statement</cite>, at <code>weirderearth.de/goodbyepv.html</code> — read in full, supplied by the author of this page, because the host serves a TLS certificate for <code>*.kasserver.com</code> and cannot be fetched normally.
+				<mark>It is important to be clear about what this document is:</mark> it is a statement <strong>by the Weirder Earth moderation team</strong> about PlayVicious' closure, <em>not</em> a statement by PlayVicious or by Are0h. It is the source of <q>Playvicious was harrassed off the Fediverse</q>, <q>The Fediverse is anti-Black</q> and its qualification, the DMs passage, the <q>Always not all</q> line, the <q>last 3 years</q> duration, and Are0h's pinned post.
+				<mark>The shutdown date is now established at <time datetime="2020-12">December 2020</time></mark> on <em>Fast Company</em>'s authority, replacing the <q>around the turn of 2021</q> that this page carried while no source for it had been read.
+				The Internet Archive remains unreachable from this session; every page above that could not be fetched directly was supplied by the author of this page.
 				<a href="#cite-playvicious-a">&#8617;</a>
 			</li>
 			<li id="ref-sovereigntech">
@@ -1884,6 +1961,16 @@
 				Changelog dates used: <strong>0.2.0</strong> 2026-01-28 (earliest recorded, <em>not confirmed as the public launch</em>); 0.10.0 2026-03-11 remote relays; 0.13.0 2026-03-16 followback bot; 0.41.0 2026-12-17, the latest at the time of writing.
 				<em>Attribution note:</em> tags.pub's own pages credit the <strong>Social Web Foundation</strong> and do not say Prodromou created it; the attribution here rests on his FOSDEM talk, his slides, his GitLab repository and his <code>activitypub-bot</code> framework underneath it. Both facts are stated rather than one chosen.
 				<a href="#cite-tagspub-a">&#8617;</a>
+			</li>
+			<li id="ref-queerhistory">
+				Jon Pincus (<q>jdp23</q>), <cite><a href="https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of-mastodon-and-the-fediverse/">A (partial) queer, trans, and non-binary history of Mastodon and the fediverse</a></cite>, We Distribute, <time datetime="2023-06-29">June 29th, 2023</time> — read in full, supplied by the author of this page after three fetch timeouts.
+				<mark>The best single account of who actually built Mastodon's safety features.</mark>
+				Source of the Shel Raphen, Christine Lemmer-Webber, Eugen Rochko, Allie Hart, Margaret KIBI, maloki and Marcia X quotations used above, and of the Glitch-soc, welcome-modal, trending-hashtags and Wil Wheaton accounts.
+				It in turn draws on, and links to, the primary material: Pincus' own <cite><a href="https://privacy.thenexus.today/mastodon-a-partial-history/">Mastodon: a partial history</a></cite>; Ana Valens, <cite>Mastodon is crumbling — and many blame its creator</cite>, Daily Dot (2019); Allie Hart, <cite>Mourning Mastodon</cite>; hoodieaidakitten, <cite>Mastodon's Complicated Relationship with Queer Activism</cite> (July 2018); Margaret KIBI, <cite>Fringe Mastodev</cite> parts II and III (2018); Nolan Lawson, <cite>Mastodon and the challenges of abuse in a federated system</cite> (2018); and GitHub issues <code>mastodon#705</code>, <code>#1883</code>, <code>#1964</code>, <code>#271</code> and <code>#7702</code>.
+				<strong>Its own framing should be carried over, not dropped.</strong>
+				Pincus titles it a <em>partial</em> history and says why: <q>The names of the people who have made the key contributions have been largely erased.</q>
+				He also insists the queer contribution must not be used to deflect from racism — citing Dr. Johnathan Flowers' <cite>The Whiteness of Mastodon</cite>, <q>Mastodon has a history of being inhospitable to marginalized users</q>, and warning that <q>many Mastodonians use the very positive contributions of queer people as a shield against critiques or discussions of the platform racism and overwhelming whiteness. Please don't do that!</q>
+				<a href="#cite-queerhistory-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
