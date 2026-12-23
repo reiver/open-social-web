@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" vocab="https://schema.org/" typeof="TechArticle" class="article">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="/text-readability/readmode.css" />
+<title>robots.txt, and the Web's default (1994)</title>
+<meta name="author" content="Charles Iliya Krempeaux" />
+<meta name="category" content="history" />
+<meta name="category" content="open social web" />
+<meta name="category" content="robots.txt" />
+<meta name="category" content="social web" />
+<meta name="category" content="web scraping" />
+</head>
+<body>
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+	<ol>
+		<li><a href="/">Home</a></li>
+		<li><a href="../../../">Open Social Web</a></li>
+		<li><a href="../../../history/">History</a></li>
+		<li><a href="../">robots.txt</a></li>
+		<li><a href="./" aria-current="page">1994</a></li>
+	</ol>
+</nav>
+
+<main>
+<article>
+	<header>
+		<hgroup>
+			<h1 property="headline">robots.txt, and the Web's default</h1>
+			<p>
+				<time datetime="1994-02">February 1994</time>
+			</p>
+		</hgroup>
+		<p>
+			by <a href="https://reiver.link/">Charles Iliya Krempeaux</a>
+		</p>
+	</header>
+		<strong>Martijn Koster</strong>, then at Nexor, proposes the <strong>Robots Exclusion Protocol</strong> on the <code>www-talk</code> mailing list after a badly behaved crawler.<sup><a id="cite-robots-a" href="#ref-robots">1</a></sup>
+		<mark>Its shape is the part that matters, and it has governed the Web ever since: <strong>fetching is permitted by default</strong>, and a publisher who does not want it says so, in a file, after the fact.</mark>
+		Opt-out, not opt-in. No handshake, no permission, no prior consent.
+		It stayed an unwritten convention for a quarter of a century, honoured because almost everybody chose to honour it, and was finally written down as <strong>RFC 9309</strong> in <time datetime="2022-09">September 2022</time>.
+		<p>
+			<mark>This is the single most important piece of inherited context for the arguments later in this time-line, and it is the one most often left out of them.</mark>
+			The <a href="../../../fediverse/">Fediverse</a> is not adjacent to the Web. It <em>is</em> the Web — <a href="../../../activitypub/">ActivityPub</a> is HTTP, actors are URLs, <a href="../../../webfinger/">WebFinger</a> is an HTTP lookup, and a public post is a public document served over HTTP from a public server.
+			Everything in it arrives already carrying a thirty-year-old default that says <em>public means fetchable unless you said otherwise</em>.
+			<mark>Mastodon did not reject that default — it adopted the mechanism</mark>, offering a per-account setting that adds a <code>noindex</code> flag to public profile and status pages. Opt-out, in the Web's own idiom.
+			It adopted it <em>incompletely</em>, though: the flag is not federated, so a post mirrored onto another server can still be indexed there, which is why <q>you can't really opt out of search engine indexing</q> on Mastodon.
+		</p>
+	<section>
+		<h1>References</h1>
+		<ol>
+			<li id="ref-robots">
+		robots.txt and the Web's opt-out default.
+		<cite><a href="https://www.rfc-editor.org/info/rfc9309/">RFC 9309: Robots Exclusion Protocol</a></cite>, Proposed Standard, <time datetime="2022-09">September 2022</time>, by M. Koster, G. Illyes, H. Zeller and L. Sassman — its abstract: <q>This document specifies and extends the "Robots Exclusion Protocol" method originally defined by Martijn Koster in 1994.</q>
+		<cite><a href="https://en.wikipedia.org/wiki/Robots.txt">Robots.txt</a></cite>, English Wikipedia, for the <time datetime="1994-02">February 1994</time> <code>www-talk</code> proposal while Koster was at Nexor, and for Google's July 2019 move to standardise it.
+		<em>Note:</em> the pre-publication drafts <code>draft-koster-rep-00</code> and <code>-12</code> say <q>1996</q> rather than 1994; the published RFC says 1994, and that is what this page uses.
+		For Mastodon's implementation of the same idea: <cite><a href="https://docs-p.joinmastodon.org/user/preferences/">Set your preferences</a></cite>, Mastodon documentation — opting out <q>adds a noindex flag to your public profile and status pages</q>, under Preferences → Public Profile → Privacy and reach since 4.2;
+		and <cite><a href="https://nexusofprivacy.net/mastodon-privacy-remember-that-public-and-unlisted-posts-can-be-indexed-by-search-engines/">Mastodon privacy: you can't really opt out of search engine indexing</a></cite>, Nexus of Privacy, on the flag not being federated, so mirrored copies on other servers remain indexable.
+		<a href="#cite-robots-a">&#8617;</a>
+			</li>
+		</ol>
+	</section>
+	<footer>
+		<include src="../../../author.html"></include>
+		<include src="../../../license.html"></include>
+	</footer>
+</article>
+</main>
+</body>
+</html>
