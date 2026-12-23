@@ -500,7 +500,9 @@
 					Its own terms record going <q>from 0 to running 100 Mastodon servers</q> in the first six months.<sup><a id="cite-mastohost-a" href="#ref-mastohost">21</a></sup>
 					It is a <em>one-person company</em> — legally <q>WAP – Web Access Platforms, Unipessoal, LDA</q>, <q>100% owned and administrated by Hugo Gameiro</q> — and, remarkably, is still formally in <strong>open beta</strong>.
 					<mark>Managed hosting is the piece of infrastructure that made <q>run your own server</q> a real option rather than a slogan.</mark>
-					<em>Date reported, not confirmed:</em> the FediForum directory says <q>Since 2017</q>; the earliest dated posts on its own blog are from <time datetime="2018-12">December 2018</time>.
+					<em>Date reported, not confirmed.</em> The FediForum directory says <q>Since 2017</q>; the earliest dated posts on its own blog are from <time datetime="2018-12">December 2018</time>; and its Mastodon account, <code>@mastohost@mastodon.social</code>, was registered <time datetime="2018-04-04">April 4th, 2018</time>.
+					<mark>Nothing on masto.host's own site states a founding date at all</mark> — its home, pricing and terms pages were re-read on <time datetime="2026-12-23">December 23rd, 2026</time> and carry no <q>since</q>, no history and no anniversary.
+					<em>So 2017 stands as reported and unverified, with April 2018 the earliest date this page can attach to a primary artefact.</em> An account registration is a floor, not a founding: it shows the service existed by then, not that it did not exist before.
 				</dd>
 				<dt><time datetime="2017">2017</time> — <a href="../peertube/">PeerTube</a> begins</dt>
 				<dd>
@@ -694,6 +696,91 @@
 					On <time datetime="2022-12-15">December 15th</time>, Dorsey donates <strong>14.17171699 BTC</strong> — roughly $250,000 — to fiatjaf, who announces the next day that he is splitting it with <strong><a href="../bio/william-casarin/">William Casarin (jb55)</a></strong>, the <strong>Damus</strong> developer.<sup><a href="#ref-nostr">36</a></sup>
 					<mark>The same man had announced Bluesky three years earlier. He is now funding both of its competitors.</mark>
 				</dd>
+				<dt><time datetime="2022-12-15">December 15th, 2022</time> — <a href="../phanpy/">Phanpy</a>, and the separable client</dt>
+				<dd>
+					<mark>Seven weeks into the migration, a developer with no job announced a Mastodon client he had built for himself, and a good many people decided it was better than the official one.</mark>
+					<strong><a href="../bio/lim-chee-aun/">Lim Chee Aun</a></strong> (林志安, who posts as <strong>cheeaun</strong>), a web developer from Malaysia based in Singapore, posted at <time datetime="2022-12-15T04:17:21Z">04:17 UTC</time>:<sup><a id="cite-phanpy-a" href="#ref-phanpy">73</a></sup>
+					<blockquote>
+						<p>
+							Been working on a minimal Mastodon web client: 🐘 Phanpy (alpha)<br />
+							✨ Not many features · 🪰 Has bugs · 👪 Multiple accounts · 🪟 Compose window pop-out/in · 🌗 Light/dark/auto theme · 🔔 Grouped notifications · 🛸 Open-source
+						</p>
+					</blockquote>
+					<p>
+						He was not a migration arrival — his account dates from <time datetime="2017-04-04">April 2017</time> — and his profile at the time read <q>Unemployed since July 2022.</q>
+						The project account had been registered on <time datetime="2022-12-02">December 2nd</time> and the repository created on <time datetime="2022-12-08">December 8th</time>.
+						In his review of that year he recorded the launch in one line — <q>On December, I soft-launched a new Mastodon web client called Phanpy</q> — and credited the early attention to one person: <q>It was also mentioned by Tobias Bernard which gave it a lot more attention.</q>
+						His motive, as he gave it, was not reform but recognition: he enjoyed the work because <q>it reminded me of the time when I was building my own Twitter client</q> thirteen years earlier.
+						<mark>A year on it had stopped being a side project in all but name.</mark>
+						<q>I've spent the whole year working on Phanpy,</q> he wrote at the end of <time datetime="2023">2023</time>, using <q>all my front-end chops, design skills</q> and <q>years of experience on creating my ideal social media client.</q>
+						It paid, a little: <q>Thanks to Phanpy, my sponsorship grew quite significantly on Buy Me a Coffee and GitHub Sponsors.</q>
+					</p>
+					<p>
+						<em>Why it belongs in a history of the Open Social Web.</em>
+						<mark>An open protocol means the client is separable from the server, and Phanpy is the cleanest demonstration of it.</mark>
+						It is a <q>pure static web app</q> under the <strong>MIT</strong> licence that talks to any Mastodon server over the public API: <q>There's no SEO, database, serverless or any long-running servers.</q>
+						Anyone can host it, and <strong>sixteen</strong> community deployments are listed in the README; its running costs are a domain name at about <strong>$23 a year</strong> and <q>Hosting: Free</q>.
+						<a href="../bio/simon-willison/">Simon Willison</a>, writing in <time datetime="2024-03-16">March 2024</time>, put the general point well — that every Mastodon server <q>offer[s] a CORS-enabled JSON API which directly supports building these kinds of alternative clients.</q>
+					</p>
+					<p>
+						<em>It is opinionated on purpose, and the opinions are against engagement.</em>
+						Reply, boost and favourite buttons are <strong>hidden by default</strong> in timelines: <q>This is to reduce clutter and distraction. It may result in lower engagement, but we're not chasing numbers here.</q>
+						Nothing autoplays: <q>The timeline is already a huge mess with lots of people, brands, news and media trying to grab your attention. Let's not make it worse.</q>
+						Handles are shown without the instance domain, because he does not think decentralisation should be shoved <q>to the face every single time</q> — a quiet dissent from the Fediverse's habit of foregrounding its own plumbing.
+						<mark>He also declines the obvious ambition:</mark> <q>This web app is not meant to be a full-fledged replacement to Mastodon's existing front-end.</q>
+						The whole thing, he says, is <q>a personal side project for me to learn about Mastodon and experiment with new UI/UX ideas.</q>
+					</p>
+					<p>
+						<em>The ideas travelled anyway.</em>
+						Phanpy shipped <strong>grouped notifications</strong> on day one — they are in the launch post above — and extended them to group favourites and boosts together on <time datetime="2023-03-03">March 3rd, 2023</time>.
+						<a href="../mastodon/">Mastodon</a> itself shipped notification grouping in <strong>4.3.0</strong> on <time datetime="2024-10-08">October 8th, 2024</time>, twenty-two months later.
+						<em>This page records the order, not a cause</em> — no source consulted says Mastodon took that particular idea from Phanpy, and grouping is an obvious thing to want.
+						<mark>Two other inventions can now be dated to the day, from the project's own commit history.</mark>
+						The <strong>Boosts Carousel™</strong> — which, in his words, <q>group[s] all reposted posts from the timeline into separate horizontal-scrolling carousels</q> <q>to prevent them from hogging the timeline</q> — was committed as <q>New experiment: Boosts Carousel™️</q> on <time datetime="2023-01-14">January 14th, 2023</time>, <strong>one month after launch</strong>, and switched on by default three days later on <time datetime="2023-01-17">January 17th</time>.
+						He was still calling it <q>my Boosts Carousel invention</q> in <time datetime="2024-10">October 2024</time>.
+						<q>Catch-up</q>, the digest view for reading what you missed, arrived more than a year later: the commit is <q>Catch-up (beta)</q>, <time datetime="2024-02-26">February 26th, 2024</time>, and by his own account that February it <q>Gathered quite a lot of attention</q>.
+						Nested comment threads stayed Phanpy's own too.
+						Willison's verdict on the <q>minimalistic opinionated</q> self-description: <mark><q>I think that description undersells it.</q></mark> He called it <q>beautifully crafted and designed</q>, with <q>a ton of innovative ideas</q>, and <q>a really thoughtful and fresh perspective on how Mastodon can work.</q>
+						<strong><a href="../bio/tim-bray/">Tim Bray</a></strong> was blunter — after naming Ivory for iOS and Tusky for Android, <q>everyone should try Phanpy. I live in Phanpy on both my Mac and my Pixel</q>, noting that it is <q>a Web thing but installable as a PWA.</q>
+						<mark>He has been saying it since <time datetime="2025-11-03">November 2025</time></mark>, and kept the passage essentially word for word when he revised the essay in <time datetime="2026-07-05">July 2026</time> — so this is a settled preference of his, not a first impression.
+					</p>
+					<p>
+						<mark>By <time datetime="2025-08-17">August 2025</time> the influence was being stated out loud by Mastodon's own side.</mark>
+						<strong>David Roetzel</strong>, a backend developer at Mastodon, told <strong>FrOSCon</strong> on <time datetime="2025-08-17">August 17th, 2025</time> that <q>Phanpy is doing a lot of innovation on the user interface side</q>, and that when <q>we develop new features today, we always look at hmm… how does Phanpy solve it.</q>
+						<em>That is a general statement, not a claim about any one feature</em>, and it still does not establish where notification grouping came from — but it does settle the larger question of whether a one-person client can steer the software it is a client of.
+						The same year <strong>Mike McCue</strong> of Flipboard called it <q>a fantastic user experience</q>, and Mastodon's own <cite>Trunk &amp; Tidbits</cite> newsletter covered a <q>big update to Phanpy</q> in <time datetime="2025-04">April 2025</time>.
+					</p>
+					<p>
+						<mark>Bray also states the structural argument this entry is really about, better than this page would put it.</mark>
+						Commercial services, he writes, <q>have <em>never</em> been at peace with third-party clients. Twitter used to be, but then it stabbed those developers in the back.</q>
+						He explains why — <q>every product manager has it drilled into them that they <em>must control the user experience</em></q> — and answers it with a line he credits to <strong>Bill Joy</strong>: <q>Wherever you work, most of the smart people are somewhere else.</q>
+						His conclusion is the whole case for an open protocol in one sentence:
+					</p>
+					<blockquote>
+						<p>
+							Mastodon doesn't have that kind of product manager, but it does have a fully-capable API, developed in the open and with no hidden or restricted features. Which means you're going to get better clients.
+						</p>
+					</blockquote>
+					<p>
+						<mark>The strongest assessment is a graded one.</mark>
+						In <time datetime="2026-04-30">April 2026</time> <strong><a href="../bio/tim-chambers/">Tim Chambers</a></strong> and <strong><a href="../bio/sean-tilley/">Sean Tilley</a></strong> marked the Fediverse against seven long-standing UX failures.
+						On the one about direct messages — where a private message shares a composer with a public post, so <q>one wrong toggle separates &#8216;venting to a friend&#8217; from &#8216;broadcasting to the Fediverse&#8217;</q> — they wrote: <q>This is the redemption success story.</q>
+					</p>
+					<blockquote>
+						<p>
+							Phanpy shipped nearly everything we asked for: separate composer, dramatically different visual styling, private messages in their own tab. … Phanpy gets an A. The ecosystem gets a C. … Phanpy did the homework. Everyone else can copy it.
+						</p>
+					</blockquote>
+					<p>
+						<mark>That is the whole argument for a separable client in one grade.</mark>
+						A single unpaid developer fixed a safety problem the platforms had lived with for years, and the fix sits there in public, MIT-licensed, for anyone to take.
+					</p>
+					<p>
+						<em>Still going.</em> As of <time datetime="2026-12-23">December 2026</time> the repository has around <strong>5,000 commits</strong>, <strong>86 releases</strong> — the most recent on <time datetime="2026-11-30">November 30th, 2026</time> — and roughly <strong>1,500</strong> stars, and it is still a one-maintainer project funded by GitHub Sponsors and Buy Me a Coffee.
+						It passed <strong>1,000 stars</strong> in <time datetime="2024-09">September 2024</time>, <q>after almost 2 years</q>.
+						Third parties have wrapped it for phones: <strong>iPhanpy</strong> on iOS and <strong>Phandroid</strong> on Android.
+					</p>
+				</dd>
 				<dt><time datetime="2023-02-01">February 1st, 2023</time> — Damus, and Nostr's moment</dt>
 				<dd>
 					Damus hits the App Store; Dorsey announces it and it gains <strong>~100,000 users within half an hour</strong>.<sup><a href="#ref-nostr">36</a></sup>
@@ -849,6 +936,18 @@
 				<dd>
 					Mozilla announces it is shutting its Mastodon instance; it closes <time datetime="2024-12-17">December 17th, 2024</time>, and reporting says <strong>60 people working on Mozilla Social were laid off</strong>.<sup><a id="cite-mozilla-a" href="#ref-mozilla">51</a></sup>
 					<mark>The counter-example to the WordPress/Flipboard/Ghost story: a large, sympathetic, well-funded organisation tried the Fediverse and left.</mark>
+				</dd>
+				<dt><time datetime="2024-09-24">September 24th, 2024</time> — the <a href="../social-web-foundation/">Social Web Foundation</a></dt>
+				<dd>
+					<q>Leaders of the open social networking movement have formed the Social Web Foundation, a non-profit organization</q> — so opens the launch post, written by <a href="../bio/evangelo-prodromou/">Evan Prodromou</a> himself.<sup><a id="cite-swf-a" href="#ref-swf">74</a></sup>
+					Its stated mission is <q>a growing, healthy, sustainable and multi-polar Fediverse</q>, and it describes itself as <q>steward of the ActivityPub protocol that powers the Open Social Web.</q>
+					<mark>Nine years after ActivityPub, the protocol acquires an institution.</mark>
+					The founding team is three: <strong>Prodromou</strong> as Research Director, <strong>Mallory Knodel</strong> as Executive Director and <strong>Tom Coates</strong> as Product Director, <q>supported by advisors</q> including <strong>Chris Messina</strong> and <strong>Johannes Ernst</strong>.
+					It later built and operates <strong>tags.pub</strong> — see <time datetime="2026-03-17">March 2026</time> below.
+					<mark>The partner list is the part that will raise eyebrows.</mark>
+					Alongside Automattic, Fastly, Flipboard, the Ford Foundation, Ghost, IFTAS, Mammoth, Mastodon, Medium, Pixelfed, Vivaldi and Write.as sits <strong>Meta</strong> — the company whose arrival on the Fediverse the same community had spent the previous year arguing about (see <time datetime="2024-02">February 2024</time> above).
+					The site calls these <q>partners</q> and does not say what any individual relationship involves; this page records the listing and no more.
+					<em>A small irony in its favour:</em> <code>socialwebfoundation.org</code> is itself a Fediverse actor, serving a <code>nodeinfo</code> document from a WordPress endpoint — the <a href="../wordpress-activitypub/">ActivityPub plugin</a> of <time datetime="2023-03-13">March 2023</time>, in use by the protocol's own steward.
 				</dd>
 				<dt><time datetime="2024-11">November 2024</time> — Bluesky's election surge</dt>
 				<dd>
@@ -1142,10 +1241,13 @@
 				</dd>
 				<dt><time datetime="2026-03-19">March 19th, 2026</time> — Bluesky's $100M Series B</dt>
 				<dd>
-					Led by <strong>Bain Capital Crypto</strong>.<sup><a href="#ref-bsky2026">49</a></sup>
+					Led by <strong>Bain Capital Crypto</strong>, bringing the total raised to <strong>$123M</strong>.<sup><a href="#ref-bsky2026">49</a></sup>
+					<mark>The $100M was signed in <time datetime="2025-04">April 2025</time> and not disclosed until roughly a year later.</mark>
+					<em>Tim Bray reads the delay as deliberate</em> — <q>they knew perfectly well that long-term survivors like me would be horrified</q> — which is his inference, not an established fact; no statement from the company explaining the timing has been found.
 					In the same month <strong>Jay Graber steps down as CEO</strong>, becoming Chief Innovation Officer, with <strong><a href="../bio/toni-schneider/">Toni Schneider</a></strong> taking over.
 					<mark>Both facts are contentious inside the network</mark> — crypto-aligned capital in a protocol whose users were largely attracted by <em>not</em> being a crypto project, and a founder transition at the company that still operates most of the network's infrastructure.
 					<em>Reported by secondary sources; the exact dates vary between them.</em>
+					The $123M total, the April 2025 signing date and the year-long gap before disclosure are from Tim Bray, <cite><a href="https://www.tbray.org/ongoing/When/202x/2026/07/05/Choose-Mastodon">Mastodon, The Only Good Choice</a></cite>, <time datetime="2026-07-05">July 5th, 2026</time>, who cites TechCrunch for the total; see reference 73.
 				</dd>
 				<dt><time datetime="2026-03-26">March 26th–29th, 2026</time> — AtmosphereConf, Vancouver</dt>
 				<dd>
@@ -1210,6 +1312,26 @@
 					The W3C publishes the first public working draft of <strong>ActivityPub 1.1</strong> — <q>almost nine years after ActivityPub became a web standard.</q><sup><a id="cite-ap11-a" href="#ref-ap11">46</a></sup>
 					The Social Web Working Group had been <strong>re-chartered in 2026</strong> to produce it.
 					<mark>The protocol that ran the Fediverse for nine years without a revision is finally being revised</mark> — and Hof's accompanying piece, <cite>Who Looks After ActivityPub?</cite>, asks the question that the whole decade has been dodging: who, exactly, decides?
+				</dd>
+				<dt><time datetime="2026-12-23">December 23rd, 2026</time> — how concentrated the Fediverse actually is</dt>
+				<dd>
+					<mark>A claim this page declined to carry for want of a source can now be checked, and it turns out to have been close to right.</mark>
+					A reader comment by <strong>FediTips</strong> under <a href="../bio/tim-bray/">Tim Bray</a>'s <time datetime="2025-11">November 2025</time> essay asserted that <code>mastodon.social</code> was <q>about 30% of the active Fediverse and growing</q>.<sup><a href="#ref-phanpy">73</a></sup>
+					Measured on <time datetime="2026-12-23">December 23rd, 2026</time>: mastodon.social's own API reports <strong>299,763</strong> monthly active users, and <strong>FediDB</strong> puts the whole tracked Fediverse at <strong>1,051,980</strong> monthly active users across <strong>36,255</strong> servers.<sup><a id="cite-concentration-a" href="#ref-concentration">75</a></sup>
+					<mark>That is <strong>28.5%</strong> of the active network on a single server.</mark>
+					<em>Treat the figure as an order of magnitude, not a measurement.</em>
+					The numerator and denominator come from different sources; FediDB can only count servers that report, so an undercounted denominator would push the share too high; and its raw user totals are visibly unreliable — one tracked forum reports fifteen million registered users against four thousand monthly active ones.
+					Monthly actives are the only figure here worth quoting, and even those are self-reported.
+					<p>
+						<em>Mastodon has conceded the point.</em>
+						A Mastodon post of <time datetime="2026-02">February 2026</time> describes the decision that produced this: <q>As people fled from traditional social media in late 2022, we made a strategic decision to send new sign-ups directly to mastodon.social.</q>
+						It now says the opposite: <q>Right now, too many newcomers default to the largest servers. We want to change that—because Mastodon is best when communities are spread across many independent servers.</q>
+					</p>
+					<p>
+						<mark>This is the open question the decade ends on.</mark>
+						A network whose argument is that no single server should matter has spent four years directing its newcomers to one, and that server is run by the people who write the software.
+						<em>This page reads that as a decision made under pressure rather than anything worse</em> — it was taken during the 2022 influx, and it has since been reversed — but the <a href="../gab/">Gab</a> dispute, the <a href="../threads/">Threads</a> dispute and this one all turn on the same unresolved question: in a decentralised network, what is anyone actually able to decide?
+					</p>
 				</dd>
 			</dl>
 		</section>
@@ -1971,6 +2093,47 @@
 				Pincus titles it a <em>partial</em> history and says why: <q>The names of the people who have made the key contributions have been largely erased.</q>
 				He also insists the queer contribution must not be used to deflect from racism — citing Dr. Johnathan Flowers' <cite>The Whiteness of Mastodon</cite>, <q>Mastodon has a history of being inhospitable to marginalized users</q>, and warning that <q>many Mastodonians use the very positive contributions of queer people as a shield against critiques or discussions of the platform racism and overwhelming whiteness. Please don't do that!</q>
 				<a href="#cite-queerhistory-a">&#8617;</a>
+			</li>
+			<li id="ref-phanpy">
+				Phanpy and Lim Chee Aun.
+				The launch announcement is <a href="https://mastodon.social/@cheeaun/109515757404630583">mastodon.social/@cheeaun/109515757404630583</a>, read through the Mastodon API; its <code>created_at</code> is <time datetime="2022-12-15T04:17:21Z">2022-12-15T04:17:21Z</time> and it carries 55 boosts and 148 favourites.
+				Account registration dates, the <q>Unemployed since July 2022</q> line and the sponsorship links come from the API lookups for <a href="https://mastodon.social/@cheeaun">@cheeaun@mastodon.social</a> (registered <time datetime="2017-04-04">2017-04-04</time>) and <a href="https://hachyderm.io/@phanpy">@phanpy@hachyderm.io</a> (registered <time datetime="2022-12-02">2022-12-02</time>).
+				Repository creation date, licence, release count, commit count and star count are from the GitHub API for <a href="https://github.com/cheeaun/phanpy">cheeaun/phanpy</a>, read <time datetime="2026-12-23">December 23rd, 2026</time>; the design-decision quotations, the <q>pure static web app</q> and <q>no SEO, database, serverless</q> lines, the costs, and the sixteen community deployments are from that repository's README.
+				Biographical details are from <cite><a href="https://cheeaun.com/about/">cheeaun.com/about</a></cite> and <cite><a href="https://cheeaun.com/projects/">cheeaun.com/projects</a></cite>.
+				The assessment is Simon Willison, <cite><a href="https://simonwillison.net/2024/Mar/16/phanpy/">Phanpy</a></cite>, <time datetime="2024-03-16">March 16th, 2024</time>, read in full; <q>Catch-up</q> is described there as a beta feature, and is not in the README text read for this entry.
+				Mastodon's own notification grouping is dated from the <a href="https://github.com/mastodon/mastodon/releases/tag/v4.3.0">v4.3.0 release</a>, published <time datetime="2024-10-08">October 8th, 2024</time>.
+				Tim Bray, <cite><a href="https://www.tbray.org/ongoing/When/202x/2025/11/03/Time-to-Migrate">Time to Migrate</a></cite>, <time datetime="2025-11-03">November 3rd, 2025</time>, and its revision <cite><a href="https://www.tbray.org/ongoing/When/202x/2026/07/05/Choose-Mastodon">Mastodon, The Only Good Choice</a></cite>, <time datetime="2026-07-05">July 5th, 2026</time> (updated <time datetime="2026-07-09">July 9th</time>) — both read in full, supplied by the author of this page.
+				The Phanpy passage and the Bill Joy argument appear in both, almost unchanged; the quotations above are taken from the earlier essay where the two differ, since that is where he said it first.
+				<mark>Correction to an earlier note on this page:</mark> it was recorded as a 404. The 404 was this page's error — the URL guessed from <code>cheeaun.com/projects</code> ended <code>/2025/11/03/Phanpy</code>, but Bray's November 2025 essay is <cite>Time To Migrate</cite>, and the piece quoted here is its July 2026 revision under a different slug. Bray says so himself: <q>I posted an earlier version of this essay called Time To Migrate last year, but enough things have changed that it's worthwhile revising and reposting.</q>
+				<em>Note his disclosure</em>, carried in both: <q>I have no formal connections with the Mastodon organization, aside from being a low-level supporter on Patreon.</q> The piece is advocacy, and says so in its title; it is used above for his description of his own client use and for his argument about APIs, not as a neutral survey.
+				Tim Chambers and Sean Tilley, <cite><a href="https://wedistribute.org/2026/04/the-seven-deadly-fediverse-ux-sins-a-redemption-report-card/">The Seven Deadly Fediverse UX Sins: A Redemption Report Card</a></cite>, <strong>We Distribute</strong>, <time datetime="2026-04-30">April 30th, 2026</time>, read in full, supplied by the author of this page.
+				<mark>A second slug correction:</mark> this page recorded it as timing out at <code>/2026/04/phanpy-mastodon-client/</code>, a URL inferred from <code>cheeaun.com/projects</code>. That is not the article's address, and it is not a piece about Phanpy — it is a graded review of seven Fediverse UX failures in which Phanpy happens to win one of the grades.
+				Chambers runs <code>indieweb.social</code>; Tilley edits We Distribute and was a Diaspora community manager from 2011 to 2013. It is filed as <em>Opinion</em> and is explicitly a judgement, not a survey — their own scale runs from <q>Shipped and working</q> to <q>Crickets. Or actively getting worse.</q>
+				<em>Seen in these essays but deliberately not used:</em> a reader comment on the 2025 piece, from <strong>FediTips</strong>, asserting that <code>mastodon.social</code> is <q>about 30% of the active Fediverse and growing … It's never been this proportion of the network before.</q>
+				<mark>That is a significant claim about concentration inside a network whose case rests on not being concentrated.</mark>
+				The <em>number</em> is an unsourced blog comment and this page still does not carry it; but the <em>concern</em> is now corroborated from the other direction, by Mastodon itself.
+				Quoted in the We Distribute piece above, a Mastodon post of <time datetime="2026-02">February 2026</time> admits the earlier decision — <q>As people fled from traditional social media in late 2022, we made a strategic decision to send new sign-ups directly to mastodon.social</q> — and then says: <q>Right now, too many newcomers default to the largest servers. We want to change that—because Mastodon is best when communities are spread across many independent servers.</q>
+				<mark>Resolved <time datetime="2026-12-23">December 23rd, 2026</time>:</mark> the share was measured against published figures and is <strong>28.5%</strong> — close to FediTips' estimate. It now has its own entry at the end of the time-line, with its caveats.
+				<mark>Added <time datetime="2026-12-23">December 23rd, 2026</time>:</mark> his own blog at <a href="https://cheeaun.com/blog/archives">cheeaun.com/blog</a> was read. <em>It contains no post about Phanpy.</em> The archive runs to roughly four hundred entries ending in <time datetime="2004-06-08">June 2004</time>, and since <time datetime="2023">2023</time> it has carried almost nothing but an annual review; the Phanpy material is inside those — <cite>2022 in review</cite> (<time datetime="2022-12-31">December 31st, 2022</time>), <cite>2023 in review</cite> (<time datetime="2023-12-31">December 31st, 2023</time>), <cite>2024 in review</cite> (<time datetime="2025-01-12">January 12th, 2025</time>) and <cite>2025 in review</cite> (<time datetime="2026-01-15">January 15th, 2026</time>). The Roetzel, McCue and <cite>Trunk &amp; Tidbits</cite> items, and the dated list of coverage, are from the last of these; the sponsorship and <q>whole year</q> lines from the second.
+				<mark>Dating method for the two inventions:</mark> the GitHub release notes are generated from merged pull-request titles and name neither feature, so the dates above come from the repository's commit history instead — <code>e2139399</code> (<time datetime="2023-01-14">2023-01-14</time>), <code>e382cad2</code> (<time datetime="2023-01-17">2023-01-17</time>), <code>201ca6ce</code> (<time datetime="2024-02-26">2024-02-26</time>) and <code>7b8c7f3f</code> (<time datetime="2023-03-03">2023-03-03</time>), searched <time datetime="2026-12-23">December 23rd, 2026</time>. <em>A caution about that method:</em> a first commit dates when the author started building a thing in public, which is not necessarily when users got it. The December 2022 commits mentioning a <q>carousel</q> are the media viewer, not the Boosts Carousel, and are not relied on here.
+				<a href="#cite-phanpy-a">&#8617;</a>
+			</li>
+			<li id="ref-swf">
+				<cite><a href="https://socialwebfoundation.org/2024/09/24/launch/">Launch of Social Web Foundation</a></cite>, by Evan Prodromou, <strong>Social Web Foundation</strong>, <time datetime="2024-09-24">September 24th, 2024</time> — the source of the opening quotation, the three roles and the advisors.
+				Mission, self-description and the partner list are from <cite><a href="https://socialwebfoundation.org/">socialwebfoundation.org</a></cite> and <cite><a href="https://socialwebfoundation.org/about/">About</a></cite>, read <time datetime="2026-12-23">December 23rd, 2026</time>.
+				<em>How the date was found:</em> neither the home nor the About page states a founding date. It was established by paging to the oldest end of the site's own <a href="https://socialwebfoundation.org/news/">news archive</a> — ten pages — where the launch post is the earliest item.
+				<mark>A discrepancy worth recording:</mark> the launch post lists <strong>Tom Coates</strong> as <q>Product Director</q> within <q>The founding team of SWF</q>; the About page as it stands in <time datetime="2026-12">December 2026</time> lists him under <q>Founder and advisor</q>. Either the role changed or the description did; this page follows the launch post for 2024.
+				<em>Also recorded:</em> the launch post calls only Prodromou <q>founder</q> by title, while describing all three as the founding team. Both facts are stated rather than one chosen.
+				<a href="#cite-swf-a">&#8617;</a>
+			</li>
+			<li id="ref-concentration">
+				Figures read directly from APIs on <time datetime="2026-12-23">December 23rd, 2026</time>:
+				<cite><a href="https://mastodon.social/api/v2/instance">mastodon.social/api/v2/instance</a></cite>, giving <code>usage.users.active_month</code> = <strong>299,763</strong>;
+				and <cite><a href="https://api.fedidb.org/v1/stats">api.fedidb.org/v1/stats</a></cite>, giving <code>monthly_active_users</code> = <strong>1,051,980</strong>, <code>total_instances</code> = <strong>36,255</strong>, <code>total_users</code> = <strong>31,730,132</strong>, stamped <code>last_updated_at</code> <time datetime="2026-12-23T10:15:02Z">10:15 UTC</time>.
+				<mark>Why the user total is not quoted above:</mark> it is not reliable. A single tracked server, <code>community.windy.com</code>, reports <strong>15,206,380</strong> registered users against <strong>4,136</strong> monthly active ones — roughly half of FediDB's entire user total from one forum. Registered-user counts across the Fediverse are inflated by dormant and automated accounts and by at least one implausible outlier; monthly actives are the only figure used here.
+				<em>Method caveat:</em> dividing one service's self-reported figure by an aggregator's self-reported total is an estimate, not a census. FediDB counts only servers it tracks and that publish statistics, and both numbers rest on each server's own reporting.
+				The Mastodon quotations are given second-hand, as quoted in the We Distribute piece at reference 73; <strong>the original Mastodon post has not been read directly</strong>, and is dated only to <time datetime="2026-02">February 2026</time>.
+				<a href="#cite-concentration-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
