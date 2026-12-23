@@ -232,6 +232,19 @@
 						<mark>Thirty years later that is still the unanswered question — see <a href="../activitypub/">ActivityPub</a> in <time datetime="2026-12">December 2026</time>, and <q>Who Looks After ActivityPub?</q></mark>
 					</p>
 				</dd>
+				<dt><time datetime="1999-01">January 1999</time> — <a href="../xmpp/">Jabber</a>, later XMPP</dt>
+				<dd>
+					<strong><a href="../bio/jeremie-miller/">Jeremie Miller</a></strong> announces <strong>Jabber</strong> and releases the <code>jabberd</code> source, aiming at <q>an open alternative to closed services like ICQ, AIM and MSN Messenger.</q><sup><a id="cite-xmpp-a" href="#ref-xmpp">69</a></sup>
+					<mark>Address is <code>user@domain</code>; anyone may run a server; servers federate.</mark>
+					If that sounds familiar it is because it is the same design, a decade before <a href="../ostatus/">OStatus</a> and two before <a href="../activitypub/">ActivityPub</a>.
+					The IETF standardised it as <strong>XMPP</strong> in <strong>RFC 3920</strong> and <strong>RFC 3921</strong>, <time datetime="2004-10">October 2004</time>, replaced by <strong>RFC 6120</strong> and <strong>6121</strong> in <time datetime="2011">2011</time>.
+					<p>
+						Then it won, briefly and enormously.
+						<strong>Google Talk</strong> launched in <time datetime="2005-08">August 2005</time> speaking XMPP and <strong>federating with other XMPP servers</strong>; Facebook Chat used it too.
+						<mark>For a few years in the late 2000s, instant messaging looked like it was going to be an open federated network, the way e-mail had been.</mark>
+						What happened next is <time datetime="2013-05">May 2013</time>, below.
+					</p>
+				</dd>
 				<dt><time datetime="2000">2000</time> — <a href="../foaf/">FOAF</a></dt>
 				<dd>
 					<strong>Friend of a Friend</strong> — an RDF vocabulary for describing people and the links between them, so that a social graph could live in files on the open Web instead of inside one company's database.
@@ -343,6 +356,20 @@
 					It is the reason a Fediverse address looks like an email address, and it is still how almost every ActivityPub server finds almost every other one.
 					<mark>The name is not a coincidence and neither is the design: this is <a href="/finger-protocol/"><code>finger</code></a> from 1971, rebuilt on HTTP</mark> — the same question, asked of a domain instead of a host, answered with JSON instead of plain text.<sup><a href="#ref-finger">65</a></sup>
 				</dd>
+				<dt><time datetime="2013-05">May 2013</time> — Google drops <a href="../xmpp/">XMPP</a> federation</dt>
+				<dd>
+					Announcing <strong>Hangouts</strong>, Google removes <strong>server-to-server XMPP federation</strong>, with third-party federation cut off from <time datetime="2013-06-26">June 26th</time>.<sup><a href="#ref-xmpp">69</a></sup>
+					Client-to-server XMPP survived a while longer, for one-to-one text chat only, and was gone by <time datetime="2015">2015</time>; Facebook dropped it in the same period.
+					Google's reason, from Chee Chew: <q>we haven't seen significant uptake</q>.
+					Contemporary reaction called it what it looked like — <q>abandoning open standards and moving to 'walled garden' solutions</q>, <q>the descent of messaging services into walled gardens.</q>
+					<p>
+						<mark>This is the single most important precedent in this entire time-line for understanding the <a href="../anti-meta-fedi-pact/">Anti-Meta Fedi Pact</a>, and the page would be dishonest without it.</mark>
+						A very large company adopted an open federated protocol; the protocol's reach and credibility grew enormously because it had; a large share of all its users were now inside that company; and then the company turned federation off and kept the users.
+						The open network did not die, but it never recovered the position it had held in 2008.
+						<mark>When Fediverse admins said in <time datetime="2023-06">June 2023</time> that they had seen this before and would not do it again, <em>this is what they had seen</em></mark> — set out at the time in Ploum's widely circulated essay, <cite>How to Kill a Decentralised Network (such as the Fediverse)</cite>, published as the Threads argument began.
+						Whether <a href="../threads/">Threads</a> is the same story is still unsettled; that it is a reasonable thing to fear is not a matter of opinion.
+					</p>
+				</dd>
 				<dt><time datetime="2014-05-11">May 11th, 2014</time> — <a href="../secure-scuttlebutt/">Secure Scuttlebutt</a></dt>
 				<dd>
 					<strong><a href="../bio/dominic-tarr/">Dominic Tarr</a></strong>, who <q>lived on a sailboat with unreliable internet connection, and became interested in creating an offline-friendly secure gossip protocol for social networking.</q><sup><a id="cite-ssb-a" href="#ref-ssb">10</a></sup>
@@ -361,6 +388,24 @@
 					The name is said to come from the lyrics of <q>Brain Diver</q> by May'n.
 					<mark>Misskey is the Fediverse's second tradition</mark> — a largely Japanese-language lineage that developed in parallel to the Anglophone one, with its own aesthetics, its own norms, and eventually its own large family of forks.
 					<em>Month of first release not established.</em>
+				</dd>
+				<dt><time datetime="2014">2014</time> — <a href="../matrix/">Matrix</a></dt>
+				<dd>
+					<strong><a href="../bio/matthew-hodgson/">Matthew Hodgson</a></strong> and <strong><a href="../bio/amandine-le-pape/">Amandine Le Pape</a></strong> start <strong>Matrix</strong> while building Amdocs' Unified Communications product, on concluding that existing VoIP and IM standards could not carry the applications people wanted.<sup><a id="cite-matrix-a" href="#ref-matrix">70</a></sup>
+					They left to work on it full time.
+					<mark>Matrix is the same bet as <a href="../xmpp/">XMPP</a>, taken again by people who had watched XMPP lose</mark> — federated, open, and this time end-to-end encrypted by default, with history replicated across servers rather than passing through them.
+					<p>
+						The institutions came after. The <strong>Matrix.org Foundation</strong> was established in <time datetime="2018">2018</time> as a neutral custodian (one source says July 2017), and <strong>Element</strong> — the Riot client renamed in <time datetime="2020-07">July 2020</time> — is the for-profit company that pays the core team.
+						In <time datetime="2023-11">November 2023</time> Matrix relicensed to the <strong>AGPL</strong>.
+						<mark>Its structural problem is one the Fediverse would recognise instantly</mark>: Element says it has developed <q>more than 95% of the Matrix protocol</q> and is also the Foundation's primary funder — an open protocol with a neutral foundation and one company doing nearly all the work, which is a description that fits <a href="../mastodon/">Mastodon</a> before 2025 and <a href="../bluesky/">Bluesky</a> today.
+					</p>
+					<p>
+						<mark>And then something happened to Matrix that has happened to nothing else in this time-line: governments adopted it.</mark>
+						France's <strong>Tchap</strong>, run by DINUM for public servants, was begun in early <time datetime="2018">2018</time> and open-sourced in <time datetime="2019-04">April 2019</time> — somewhere between 400,000 and 650,000 users, depending on the source.
+						Germany's <strong>BwMessenger</strong> for the Bundeswehr piloted in <time datetime="2019-12">December 2019</time> and launched in <time datetime="2020-11">November 2020</time>, built by BWI; <strong>gematik</strong> chose Matrix for German healthcare messaging; Sweden's Försäkringskassan runs it; and a cross-border demonstration in Malmö federated DINUM, NATO ACT, the European Commission and Schleswig-Holstein together.
+						<mark>This is what <q>digital sovereignty</q> looks like when it stops being a slogan, and it is why Matrix matters to a history of the Open Social Web even though almost nobody thinks of it as social media.</mark>
+						Connected Places returned to it in <time datetime="2026-06-18">June 2026</time>, asking where private rooms on an open protocol end up — and noting that Matrix's ended up inside European governments, a question now facing <a href="../atproto-spaces/">ATProto Spaces</a>.<sup><a href="#ref-connectedplaces">45</a></sup>
+					</p>
 				</dd>
 				<dt><time datetime="2016-10-26">October 26th, 2016</time> — <a href="../pleroma/">Pleroma</a></dt>
 				<dd>
@@ -613,11 +658,12 @@
 				<dd>
 					The most prominent Misskey fork renames itself at its 1.0 release, partly because of a name clash.<sup><a id="cite-firefish-a" href="#ref-firefish">18</a></sup>
 					It was, briefly, the fastest-growing software on the Fediverse.
+					Among the people involved were <strong><a href="../bio/kainoa-kanter/">Kainoa Kanter</a></strong> (<q>ThatOneCalculator</q>), <strong><a href="../bio/chris-trottier/">Chris Trottier</a></strong> (<q>atomicpoet</q>) and <strong><a href="../bio/matthew-edelstein/">Matthew Edelstein</a></strong> (<q>shoq</q>) — <mark>and others whose names are not recorded here, which is the normal state of affairs for Fediverse software and part of why it is so easy to mistake a project for a person.</mark><sup><a href="#ref-author">58</a></sup>
 					Then it came apart, and how it came apart is <strong>genuinely disputed</strong>.
-					In 2023 <strong>mastodon.art</strong> suspended firefish.social, its admin citing the conduct of the lead developer, <strong>Kainoa</strong> — specifically, boosting the posts of a person that instance considered a known anti-Black harasser; another server said its limit would lift only if the project got new leadership; a Beehaw thread argued the defederation was really a clash over one server's moderation policy.<sup><a href="#ref-firefish">18</a></sup>
-					Kainoa then <q>suddenly transferred the ownership of Firefish to a new maintainer</q>, who ran it alone for about seven months; a community manager blamed <q>severe technical problems, combined with a lack of attention and communication of the lead developer.</q>
+					In 2023 <strong>mastodon.art</strong> suspended firefish.social, its admin citing the conduct of the lead developer, <strong>Kainoa Kanter</strong> — specifically, boosting the posts of a person that instance considered a known anti-Black harasser; another server said its limit would lift only if the project got new leadership; a Beehaw thread argued the defederation was really a clash over one server's moderation policy.<sup><a href="#ref-firefish">18</a></sup>
+					Kanter then <q>suddenly transferred the ownership of Firefish to a new maintainer</q>, who ran it alone for about seven months; a community manager blamed <q>severe technical problems, combined with a lack of attention and communication of the lead developer.</q>
 					Part of the team forked the project again, into <strong>Catodon</strong>.
-					<mark>No statement from Kainoa explaining the departure has been found, and no independent reporting confirms either the allegations against him or the burnout attributed to him afterwards.</mark>
+					<mark>No statement from Kanter explaining the departure has been found, and no independent reporting confirms either the allegations against him or the burnout attributed to him afterwards.</mark>
 					Sources variously date the effective end to <q>late 2023</q> and to mid-<time datetime="2024">2024</time>.
 					<mark>Hundreds of instances were stranded on unmaintained software.</mark>
 					<strong>Iceshrimp</strong> had forked from Firefish 1.0.3 in 2023 and is now rewritten in C# as <strong>Iceshrimp.NET</strong>; <strong>Sharkey</strong>, a soft fork of Misskey by Transfem.org that tracks upstream, became the main migration target.
@@ -981,6 +1027,30 @@
 					<strong><a href="../eurosky/">Eurosky</a></strong> — building European social-media infrastructure on ATProto, aimed at developers and companies rather than consumers — becomes one of its initiatives.
 					<mark>The explicit goal is ATProto infrastructure that does not depend on an American company.</mark>
 				</dd>
+				<dt><time datetime="2026-03-17">March 17th, 2026</time> — <a href="../tags-pub/">tags.pub</a></dt>
+				<dd>
+					<a href="../bio/evangelo-prodromou/">Evan Prodromou</a> introduces <strong>tags.pub</strong> — <q>a global hashtag server for the Fediverse</q>, <q>built and operated by the <a href="../social-web-foundation/">Social Web Foundation</a>, a US-based non-profit.</q><sup><a id="cite-tagspub-a" href="#ref-tagspub">71</a></sup>
+					The first release in its changelog is <strong>0.2.0</strong>, <time datetime="2026-01-28">January 28th, 2026</time>; he presented it at <strong>FOSDEM 2026</strong> as <q>tags.pub — following hashtags globally</q>.
+					<p>
+						<strong>The problem it solves is one of the Fediverse's oldest and least glamorous.</strong>
+						Following a hashtag on <a href="../mastodon/">Mastodon</a> only ever showed you tagged posts that happened to reach your own server, and a great deal of Fediverse software cannot follow hashtags at all.
+						<mark>A small server sees a small Fediverse, and always has.</mark>
+						tags.pub runs <em>one account per hashtag</em> — <code>example@tags.pub</code> — which boosts public posts carrying that tag from across the network; you follow it like any other account.
+						By late <time datetime="2026-12">2026</time> it reports <strong>over 450,000 hashtag feeds</strong>.
+						AGPL, built on Prodromou's own <code>activitypub-bot</code> framework.
+					</p>
+					<p>
+						<mark>What makes it worth an entry in this particular history is that it is the <a href="../bridgy-fed/">consent</a> question answered in running code, by the person who co-wrote the protocol.</mark>
+						Servers <strong>opt in</strong>, by subscribing to its relay. Individuals <strong>opt out</strong>, with <code>#NoTagsPub</code> in a profile — and it honours the pre-existing <code>#NoBots</code> convention too, which is the <a href="../robots-txt/">robots.txt</a> idea wearing a hashtag.
+						Public posts only: followers-only posts and direct messages are never boosted, and edits and deletions are mirrored through <code>Undo</code>.
+						It stores <code>Announce</code> and <code>Undo</code> activities rather than post content, and says so plainly: <q>not a search engine or content repository.</q>
+						A <code>_followback</code> bot exists so that people on servers whose admins have not opted in can still connect themselves.
+						<mark>Every objection raised against <a href="../fedi-on-fire/">Fedi on Fire</a> fourteen months earlier is pre-answered here by design rather than by argument.</mark>
+					</p>
+					<p>
+						It has not been frictionless. On <time datetime="2026-06-28">June 28th, 2026</time> the Foundation published a note on <strong>unsubscribing tags.pub from open-registration relays</strong> — <mark>the familiar discovery that an opt-in network is only as trustworthy as the laxest thing that opted in.</mark>
+					</p>
+				</dd>
 				<dt><time datetime="2026-03-19">March 19th, 2026</time> — Bluesky's $100M Series B</dt>
 				<dd>
 					Led by <strong>Bain Capital Crypto</strong>.<sup><a href="#ref-bsky2026">49</a></sup>
@@ -1298,7 +1368,7 @@
 				<cite><a href="https://fediversereport.com/an-uncertain-future-for-firefish/">An uncertain future for Firefish</a></cite>;
 				and the <cite><a href="https://www.group.lt/post/2492224">Firefish is entering maintenance mode</a></cite> announcement, source of the ownership-transfer and <q>lack of attention and communication</q> quotations.
 				<strong>All community sources.</strong> They disagree on whether Firefish effectively ended in late 2023 or mid-2024; both readings are given in the text.
-				<mark>No statement from Kainoa has been found, so one side of this is simply absent from the record.</mark>
+				<mark>No statement from Kainoa Kanter has been found, so one side of this is simply absent from the record.</mark>
 				<a href="#cite-firefish-a">&#8617;</a>
 			</li>
 			<li id="ref-peertube">
@@ -1619,6 +1689,7 @@
 				<strong><a href="../spacehost/">SpaceHost</a></strong> was founded by Charles Iliya Krempeaux, Chris Trottier and Massoud Seifi, and <strong>has shut down</strong>.
 				<strong><a href="../crowdbucks/">CrowdBucks</a></strong> was founded by Massoud Seifi and Charles Iliya Krempeaux.
 				<strong><a href="../greatape/">GreatApe</a></strong> was founded by Charles Iliya Krempeaux and Massoud Seifi, and worked on by Atanaz Ostovar, Benyamin Azarkhazin, Chet Earl Woodside, Chris Trottier, Farzaneh Amini, Meysam Mousavi, Muhammad Zaid Ali, Nariman Movaffaghi, Nastaran Ahmadi Bonakdar, Sal Rahman and Sepideh Farsi.
+				People involved with <strong><a href="../firefish/">Calckey / Firefish</a></strong> included <strong>Kainoa Kanter</strong> (<q>ThatOneCalculator</q>), <strong>Chris Trottier</strong> (<q>atomicpoet</q>) and <strong>Matthew Edelstein</strong> (<q>shoq</q>); the author notes there were others he could not recall, and this page does not claim the list is complete.
 				<em>Correction:</em> this page previously inferred GreatApe's authorship from the <q>Recognized For</q> credits on <a href="../fedicon/">FediCon</a>'s speaker cards, and got it wrong — those cards list people associated with a project, not the people who founded it.
 				<strong><a href="../fedicon/">FediCon</a></strong> was founded and is organized by Charles Iliya Krempeaux; FediCon 2025 was the first, and stand-alone; FediCon 2026 was the second, and a track of FOSSY 2026.
 				FediCon 2026 ran <strong>August 7th–8th, 2026</strong>; FOSSY 2026 ran <strong>August 6th–9th, 2026</strong>.
@@ -1754,6 +1825,46 @@
 				<strong>Contested.</strong> This is a governance dispute in which the participants' accounts conflict directly: Dahlskjær's reasons for leaving, whether access was wrongly refused, and whether <q>takeover</q> is the right word are all disputed between Andrew Lee, Aaron Jones and former staff. Several widely circulated write-ups are partisan, and some staff counts (<q>nearly 20</q>) and timelines (<q>born in 48 hours</q>) are not corroborated by the mainstream reporting.
 				This page states only what the accounts agree on: the transfer, the mass resignation on May 19th, the same-day founding of Libera.Chat, and the migration that followed.
 				<a href="#cite-freenode-a">&#8617;</a>
+			</li>
+			<li id="ref-xmpp">
+				Jabber, XMPP, and Google's withdrawal.
+				<cite><a href="https://en.wikipedia.org/wiki/Jeremie_Miller">Jeremie Miller</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/XMPP_Standards_Foundation">XMPP Standards Foundation</a></cite>, English Wikipedia — the January 1999 announcement and <code>jabberd</code> release, and the <q>open alternative to closed services like ICQ, AIM and MSN Messenger</q> framing;
+				<cite><a href="https://xmpp.org/rfcs/rfc3920.html">RFC 3920</a></cite>, <time datetime="2004-10">October 2004</time>, superseded by RFC 6120 in 2011.
+				For 2013: <cite><a href="https://tech.slashdot.org/story/13/05/20/2315216/google-drops-xmpp-support">Google Drops XMPP Support</a></cite>, Slashdot, <time datetime="2013-05-20">May 20th, 2013</time>;
+				<cite><a href="https://www.vitavonni.de/blog/201305/2013052101-google-hangouts-drops-xmpp-support.html">Google Hangouts drops XMPP support</a></cite>;
+				<cite><a href="https://www.diversity.net.nz/google-and-walled-gardens-farewell-xmpp/2013/07/10/">Google and Walled Gardens</a></cite>;
+				and <cite><a href="https://www.disruptivetelephony.com/2015/02/google-finally-kills-off-googletalk-and-xmpp-jabber-integration.html">Google Finally Kills Off GoogleTalk and XMPP (Jabber) Integration</a></cite>, <time datetime="2015-02">February 2015</time>, for the later removal.
+				The essay drawing the lesson for the Fediverse is Ploum, <cite><a href="https://ploum.net/2023-06-23-how-to-kill-decentralised-networks.html">How to Kill a Decentralised Network (such as the Fediverse)</a></cite>, <time datetime="2023-06-23">June 23rd, 2023</time>.
+				<strong>Caveat.</strong> The 2013 sources are blogs and forum threads, not Google's own announcement, and the <time datetime="2013-05">May 2013</time> server-to-server cutoff is frequently conflated with the <time datetime="2015">2015</time> removal of client XMPP. Both are given here, separately. Google Talk's August 2005 launch date rests on a weaker source.
+				<a href="#cite-xmpp-a">&#8617;</a>
+			</li>
+			<li id="ref-matrix">
+				Matrix.
+				<cite><a href="https://en.wikipedia.org/wiki/Matrix_(protocol)">Matrix (protocol)</a></cite>, English Wikipedia;
+				<cite><a href="https://www.matrix.org/blog/2014/10/16/who-is-matrix-org/">Who is Matrix.org?</a></cite>, <time datetime="2014-10-16">October 16th, 2014</time>, the earliest primary source here;
+				<cite><a href="https://element.io/en/about">About Element</a></cite> and
+				<cite><a href="https://element.io/en/matrix-in-germany/origins">Matrix</a></cite> — <strong>vendor material</strong>, source of the <q>more than 95% of the Matrix protocol</q> claim, which should be read as Element's own account of its contribution;
+				<cite><a href="https://techcrunch.com/2022/12/30/inside-matrix-the-protocol-that-might-finally-make-messaging-apps-interoperable/">Inside Matrix</a></cite> and
+				<cite><a href="https://techcrunch.com/2023/11/06/decentralized-communication-protocol-matrix-shifts-to-less-permissive-agpl-open-source-license/">Matrix shifts to AGPL</a></cite>, TechCrunch;
+				and <cite><a href="https://link.springer.com/article/10.1186/s13677-025-00829-7">Matrix protocol: a comprehensive systematic mapping study</a></cite>, which dates the Riot→Element rename to July 2020 and the Foundation to July 2017 — <em>conflicting with the 2018 date most other sources give, which is what this page uses.</em>
+				For the government deployments: <cite><a href="https://element.io/en/case-studies/bundeswehr">BwMessenger</a></cite> (vendor);
+				<cite><a href="https://archives.pass-the-salt.org/Pass%20the%20SALT/2025/slides/PTS2025-TALK-12-Tchap.pdf">Tchap: opening a private federation securely</a></cite>, Pass the SALT 2025;
+				<cite><a href="https://itsfoss.com/news/matrix-winning-european-governments/">Open Protocol Matrix Is Winning European Governments</a></cite>;
+				and <cite><a href="https://www.ossdirectory.com/en/topnews/details/matrix-europas-behoerden-setzen-auf-offene-messenger">Matrix: European public authorities are turning to open messaging services</a></cite>.
+				<em>Tchap's user figure varies by source</em> — 400,000, 600,000 and 650,000 all appear; the range is given rather than a number.
+				<a href="#cite-matrix-a">&#8617;</a>
+			</li>
+			<li id="ref-tagspub">
+				tags.pub.
+				<cite><a href="https://tags.pub/">tags.pub</a></cite> — read directly; a single page carrying its FAQ, opt-in, privacy and contact sections, and the source of <q>a global hashtag server for the Fediverse</q>, <q>built and operated by the Social Web Foundation, a US-based non-profit</q>, <q>not a search engine or content repository</q>, the <code>#NoTagsPub</code> / <code>#NoBots</code> opt-out, and <q>over 450,000 hashtag feeds</q>;
+				<cite><a href="https://socialwebfoundation.org/2026/03/17/introducing-tags-pub/">Introducing tags.pub</a></cite>, Social Web Foundation, <time datetime="2026-03-17">March 17th, 2026</time>;
+				<cite><a href="https://fosdem.org/2026/schedule/event/WNDQUQ-tags-pub/">tags.pub — following hashtags globally</a></cite>, FOSDEM 2026, and <cite><a href="https://slides.com/evanpro/tags-pub">the slides</a></cite>, which describe it as an ActivityStreams <q>Service</q> object resharing public activities by tag;
+				the repository <cite><a href="https://github.com/social-web-foundation/tags.pub">social-web-foundation/tags.pub</a></cite>, AGPL-3.0, <q>Copyright (C) 2026, Social Web Foundation</q>, built on <cite><a href="https://github.com/evanp/activitypub-bot">evanp/activitypub-bot</a></cite>, with a GitLab counterpart at <cite><a href="https://gitlab.com/evanp/tags-pub">evanp/tags-pub</a></cite>;
+				and <cite><a href="https://socialwebfoundation.org/2026/06/28/unsubscribing-tags-pub-from-open-registration-relays/">Unsubscribing tags.pub from open-registration relays</a></cite>, <time datetime="2026-06-28">June 28th, 2026</time>.
+				Changelog dates used: <strong>0.2.0</strong> 2026-01-28 (earliest recorded, <em>not confirmed as the public launch</em>); 0.10.0 2026-03-11 remote relays; 0.13.0 2026-03-16 followback bot; 0.41.0 2026-12-17, the latest at the time of writing.
+				<em>Attribution note:</em> tags.pub's own pages credit the <strong>Social Web Foundation</strong> and do not say Prodromou created it; the attribution here rests on his FOSDEM talk, his slides, his GitLab repository and his <code>activitypub-bot</code> framework underneath it. Both facts are stated rather than one chosen.
+				<a href="#cite-tagspub-a">&#8617;</a>
 			</li>
 		</ol>
 	</section>
