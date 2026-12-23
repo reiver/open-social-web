@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" vocab="https://schema.org/" typeof="TechArticle" class="article">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="/text-readability/readmode.css" />
+<title>finger, and the .plan file</title>
+<meta name="author" content="Charles Iliya Krempeaux" />
+<meta name="category" content="finger" />
+<meta name="category" content="history" />
+<meta name="category" content="open social web" />
+<meta name="category" content="plan file" />
+<meta name="category" content="social web" />
+<meta name="category" content="webfinger" />
+</head>
+<body>
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+	<ol>
+		<li><a href="/">Home</a></li>
+		<li><a href="../../">Open Social Web</a></li>
+		<li><a href="../../history/">History</a></li>
+		<li><a href="./" aria-current="page">finger</a></li>
+	</ol>
+</nav>
+
+<main>
+<article>
+	<header>
+		<hgroup>
+			<h1 property="headline"><code>finger</code>, and the <code>.plan</code> file</h1>
+			<p>
+				<time datetime="1971">1971</time> onwards
+			</p>
+		</hgroup>
+		<p>
+			by <a href="https://reiver.link/">Charles Iliya Krempeaux</a>
+		</p>
+	</header>
+	<p>
+		See also the protocol page: <a href="/finger-protocol/">finger</a>.
+	</p>
+	<p>
+		You type <code>finger someone@somewhere</code> and get back who they are, whether they are online, and when they were last seen.<sup><a id="cite-wikipedia-a" href="#ref-wikipedia">1</a></sup>
+		First formally specified as <strong>RFC 742</strong> in <time datetime="1977-12">December 1977</time>, and definitively as <strong>RFC 1288</strong> in <time datetime="1991-12">December 1991</time>.<sup><a id="cite-rfc1288-a" href="#ref-rfc1288">2</a></sup><sup><a id="cite-chw-a" href="#ref-chw">3</a></sup>
+	</p>
+	<p>
+		Two inheritances. <strong>First, the default</strong>: your <code>.plan</code> was readable by anyone, anywhere, without asking — and if you did not want that, you deleted the file. <a href="../../robots-txt/">Public by default, opt-out</a>, twenty-three years before robots.txt said it in writing.
+		<strong>Second, the name</strong>: when the Web needed a way to ask a domain about <code>user@domain</code>, it called the answer <a href="../../webfinger/">WebFinger</a> — and that is what every <a href="../../activitypub/">ActivityPub</a> server still uses to find every other one.
+	</p>
+	<section>
+		<h1>Entries</h1>
+		<dl>
+			<dt><time datetime="1971">1971</time> — <a href="1971/">the invention, and the <code>.plan</code> file</a></dt>
+			<dd>Earnest writes it at the Stanford AI Lab; a world-readable, author-controlled, free-text status field.</dd>
+			<dt><time datetime="1975">1975</time> — <a href="1975/">the network version, and the first follow list</a></dt>
+			<dd>Other sites ask for a networked <code>finger</code>; people immediately use it to keep lists of friends.</dd>
+			<dt><time datetime="1977-12">December 1977</time> — <a href="1977-12/">RFC 742</a></dt>
+			<dd>The first formal specification, written by Ken Harrenstien rather than by Earnest.</dd>
+			<dt><time datetime="1985-06">June 1985</time> — <a href="1985-06/">the off switch he could not get</a></dt>
+			<dd>Earnest argues on Human-Nets for consent controls, and loses.</dd>
+			<dt><time datetime="1988-11">November 1988</time> — <a href="1988-11/">the Morris worm</a></dt>
+			<dd>A hole in the finger daemon helps spread the worm; finger is switched off across the Internet.</dd>
+			<dt><time datetime="1991-12">December 1991</time> — <a href="1991-12/">RFC 1288</a></dt>
+			<dd>The definitive specification.</dd>
+			<dt><time datetime="1996">1996</time>–<time datetime="2010">2010</time> — <a href="1996/">Carmack's <code>.plan</code></a></dt>
+			<dd>The best-known <code>.plan</code> of all, mirrored onto the Web.</dd>
+		</dl>
+	</section>
+	<section>
+		<h1>References</h1>
+		<ol>
+			<li id="ref-wikipedia">
+				<cite><a href="https://en.wikipedia.org/wiki/Finger_(protocol)">Finger (protocol)</a></cite> and
+				<cite><a href="https://en.wikipedia.org/wiki/Plan_file">Plan file</a></cite>, English Wikipedia — Les Earnest, the Stanford AI Lab, 1971, and the <code>WHO</code>-command anecdote.
+				<a href="#cite-wikipedia-a">&#8617;</a>
+			</li>
+			<li id="ref-rfc1288">
+				<cite><a href="https://www.faqs.org/rfcs/rfc1288.html">RFC 1288, The Finger User Information Protocol</a></cite>, <time datetime="1991-12">December 1991</time>.
+				<a href="#cite-rfc1288-a">&#8617;</a>
+			</li>
+			<li id="ref-chw">
+				<cite><a href="https://gunkies.org/wiki/Finger">Finger</a></cite>, Computer History Wiki.
+				<a href="#cite-chw-a">&#8617;</a>
+			</li>
+		</ol>
+	</section>
+	<footer>
+		<include src="../../author.html"></include>
+		<include src="../../license.html"></include>
+	</footer>
+</article>
+</main>
+</body>
+</html>
